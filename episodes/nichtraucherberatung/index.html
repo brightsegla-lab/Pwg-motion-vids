@@ -10,12 +10,12 @@
   </head>
   <body>
     <!--
-      Nichtraucherberatung (Schulprojekt): Takiyat (PF) · Sami (P, COPD), Kurzberatung nach dem 5A-Modell.
+      Nichtraucherberatung (Schulprojekt): Takiyat (PF) · Sami (P, COPD), Kurzberatung nach der 5-A-Methode.
       Every on-screen word comes from the dialog (repliken.json) or the approved storyboard
       (phase names / S3 step definitions, title, end card). Timing: assets/js/data.js (build_data.py).
     -->
-    <div id="root" data-composition-id="main" data-start="0" data-duration="255.2" data-width="1920" data-height="1080">
-      <div id="bg" class="layer clip" data-start="0" data-duration="255.2" data-track-index="0">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="324.48" data-width="1920" data-height="1080">
+      <div id="bg" class="layer clip" data-start="0" data-duration="324.48" data-track-index="0">
         <div class="dots"></div>
         <div class="b1"></div>
         <div class="b2"></div>
@@ -25,7 +25,7 @@
       <!-- intro -->
       <section id="intro-clip" class="layer clip" data-start="0" data-duration="10" data-track-index="1">
         <div id="intro" class="layer">
-          <div id="i-tag" class="pill"><i></i>Kurzberatung nach dem 5A-Modell · S3-Leitlinie</div>
+          <div id="i-tag" class="pill"><i></i>Kurzberatung nach der 5-A-Methode · S3-Leitlinie</div>
           <div id="i-title">Nichtraucherberatung</div>
           <div id="i-sub">bei einem Patienten mit COPD</div>
           <div id="i-people">
@@ -42,7 +42,7 @@
       </section>
 
       <!-- dialog -->
-      <section id="main-clip" class="layer clip" data-start="9" data-duration="231.6" data-track-index="2">
+      <section id="main-clip" class="layer clip" data-start="9" data-duration="300.88" data-track-index="2">
         <div id="main" class="layer" style="opacity: 0">
           <div id="topbar">
             <div id="tb-title">Nichtraucher<span>beratung</span></div>
@@ -126,8 +126,6 @@
                   </g>
                 </g>
               </g>
-              <!-- nasal cannula from the flowmeter -->
-              <path d="M871 260 Q874 300 846 316 Q824 324 800 320 Q772 316 752 316" stroke="#BFD7EE" stroke-width="4" fill="none" stroke-linecap="round" />
               <path d="M480 520 Q560 470 660 478 Q740 484 760 500 L770 570 L480 570 Z" fill="#D3DEF2" />
               <path d="M540 500 Q600 488 650 494" stroke="#B7C6E4" stroke-width="5" fill="none" stroke-linecap="round" />
               <path d="M600 530 Q660 520 720 528" stroke="#B7C6E4" stroke-width="5" fill="none" stroke-linecap="round" />
@@ -263,11 +261,30 @@
             <!-- Assist -->
             <div class="ph" id="ph-Assist">
               <div class="ph-head"><div class="ph-tag"><i></i>4 · Assist</div><div class="ph-h">Beim Rauchstopp unterstützen</div></div>
-              <div id="ass-a" class="rows" style="position: absolute; left: 0; right: 0; top: 190px; gap: 16px">
-                <div class="lbl row" id="c-ass-net">Nikotinersatztherapie</div>
-                <div class="row" id="c-ass-pfl"><div class="dot"></div><div><div class="t">Pflaster</div><div class="s">lindert die Entzugserscheinungen</div></div></div>
+              <div id="ass-a" class="rows" style="position: absolute; left: 0; right: 0; top: 190px; gap: 18px">
+                <div class="lbl row" id="c-ass-net">Nikotinersatztherapie (NET)</div>
+                <div class="kv" id="c-net-1"><div class="k">Prinzip</div><div class="v">Nikotin – aber ohne die Schadstoffe aus dem Rauch</div></div>
+                <div class="kv" id="c-net-2"><div class="k">Wirkung</div><div class="v">lindert die Entzugserscheinungen</div></div>
+              </div>
+              <div id="ass-p" class="rows" style="position: absolute; left: 0; right: 0; top: 190px; gap: 16px">
+                <div class="lbl row" id="c-pfl-1">Nikotinpflaster</div>
+                <div class="row" id="c-pfl-2"><div class="num">1</div><div><div class="t">morgens aufkleben</div><div class="s">unbehaarte Hautstelle – jeden Tag eine andere</div></div></div>
+                <div class="row" id="c-pfl-3"><div class="num">2</div><div class="t">gibt das Nikotin gleichmäßig über den Tag ab</div></div>
+                <div class="row" id="c-pfl-4"><div class="num">3</div><div><div class="t">Stärke legt die Ärztin fest</div><div class="s">nach einigen Wochen langsam verringern</div></div></div>
+              </div>
+              <div id="ass-n" class="rows" style="position: absolute; left: 0; right: 0; top: 190px; gap: 16px">
+                <div class="lbl row" id="c-pfl-nw">Mögliche Nebenwirkungen</div>
+                <div class="row" id="c-nw-1"><div class="dot gold"></div><div><div class="t">Haut wird rot oder juckt</div><div class="s" id="c-nw-2" style="opacity: 0">→ jeden Tag eine andere Stelle</div></div></div>
+                <div class="row" id="c-nw-3"><div class="dot gold"></div><div><div class="t">unruhiger Schlaf, lebhafte Träume</div><div class="s">→ vor dem Schlafengehen abnehmen</div></div></div>
+                <div class="row" id="c-nw-4"><div class="dot"></div><div class="t">Rücksprache mit der Ärztin</div></div>
+              </div>
+              <div id="ass-k" class="rows" style="position: absolute; left: 0; right: 0; top: 190px; gap: 14px">
                 <div class="row" id="c-ass-skat"><div class="dot gold"></div><div class="t">Schwierige Situation: der Skatabend</div></div>
-                <div class="row" id="c-ass-kau"><div class="dot"></div><div><div class="t">Nikotinkaugummis</div><div class="s">für starke Momente</div></div></div>
+                <div class="lbl row" id="c-kau-1">Nikotinkaugummi – Kautechnik</div>
+                <div class="row" id="c-kau-2"><div class="num">1</div><div class="t">langsam kauen, bis es leicht scharf schmeckt</div></div>
+                <div class="row" id="c-kau-3"><div class="num">2</div><div class="t">in die Wangentasche legen</div></div>
+                <div class="row" id="c-kau-4"><div class="num">3</div><div class="t">später wieder kauen</div></div>
+                <div class="row" id="c-kau-5"><div class="dot gold"></div><div class="t">kurz vorher kein Kaffee, keine Cola</div></div>
                 <div class="row" id="c-ass-frau"><div class="dot"></div><div class="t">Unterstützung durch seine Frau</div></div>
               </div>
               <div id="ass-b" class="rows" style="position: absolute; left: 0; right: 0; top: 190px; gap: 16px">
@@ -275,6 +292,12 @@
                 <div class="row" id="c-ass-info"><div class="dot"></div><div class="t">Infoblatt mit allen Nummern</div></div>
                 <div class="row" id="c-ass-step"><div class="dot gold"></div><div class="t">Schritt für Schritt</div></div>
                 <div class="stamp" id="c-ass-try"><div class="k">Erster Schritt</div><div class="v">Pflaster ausprobieren</div></div>
+              </div>
+              <div id="ass-r" class="rows" style="position: absolute; left: 0; right: 0; top: 190px; gap: 16px">
+                <div class="lbl row" id="c-rf-q">Und bei einem Rückfall?</div>
+                <div class="kv" id="c-rf-1"><div class="k">Kein Scheitern</div><div class="v">Viele brauchen mehrere Versuche</div></div>
+                <div class="row" id="c-rf-3"><div class="dot"></div><div class="t">nicht aufgeben und darüber sprechen</div></div>
+                <div class="row" id="c-rf-4"><div class="dot"></div><div class="t">Telefonberatung hilft auch nach einem Rückfall</div></div>
               </div>
             </div>
             <!-- Arrange -->
@@ -284,6 +307,7 @@
                 <div class="check" id="c-arr-1"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div class="t">Heute: mit der Ärztin über das Pflaster sprechen</div></div>
                 <div class="check" id="c-arr-2"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div class="t">Sami bekommt das Infoblatt</div></div>
                 <div class="check" id="c-arr-3"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div class="t">Morgen früh: gemeinsam schauen, wie es mit dem Pflaster geht</div></div>
+                <div class="check" id="c-arr-doc"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div class="t">Gespräch in der Pflegedokumentation festhalten</div></div>
               </div>
               <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 150px">
                 <div class="quote" id="c-arr-ok" style="position: absolute; left: 0; right: 0; bottom: 0; color: var(--goldd)">„Die Zigaretten kann meine Frau nachher mitnehmen.“</div>
@@ -303,7 +327,7 @@
       </section>
 
       <!-- end card -->
-      <section id="outro-clip" class="layer clip" data-start="239.15" data-duration="16.05" data-track-index="3">
+      <section id="outro-clip" class="layer clip" data-start="308.43" data-duration="16.05" data-track-index="3">
         <div id="outro" class="layer">
           <div id="o-h" style="opacity: 0">Die 5 A der Kurzberatung</div>
           <div id="o-cards">
@@ -319,12 +343,11 @@
           </div>
           <div id="o-cred">
             <div class="g">Ein Projekt der Gruppe Takiyat &amp; Sami</div>
-            <div class="v">Stimmen: ElevenLabs</div>
           </div>
         </div>
       </section>
 
-      <audio id="voice" src="audio/dialog.mp3" data-start="10" data-duration="229.2" data-track-index="4" data-volume="1"></audio>
+      <audio id="voice" src="audio/dialog.mp3" data-start="10" data-duration="298.48" data-track-index="4" data-volume="1"></audio>
     </div>
     <script src="assets/js/main.js"></script>
     <script>
