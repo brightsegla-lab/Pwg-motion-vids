@@ -111,3 +111,103 @@ Folge Pflege-WG, damit du keine Folge verpasst. Fragen oder Themenwünsche? Schr
 
 Hinweis: Dieser Podcast dient der Ausbildung und ersetzt keine Anleitung durch Praxisanleitung, Pflegefachkräfte oder ärztliche Anordnung. Maßgeblich sind die Standards deiner Einrichtung.
 ```
+
+---
+
+## Shorts (Schnitt aus dem finalen Video, `release/shorts/`)
+
+### Short 1 · Satz 1 – nur alte Leute? (1:01 – 1:56, Sprung über Bens Knie-OP-Satz)
+
+```
+Thrombose kriegen nur alte Leute? Mythos oder Fakt?
+```
+
+```
+Mythos! Merk dir die Virchow-Trias: Blut fließt langsamer, Gefäßwand geschädigt, Gerinnung verändert. Und wenn sich ein Gerinnsel löst, kann es in die Lunge wandern: Lungenembolie.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Thromboseprophylaxe #MythosOderFakt #Pflegeausbildung #PflegeAzubi #Shorts
+```
+
+### Short 2 · Satz 2 – nachts ausziehen? (1:56 – 2:41)
+
+```
+Thrombosestrümpfe nachts ausziehen? Mythos oder Fakt?
+```
+
+```
+Leider Mythos: Die medizinischen Thromboseprophylaxestrümpfe, kurz MTS, bleiben rund um die Uhr dran. Auch nachts. Zweimal am Tag kurz aus – für die Körperpflege und um die Haut anzuschauen. Und direkt davor nicht eincremen.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Thromboseprophylaxe #MTS #Pflegeausbildung #PflegeAzubi #Shorts
+```
+
+### Short 3 · Satz 3 – Strumpfgröße egal? (2:42 – 3:21)
+
+```
+Strumpfgröße egal? Mythos oder Fakt?
+```
+
+```
+Mythos: Man misst vorher aus – Beinlänge, Wadenumfang, Oberschenkel. Und neu messen? Ganz typisch bei Diuretika: Der Patient verliert Wasser, die Beine werden schmaler. Deshalb wird dann vor jedem Strumpfwechsel neu gemessen.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Thromboseprophylaxe #MTS #Pflegeausbildung #PflegeAzubi #Shorts
+```
+
+### Short 4 · Satz 4 – dicke Ödeme? (3:22 – 4:03)
+
+```
+Dicke Ödeme? Dann erst recht Strümpfe? Mythos oder Fakt?
+```
+
+```
+Klingt sinnvoll, ist aber ein Mythos: Ausgeprägte Ödeme gehören zu den Kontraindikationen. Genauso wie eine arterielle Verschlusskrankheit, eine Polyneuropathie oder eine Allergie gegen das Strumpfmaterial. In solchen Fällen spricht man mit dem Arzt.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Thromboseprophylaxe #Kontraindikationen #Pflegeausbildung #PflegeAzubi #Shorts
+```
+
+### Short 5 · Satz 5 – Heparinspritze (4:35 – 5:30)
+
+```
+Heparinspritze: erst aspirieren? Mythos oder Fakt?
+```
+
+```
+Doppelter Mythos! Nicht aspirieren – das verursacht kleine Verletzungen im Gewebe, und dann gibt's blaue Flecken. Und die Luftblase bleibt drin: Sie ist mit Absicht in der Fertigspritze, damit am Ende wirklich die ganze Dosis im Gewebe landet. Ein Klassiker für die Prüfung.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Heparin #Thromboseprophylaxe #Pflegeausbildung #PflegeAzubi #Shorts
+```
+
+### Short 6 · Satz 6 – verreiben? (5:31 – 6:03)
+
+```
+Nach der Heparinspritze verreiben? Mythos oder Fakt?
+```
+
+```
+Mythos! Gleicher Grund: kleine Verletzungen, blaue Flecken. Und diese Nebenwirkungen von Heparin musst du im Blick haben: Blutungen, die Thrombozyten können abfallen, allergische Reaktionen und Rötungen an der Einstichstelle.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Heparin #Thromboseprophylaxe #Pflegeausbildung #PflegeAzubi #Shorts
+```
+
+### Short 7 · Satz 7 – keine Bewegung nötig? (6:03 – 6:35)
+
+```
+Heparin – dann keine Bewegung mehr nötig? Mythos oder Fakt?
+```
+
+```
+Mythos: Bewegung bleibt die Basis. Wegen der Wadenmuskelpumpe: Wenn die Wade arbeitet, drückt sie das Blut nach oben. Also mobilisieren, so früh wie möglich, Fußgymnastik im Bett und genug trinken.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Wadenmuskelpumpe #Thromboseprophylaxe #Pflegeausbildung #PflegeAzubi #Shorts
+```
+
+### Short 8 · Fallbeispiel Herr K. (6:35 – 7:27)
+
+```
+Fallbeispiel: Bein dicker, warm, Wade tut weh – was machst du?
+```
+
+```
+Herr K., zweiter Tag nach einer Hüft-OP. Er trägt Strümpfe und bekommt Heparin. Das linke Bein ist deutlich dicker als das rechte, warm und tut ihm an der Wade weh. Das klingt nach einer Thrombose: nicht massieren, nichts reiben, liegen lassen, nicht mobilisieren, sofort den Arzt informieren, dokumentieren – und die Strümpfe erst nach ärztlicher Anordnung.
+Ganze Folge Thromboseprophylaxe: [LINK]
+#Fallbeispiel #Thromboseprophylaxe #Pflegeausbildung #PflegeAzubi #Shorts
+```
