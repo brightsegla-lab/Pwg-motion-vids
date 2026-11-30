@@ -51,6 +51,13 @@ Claude produces the audio itself with the ElevenLabs API, then the video.
 - Check after assembly: every turn's transcript matches its script line (no word moved to the
   neighbouring turn, nothing dropped); regenerate only the block that has a real omission.
 
+## Channel data drives the episodes
+
+`CHANNEL_INSIGHTS.md` holds the YouTube Studio numbers the user shares (Google Sheets via the Drive
+connector) and the rules derived from them (search-first titles, a/b thumbnails, 5-second hook /
+cold open before a shortened jingle in the video, question-led Shorts, weekly Tuesday slot).
+Read it before planning any episode, title, thumbnail or Short; add a dated section for each new export.
+
 ## Layout
 
 | Path | What |
