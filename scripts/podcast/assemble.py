@@ -8,9 +8,14 @@ Montage rules (series standard):
   about 20 dB below the voices, looped smoothly while they talk. After the last word it rises to
   its normal level in 1.5 s and ends on its own ending, then fades out. No silence in between.
 - Master: −16 LUFS integrated, true peak ≤ −1 dBTP (two-pass loudnorm).
+- [Countdown] markers (script): a thinking pause with a ticking clock (assets/sfx/countdown-tick.mp3)
+  before the marked turn; its start/end are saved in timing.json ("countdowns") for the on-screen timer.
+- Video cold open (channel data: hook in the first seconds): audio_video.wav opens directly on the
+  lines before "Willkommen", then a short jingle sting, then the episode. The podcast keeps the
+  classic full-jingle intro. timing.json = video mix; timing_podcast.json = podcast mix.
 
 Outputs: podcast_spotify.mp3 (stereo 192 kbps) and audio_video.wav (48 kHz), plus timing.json
-(every turn's start/end in the final mix, used for speakers.json and the video).
+(every turn's start/end in the video mix, used for speakers.json and the video) + timing_podcast.json.
 
 Usage:
   python3 scripts/podcast/assemble.py episodes/<slug> [--outro-from 98] [--test]
@@ -27,6 +32,9 @@ JINGLE_TAIL = 19.0             # natural decay ends here
 INTRO_OVERLAP = 0.4            # first line starts this long before the jingle's music end
 BED_DB = -20.0                 # bed level under the voices (LU below the voices)
 RISE = 1.5                     # bed rises to normal after the last word (s)
+TICK = ROOT / "assets" / "sfx" / "countdown-tick.mp3"
+TICK_DB = -8.0                 # countdown clock level (raw gain before mastering)
+STING = 5.5                   # video cold open: length of the jingle sting after the hook (s)
 
 ep = pathlib.Path(sys.argv[1])
 args = sys.argv[2:]
@@ -36,6 +44,8 @@ dlg = json.load(open(ep / "dialogue.json", encoding="utf-8"))
 turns = dlg["turns"]
 if outro_from is None:
     outro_from = next(t["i"] for t in turns if t["spoken"].startswith("So, das war"))
+COUNTDOWN = {m["before_turn"] for m in dlg.get("markers", []) if m["marker"] == "countdown"}
+WELCOME = next((t["i"] for t in turns if t["spoken"].startswith("Willkommen")), None)
 
 def load(path, start=None, dur=None):
     cmd = ["ffmpeg", "-v", "error"] + (["-ss", str(start)] if start is not None else []) + \
@@ -97,7 +107,9 @@ def gap_after(i):
     return 0.2 + 0.2 * (((i * 7919) % 101) / 100)  # 0.2–0.4 s, deterministic
 
 # ---- dialogue track: voices placed one after another with the montage gaps
-def build(turn_ids):
+tick = None
+def build(turn_ids, cds=None):
+    global tick
     parts, timing, t = [], [], 0.0
     for k, i in enumerate(turn_ids):
         c = trim(clips[i])
@@ -105,7 +117,17 @@ def build(turn_ids):
         parts.append(c)
         t += len(c) / SR
         if k < len(turn_ids) - 1:
-            g = gap_after(i) if turn_ids[k + 1] == i + 1 else 0.6
+            nxt = turn_ids[k + 1]
+            if nxt == i + 1 and nxt in COUNTDOWN:
+                if tick is None:
+                    tick = load(TICK) * db(TICK_DB)
+                pre, post = 0.35, 0.45
+                parts += [np.zeros((int(pre * SR), 2), np.float32), tick, np.zeros((int(post * SR), 2), np.float32)]
+                if cds is not None:
+                    cds.append({"before_turn": nxt, "start": round(t + pre, 3), "end": round(t + pre + len(tick) / SR, 3)})
+                t += pre + len(tick) / SR + post
+                continue
+            g = gap_after(i) if nxt == i + 1 else 0.6
             parts.append(np.zeros((int(g * SR), 2), np.float32))
             t += g
     return (np.concatenate(parts) if parts else np.zeros((0, 2), np.float32)), timing
@@ -113,17 +135,37 @@ def build(turn_ids):
 jingle = load(JINGLE, 0, JINGLE_TAIL)
 voice_ref = None
 
-def mix(body_ids, outro_ids):
-    """intro jingle + body + outro over the music bed; returns audio + timing (seconds in the mix)."""
+def mix(body_ids, outro_ids, cold=False):
+    """intro jingle + body + outro over the music bed; returns audio + timing (seconds in the mix).
+    cold=True (video): the lines before "Willkommen" come first, then a short jingle sting, then the rest."""
     global voice_ref
-    body, t_body = build(body_ids)
+    cds_b = []
+    cold_ids = [i for i in body_ids if WELCOME is not None and i < WELCOME] if cold else []
+    rest_ids = [i for i in body_ids if i not in cold_ids]
+    body, t_body = build(rest_ids, cds_b)
     outro, t_out = build(outro_ids)
     v_l = lufs(np.concatenate([body, outro]))
     voice_ref = v_l
     j_norm = db((v_l + 1.0) - lufs(jingle[: int(JINGLE_MUSIC_END * SR)]))   # jingle ≈ voices + 1 LU
-    intro = jingle * j_norm
-    intro[: int(0.05 * SR)] *= np.linspace(0, 1, int(0.05 * SR))[:, None]
-    start_body = JINGLE_MUSIC_END - INTRO_OVERLAP
+    t_cold = []
+    if cold_ids:
+        cpart, t_cold = build(cold_ids)
+        c0 = 0.25
+        s0 = c0 + len(cpart) / SR + 0.3                                         # sting starts after the hook
+        sting = jingle[: int(STING * SR)].copy() * j_norm
+        fo = int(1.2 * SR)
+        sting[-fo:] *= np.linspace(1, 0, fo)[:, None]
+        intro = np.zeros((int((s0 + STING) * SR) + 1, 2), np.float32)
+        intro[int(c0 * SR): int(c0 * SR) + len(cpart)] += cpart
+        intro[int(s0 * SR): int(s0 * SR) + len(sting)] += sting
+        t_cold = [dict(x, start=round(x["start"] + c0, 3), end=round(x["end"] + c0, 3)) for x in t_cold]
+        start_body = s0 + STING - 0.9
+        intro_music = [round(s0, 3), round(s0 + STING, 3)]
+    else:
+        intro = jingle * j_norm
+        intro[: int(0.05 * SR)] *= np.linspace(0, 1, int(0.05 * SR))[:, None]
+        start_body = JINGLE_MUSIC_END - INTRO_OVERLAP
+        intro_music = [0, JINGLE_TAIL]
     # outro bed: looped jingle body under the voices, its real ending after the last word
     body_loop = jingle[int(0.3 * SR): int(15.4 * SR)] * j_norm
     ending = jingle[int(9.0 * SR):] * j_norm
@@ -157,10 +199,11 @@ def mix(body_ids, outro_ids):
     mixbuf[: len(intro)] += intro
     s = int(start_body * SR); mixbuf[s: s + len(body)] += body
     s = int(out_start * SR); mixbuf[s: s + len(outro)] += outro; mixbuf[s: s + len(bed)] += bed
-    timing = [dict(x, start=round(x["start"] + start_body, 3), end=round(x["end"] + start_body, 3)) for x in t_body] + \
+    timing = t_cold + [dict(x, start=round(x["start"] + start_body, 3), end=round(x["end"] + start_body, 3)) for x in t_body] + \
              [dict(x, start=round(x["start"] + out_start, 3), end=round(x["end"] + out_start, 3)) for x in t_out]
-    return mixbuf, timing, {"intro_music": [0, JINGLE_TAIL], "outro_start": round(out_start, 3),
-                            "outro_music_full": round(out_start + last_word + 0.15 + RISE, 3)}
+    cds = [dict(c, start=round(c["start"] + start_body, 3), end=round(c["end"] + start_body, 3)) for c in cds_b]
+    return mixbuf, timing, {"intro_music": intro_music, "outro_start": round(out_start, 3),
+                            "outro_music_full": round(out_start + last_word + 0.15 + RISE, 3), "countdowns": cds}
 
 def master(x, wav_out, mp3_out=None):
     raw = ep / "audio_gen" / "_premaster.wav"
@@ -190,10 +233,23 @@ if test:
     test_x = np.concatenate([x[:first_end], sep, end_extract])
     I, P = master(test_x, ep / "audio_gen" / "test_mix.wav", ep / "test_mix.mp3")
     print("test_mix.mp3", f"{len(test_x) / SR:.1f}s", "loudness", I, "LUFS, true peak", P, "dBTP", "| bed starts", marks)
+    if WELCOME is not None and WELCOME in head:
+        xv, tv, mv = mix(head, tail, cold=True)
+        cut = int((tv[len(head) - 1]["end"] + 0.6) * SR)
+        I, P = master(xv[:cut], ep / "audio_gen" / "test_video.wav", ep / "test_video_coldopen.mp3")
+        print("test_video_coldopen.mp3", f"{cut / SR:.1f}s", "| sting", mv["intro_music"])
 else:
     body_ids = [t["i"] for t in turns if t["i"] < outro_from]
     outro_ids = [t["i"] for t in turns if t["i"] >= outro_from]
+    # podcast: classic full-jingle intro
     x, timing, marks = mix(body_ids, outro_ids)
-    I, P = master(x, ep / "audio_video.wav", ep / "podcast_spotify.mp3")
-    json.dump({"duration": round(len(x) / SR, 3), **marks, "turns": timing}, open(ep / "timing.json", "w"), ensure_ascii=False, indent=1)
-    print("podcast_spotify.mp3 + audio_video.wav", f"{len(x) / SR:.1f}s", "loudness", I, "LUFS, true peak", P)
+    I, P = master(x, ep / "audio_gen" / "_podcast.wav", ep / "podcast_spotify.mp3")
+    (ep / "audio_gen" / "_podcast.wav").unlink()
+    json.dump({"duration": round(len(x) / SR, 3), **marks, "turns": timing}, open(ep / "timing_podcast.json", "w"), ensure_ascii=False, indent=1)
+    print("podcast_spotify.mp3", f"{len(x) / SR:.1f}s", "loudness", I, "LUFS, true peak", P)
+    # video: cold open (hook first), short sting, same episode
+    cold = WELCOME is not None and WELCOME > 0
+    xv, tv, mv = mix(body_ids, outro_ids, cold=cold)
+    I, P = master(xv, ep / "audio_video.wav")
+    json.dump({"duration": round(len(xv) / SR, 3), **mv, "turns": tv}, open(ep / "timing.json", "w"), ensure_ascii=False, indent=1)
+    print("audio_video.wav", "(cold open)" if cold else "", f"{len(xv) / SR:.1f}s", "loudness", I, "LUFS, true peak", P)

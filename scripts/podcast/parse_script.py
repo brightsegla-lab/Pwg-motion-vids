@@ -1,7 +1,8 @@
 """Parse a Pflege-WG episode script ("Nora: …" / "Ben: …" turns, [Regie] tags) into dialogue.json.
 
 - Turns start with "Nora:" or "Ben:" (the names are never spoken).
-- [Intro-Musik] / [Outro-Musik] are montage markers, not generated.
+- [Intro-Musik] / [Outro-Musik] / [Countdown] are montage markers, not generated
+  ([Countdown] = a thinking pause with a ticking clock, placed by assemble.py).
 - German stage directions in [brackets] become English ElevenLabs v3 audio tags. An unknown
   tag stops the parse, so nothing is ever sent untranslated (add it to TAGS below).
 - A line that ends with "—" is interrupted; a line that starts with "—" interrupts the previous
@@ -17,14 +18,15 @@ TAGS = {
     "stolz": "proudly", "zögert": "hesitates", "schnell": "quickly", "beeindruckt": "impressed",
     "ernst": "serious", "ruhig": "calmly", "flüstert": "whispers", "lacht leise": "chuckles",
     "überrascht": "surprised", "begeistert": "excited", "genervt": "annoyed", "räuspert sich": "clears throat",
+    "stöhnt": "groans", "unterbricht": "interrupting",
 }
-MARKERS = {"intro-musik": "intro", "outro-musik": "outro"}
+MARKERS = {"intro-musik": "intro", "outro-musik": "outro", "countdown": "countdown"}
 
 src, out = sys.argv[1], sys.argv[2]
 text = open(src, encoding="utf-8").read().replace("\f", "\n")
 # re-flow: join wrapped lines, keep turn starts and markers on their own line
 flat = re.sub(r"\s*\n\s*", " ", text)
-flat = re.sub(r"\s*(\[(?:Intro|Outro)-Musik\])\s*", r"\n\1\n", flat)
+flat = re.sub(r"\s*(\[(?:(?:Intro|Outro)-Musik|Countdown)\])\s*", r"\n\1\n", flat)
 flat = re.sub(r"\s+(?=(?:Nora|Ben):\s)", "\n", flat)
 
 turns, markers = [], []
@@ -37,7 +39,7 @@ def tagify(m):
     return m.group(0)
 
 for line in [l.strip() for l in flat.split("\n") if l.strip()]:
-    mk = re.fullmatch(r"\[(Intro|Outro)-Musik\]", line, re.I)
+    mk = re.fullmatch(r"\[(?:(?:Intro|Outro)-Musik|Countdown)\]", line, re.I)
     if mk:
         markers.append({"marker": MARKERS[mk.group(0)[1:-1].lower()], "before_turn": len(turns)})
         continue

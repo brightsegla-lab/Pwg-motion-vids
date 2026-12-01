@@ -1,0 +1,687 @@
+{
+ "turns": [
+  {
+   "i": 0,
+   "speaker": "Ben",
+   "text": "[lacht] Nora... ich muss das einfach sagen. Die Strümpfe stehen dir.",
+   "spoken": "Nora... ich muss das einfach sagen. Die Strümpfe stehen dir.",
+   "tts": "[laughs] Nora... ich muss das einfach sagen. Die Strümpfe stehen dir.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 1,
+   "speaker": "Nora",
+   "text": "[seufzt] Wette ist Wette. Ich hab verloren, ich trag sie. Eine ganze Woche.",
+   "spoken": "Wette ist Wette. Ich hab verloren, ich trag sie. Eine ganze Woche.",
+   "tts": "[sighs] Wette ist Wette. Ich hab verloren, ich trag sie. Eine ganze Woche.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 2,
+   "speaker": "Ben",
+   "text": "Und? Wie ist es?",
+   "spoken": "Und? Wie ist es?",
+   "tts": "Und? Wie ist es?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 3,
+   "speaker": "Nora",
+   "text": "Warm. Sehr warm. Aber heute hol ich mir meine Revanche.",
+   "spoken": "Warm. Sehr warm. Aber heute hol ich mir meine Revanche.",
+   "tts": "Warm. Sehr warm. Aber heute hol ich mir meine Revanche.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 4,
+   "speaker": "Ben",
+   "text": "Oh, da bin ich gespannt.",
+   "spoken": "Oh, da bin ich gespannt.",
+   "tts": "Oh, da bin ich gespannt.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 5,
+   "speaker": "Nora",
+   "text": "[warm] Willkommen zurück bei Pflege-WG, Folge fünf unserer Prophylaxen-Reihe! Heute geht's um die Kontrakturenprophylaxe. Und zwar als Duell.",
+   "spoken": "Willkommen zurück bei Pflege-WG, Folge fünf unserer Prophylaxen-Reihe! Heute geht's um die Kontrakturenprophylaxe. Und zwar als Duell.",
+   "tts": "[warmly] Willkommen zurück bei Pflege-WG, Folge fünf unserer Prophylaxen-Reihe! Heute geht's um die Kontrakturenprophylaxe. Und zwar als Duell.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 6,
+   "speaker": "Ben",
+   "text": "Fallbeispiel-Duell. Drei Fälle, abwechselnd. Wer richtig löst, kriegt den Punkt. Und am Ende kommt der Boss-Fall.",
+   "spoken": "Fallbeispiel-Duell. Drei Fälle, abwechselnd. Wer richtig löst, kriegt den Punkt. Und am Ende kommt der Boss-Fall.",
+   "tts": "Fallbeispiel-Duell. Drei Fälle, abwechselnd. Wer richtig löst, kriegt den Punkt. Und am Ende kommt der Boss-Fall.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 7,
+   "speaker": "Nora",
+   "text": "Und wer verliert, trägt nächste Woche die Strümpfe.",
+   "spoken": "Und wer verliert, trägt nächste Woche die Strümpfe.",
+   "tts": "Und wer verliert, trägt nächste Woche die Strümpfe.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 8,
+   "speaker": "Ben",
+   "text": "[lacht] Ich hab keine Angst.",
+   "spoken": "Ich hab keine Angst.",
+   "tts": "[laughs] Ich hab keine Angst.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 9,
+   "speaker": "Nora",
+   "text": "Kurz die Basis, damit's fair ist. Eine Kontraktur ist eine Dauerverkürzung von Muskeln und Gewebe. Das Gelenk lässt sich nicht mehr voll beugen oder strecken, im schlimmsten Fall wird es steif.",
+   "spoken": "Kurz die Basis, damit's fair ist. Eine Kontraktur ist eine Dauerverkürzung von Muskeln und Gewebe. Das Gelenk lässt sich nicht mehr voll beugen oder strecken, im schlimmsten Fall wird es steif.",
+   "tts": "Kurz die Basis, damit's fair ist. Eine Kontraktur ist eine Dauerverkürzung von Muskeln und Gewebe. Das Gelenk lässt sich nicht mehr voll beugen oder strecken, im schlimmsten Fall wird es steif.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 10,
+   "speaker": "Ben",
+   "text": "Und das geht schneller, als viele denken, oder?",
+   "spoken": "Und das geht schneller, als viele denken, oder?",
+   "tts": "Und das geht schneller, als viele denken, oder?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 11,
+   "speaker": "Nora",
+   "text": "Viel schneller. Erste Veränderungen können schon nach vier bis vierzehn Tagen anfangen. Eine richtige Kontraktur nach etwa zwei Monaten. Wie schnell genau, hängt vom Allgemeinzustand ab.",
+   "spoken": "Viel schneller. Erste Veränderungen können schon nach vier bis vierzehn Tagen anfangen. Eine richtige Kontraktur nach etwa zwei Monaten. Wie schnell genau, hängt vom Allgemeinzustand ab.",
+   "tts": "Viel schneller. Erste Veränderungen können schon nach vier bis vierzehn Tagen anfangen. Eine richtige Kontraktur nach etwa zwei Monaten. Wie schnell genau, hängt vom Allgemeinzustand ab.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 12,
+   "speaker": "Ben",
+   "text": "Und die Ursachen teilt man ein in... neurogen, dermatogen, myogen...",
+   "spoken": "Und die Ursachen teilt man ein in... neurogen, dermatogen, myogen...",
+   "tts": "Und die Ursachen teilt man ein in... neurogen, dermatogen, myogen...",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 13,
+   "speaker": "Nora",
+   "text": "Genau. Neurogen, also durch Lähmungen oder Spastik. Dermatogen, durch Narben, zum Beispiel nach Verbrennungen. Myogen, durch verkürzte Muskeln. Dazu kommen Veränderungen am Gelenk selbst, und manche Lehrbücher nennen auch psychogen, etwa bei Depression und Antriebslosigkeit.",
+   "spoken": "Genau. Neurogen, also durch Lähmungen oder Spastik. Dermatogen, durch Narben, zum Beispiel nach Verbrennungen. Myogen, durch verkürzte Muskeln. Dazu kommen Veränderungen am Gelenk selbst, und manche Lehrbücher nennen auch psychogen, etwa bei Depression und Antriebslosigkeit.",
+   "tts": "Genau. Neurogen, also durch Lähmungen oder Spastik. Dermatogen, durch Narben, zum Beispiel nach Verbrennungen. Myogen, durch verkürzte Muskeln. Dazu kommen Veränderungen am Gelenk selbst, und manche Lehrbücher nennen auch psychogen, etwa bei Depression und Antriebslosigkeit.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 14,
+   "speaker": "Ben",
+   "text": "Okay. Ich bin bereit. Fall eins geht an mich.",
+   "spoken": "Okay. Ich bin bereit. Fall eins geht an mich.",
+   "tts": "Okay. Ich bin bereit. Fall eins geht an mich.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 15,
+   "speaker": "Nora",
+   "text": "Frau S., vor zwei Wochen Schlaganfall. Rechtsseitige Hemiparese. Dir fällt auf: Ihre rechte Hand liegt ständig zur Faust geballt, der Ellenbogen ist gebeugt. Welche Art Kontraktur droht, und was machst du?",
+   "spoken": "Frau S., vor zwei Wochen Schlaganfall. Rechtsseitige Hemiparese. Dir fällt auf: Ihre rechte Hand liegt ständig zur Faust geballt, der Ellenbogen ist gebeugt. Welche Art Kontraktur droht, und was machst du?",
+   "tts": "Frau S., vor zwei Wochen Schlaganfall. Rechtsseitige Hemiparese. Dir fällt auf: Ihre rechte Hand liegt ständig zur Faust geballt, der Ellenbogen ist gebeugt. Welche Art Kontraktur droht, und was machst du?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 16,
+   "speaker": "Ben",
+   "text": "Neurogen, wegen der Lähmung. Ich mache passive Bewegungsübungen: Finger, Handgelenk, Ellenbogen, Schulter. Ganz vorsichtig, jede Bewegung etwa fünfmal, und danach immer zurück in die Neutralstellung.",
+   "spoken": "Neurogen, wegen der Lähmung. Ich mache passive Bewegungsübungen: Finger, Handgelenk, Ellenbogen, Schulter. Ganz vorsichtig, jede Bewegung etwa fünfmal, und danach immer zurück in die Neutralstellung.",
+   "tts": "Neurogen, wegen der Lähmung. Ich mache passive Bewegungsübungen: Finger, Handgelenk, Ellenbogen, Schulter. Ganz vorsichtig, jede Bewegung etwa fünfmal, und danach immer zurück in die Neutralstellung.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 17,
+   "speaker": "Nora",
+   "text": "Und bei der Lagerung?",
+   "spoken": "Und bei der Lagerung?",
+   "tts": "Und bei der Lagerung?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 18,
+   "speaker": "Ben",
+   "text": "Die Hand nicht in der Faust liegen lassen, sondern in Schalenstellung lagern, der Daumen gegenüber vom Zeigefinger. Und ich frag, ob die Physiotherapie schon eingebunden ist.",
+   "spoken": "Die Hand nicht in der Faust liegen lassen, sondern in Schalenstellung lagern, der Daumen gegenüber vom Zeigefinger. Und ich frag, ob die Physiotherapie schon eingebunden ist.",
+   "tts": "Die Hand nicht in der Faust liegen lassen, sondern in Schalenstellung lagern, der Daumen gegenüber vom Zeigefinger. Und ich frag, ob die Physiotherapie schon eingebunden ist.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 19,
+   "speaker": "Nora",
+   "text": "Bonusfrage: Passiv ist die eine Stufe. Welche gibt's noch?",
+   "spoken": "Bonusfrage: Passiv ist die eine Stufe. Welche gibt's noch?",
+   "tts": "Bonusfrage: Passiv ist die eine Stufe. Welche gibt's noch?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 20,
+   "speaker": "Ben",
+   "text": "Aktiv-assistiv, wenn ich nur unterstütze. Aktiv, wenn sie's allein schafft. Und resistiv, gegen einen Widerstand.",
+   "spoken": "Aktiv-assistiv, wenn ich nur unterstütze. Aktiv, wenn sie's allein schafft. Und resistiv, gegen einen Widerstand.",
+   "tts": "Aktiv-assistiv, wenn ich nur unterstütze. Aktiv, wenn sie's allein schafft. Und resistiv, gegen einen Widerstand.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 21,
+   "speaker": "Nora",
+   "text": "[beeindruckt] Sauber. Und welche Stufe passt, hängt von ihren Ressourcen ab. Punkt für dich. Eins zu null.",
+   "spoken": "Sauber. Und welche Stufe passt, hängt von ihren Ressourcen ab. Punkt für dich. Eins zu null.",
+   "tts": "[impressed] Sauber. Und welche Stufe passt, hängt von ihren Ressourcen ab. Punkt für dich. Eins zu null.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 22,
+   "speaker": "Ben",
+   "text": "[zufrieden] Fall zwei. Herr B., bettlägerig, liegt seit Tagen auf dem Rücken. Die schwere Bettdecke drückt auf seine Füße, die Füße hängen nach unten weg. Er kann sie kaum noch Richtung Schienbein ziehen.",
+   "spoken": "Fall zwei. Herr B., bettlägerig, liegt seit Tagen auf dem Rücken. Die schwere Bettdecke drückt auf seine Füße, die Füße hängen nach unten weg. Er kann sie kaum noch Richtung Schienbein ziehen.",
+   "tts": "[satisfied] Fall zwei. Herr B., bettlägerig, liegt seit Tagen auf dem Rücken. Die schwere Bettdecke drückt auf seine Füße, die Füße hängen nach unten weg. Er kann sie kaum noch Richtung Schienbein ziehen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 23,
+   "speaker": "Nora",
+   "text": "[lacht] Ah, den kenn ich.",
+   "spoken": "Ah, den kenn ich.",
+   "tts": "[laughs] Ah, den kenn ich.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 24,
+   "speaker": "Nora",
+   "text": "Das ist ein drohender Spitzfuß, eine Sonderform der Beugekontraktur. Erstens: ein Bettbogen, damit die Decke nicht mehr auf den Füßen liegt. Zweitens: Füße im NeunzigGrad-Winkel lagern, mit einer gepolsterten Fußstütze. Drittens: Übungen am Sprunggelenk, und wenn er kann, soll er selbst die Zehen heranziehen.",
+   "spoken": "Das ist ein drohender Spitzfuß, eine Sonderform der Beugekontraktur. Erstens: ein Bettbogen, damit die Decke nicht mehr auf den Füßen liegt. Zweitens: Füße im NeunzigGrad-Winkel lagern, mit einer gepolsterten Fußstütze. Drittens: Übungen am Sprunggelenk, und wenn er kann, soll er selbst die Zehen heranziehen.",
+   "tts": "Das ist ein drohender Spitzfuß, eine Sonderform der Beugekontraktur. Erstens: ein Bettbogen, damit die Decke nicht mehr auf den Füßen liegt. Zweitens: Füße im NeunzigGrad-Winkel lagern, mit einer gepolsterten Fußstütze. Drittens: Übungen am Sprunggelenk, und wenn er kann, soll er selbst die Zehen heranziehen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 25,
+   "speaker": "Ben",
+   "text": "[schnell] Moment, die Fußstütze! Ist da nicht ein Haken dran?",
+   "spoken": "Moment, die Fußstütze! Ist da nicht ein Haken dran?",
+   "tts": "[quickly] Moment, die Fußstütze! Ist da nicht ein Haken dran?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 26,
+   "speaker": "Nora",
+   "text": "Doch. Ein dauerhafter Widerstand am Fußende kann die Durchblutung stören, und dann droht ein...",
+   "spoken": "Doch. Ein dauerhafter Widerstand am Fußende kann die Durchblutung stören, und dann droht ein...",
+   "tts": "Doch. Ein dauerhafter Widerstand am Fußende kann die Durchblutung stören, und dann droht ein...",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 27,
+   "speaker": "Ben",
+   "text": "...Dekubitus. Folge eins lässt grüßen.",
+   "spoken": "...Dekubitus. Folge eins lässt grüßen.",
+   "tts": "...Dekubitus. Folge eins lässt grüßen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 28,
+   "speaker": "Nora",
+   "text": "[lacht] Genau. Also regelmäßig die Haut an den Fersen kontrollieren. Eins zu eins.",
+   "spoken": "Genau. Also regelmäßig die Haut an den Fersen kontrollieren. Eins zu eins.",
+   "tts": "[laughs] Genau. Also regelmäßig die Haut an den Fersen kontrollieren. Eins zu eins.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 29,
+   "speaker": "Ben",
+   "text": "Gut. Fall drei, für mich. Her damit.",
+   "spoken": "Gut. Fall drei, für mich. Her damit.",
+   "tts": "Gut. Fall drei, für mich. Her damit.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 30,
+   "speaker": "Nora",
+   "text": "Frau L., gestern eine Hüft-OP. Sie hat Schmerzen und liegt ganz verkrampft in Schonhaltung. Du willst ihr helfen. Welche Übungen machst du mit ihr?",
+   "spoken": "Frau L., gestern eine Hüft-OP. Sie hat Schmerzen und liegt ganz verkrampft in Schonhaltung. Du willst ihr helfen. Welche Übungen machst du mit ihr?",
+   "tts": "Frau L., gestern eine Hüft-OP. Sie hat Schmerzen und liegt ganz verkrampft in Schonhaltung. Du willst ihr helfen. Welche Übungen machst du mit ihr?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 31,
+   "speaker": "Ben",
+   "text": "Okay... Schonhaltung, also Bewegung. Ich mache Bewegungsübungen an der Hüfte, Bein abspreizen, leicht drehen...",
+   "spoken": "Okay... Schonhaltung, also Bewegung. Ich mache Bewegungsübungen an der Hüfte, Bein abspreizen, leicht drehen...",
+   "tts": "Okay... Schonhaltung, also Bewegung. Ich mache Bewegungsübungen an der Hüfte, Bein abspreizen, leicht drehen...",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 32,
+   "speaker": "Nora",
+   "text": "[unterbricht] Stopp, stopp, stopp!",
+   "spoken": "Stopp, stopp, stopp!",
+   "tts": "[interrupting] Stopp, stopp, stopp!",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 33,
+   "speaker": "Ben",
+   "text": "Was?",
+   "spoken": "Was?",
+   "tts": "Was?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 34,
+   "speaker": "Nora",
+   "text": "Direkt nach einer Hüft-OP keine Bewegungsübungen an der Hüfte. Das Gelenk könnte luxieren, also rausspringen.",
+   "spoken": "Direkt nach einer Hüft-OP keine Bewegungsübungen an der Hüfte. Das Gelenk könnte luxieren, also rausspringen.",
+   "tts": "Direkt nach einer Hüft-OP keine Bewegungsübungen an der Hüfte. Das Gelenk könnte luxieren, also rausspringen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 35,
+   "speaker": "Ben",
+   "text": "[stöhnt] Nein... das war die Falle.",
+   "spoken": "Nein... das war die Falle.",
+   "tts": "[groans] Nein... das war die Falle.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 36,
+   "speaker": "Nora",
+   "text": "Das war die Falle. Was geht stattdessen?",
+   "spoken": "Das war die Falle. Was geht stattdessen?",
+   "tts": "Das war die Falle. Was geht stattdessen?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 37,
+   "speaker": "Ben",
+   "text": "[seufzt] Schmerzen ernst nehmen und dem Arzt melden, weil Schmerzen die Schonhaltung fördern. Am besten Schmerzmittel, die nicht stark sedieren, sonst bewegt sie sich noch weniger. Und Übungen an Füßen, Händen und Armen. Was an der Hüfte erlaubt ist, legt die Physiotherapie fest.",
+   "spoken": "Schmerzen ernst nehmen und dem Arzt melden, weil Schmerzen die Schonhaltung fördern. Am besten Schmerzmittel, die nicht stark sedieren, sonst bewegt sie sich noch weniger. Und Übungen an Füßen, Händen und Armen. Was an der Hüfte erlaubt ist, legt die Physiotherapie fest.",
+   "tts": "[sighs] Schmerzen ernst nehmen und dem Arzt melden, weil Schmerzen die Schonhaltung fördern. Am besten Schmerzmittel, die nicht stark sedieren, sonst bewegt sie sich noch weniger. Und Übungen an Füßen, Händen und Armen. Was an der Hüfte erlaubt ist, legt die Physiotherapie fest.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 38,
+   "speaker": "Nora",
+   "text": "Gute Rettung, aber der Punkt geht an mich. Zwei zu eins.",
+   "spoken": "Gute Rettung, aber der Punkt geht an mich. Zwei zu eins.",
+   "tts": "Gute Rettung, aber der Punkt geht an mich. Zwei zu eins.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 39,
+   "speaker": "Ben",
+   "text": "[seufzt] Die Strümpfe kommen näher.",
+   "spoken": "Die Strümpfe kommen näher.",
+   "tts": "[sighs] Die Strümpfe kommen näher.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 40,
+   "speaker": "Nora",
+   "text": "[lacht] Und jetzt: der Boss-Fall. Der zählt doppelt, und wir antworten abwechselnd.",
+   "spoken": "Und jetzt: der Boss-Fall. Der zählt doppelt, und wir antworten abwechselnd.",
+   "tts": "[laughs] Und jetzt: der Boss-Fall. Der zählt doppelt, und wir antworten abwechselnd.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 41,
+   "speaker": "Ben",
+   "text": "Los.",
+   "spoken": "Los.",
+   "tts": "Los.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 42,
+   "speaker": "Nora",
+   "text": "Herr M., achtundsiebzig, depressiv und antriebslos. Er liegt seit zehn Tagen fast nur im Bett, auf einer superweichen Matratze. Damit es bequem ist, liegt eine dicke Rolle unter seinen Kniekehlen, die Knie sind dauerhaft angewinkelt. Findet alle Risiken und alle Fehler.",
+   "spoken": "Herr M., achtundsiebzig, depressiv und antriebslos. Er liegt seit zehn Tagen fast nur im Bett, auf einer superweichen Matratze. Damit es bequem ist, liegt eine dicke Rolle unter seinen Kniekehlen, die Knie sind dauerhaft angewinkelt. Findet alle Risiken und alle Fehler.",
+   "tts": "Herr M., achtundsiebzig, depressiv und antriebslos. Er liegt seit zehn Tagen fast nur im Bett, auf einer superweichen Matratze. Damit es bequem ist, liegt eine dicke Rolle unter seinen Kniekehlen, die Knie sind dauerhaft angewinkelt. Findet alle Risiken und alle Fehler.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 43,
+   "speaker": "Ben",
+   "text": "Ich fang an: Immobilität. Seit zehn Tagen, da können die ersten Veränderungen schon da sein.",
+   "spoken": "Ich fang an: Immobilität. Seit zehn Tagen, da können die ersten Veränderungen schon da sein.",
+   "tts": "Ich fang an: Immobilität. Seit zehn Tagen, da können die ersten Veränderungen schon da sein.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 44,
+   "speaker": "Nora",
+   "text": "Die Psyche. Depression und Antriebslosigkeit. Er bewegt sich nicht von selbst.",
+   "spoken": "Die Psyche. Depression und Antriebslosigkeit. Er bewegt sich nicht von selbst.",
+   "tts": "Die Psyche. Depression und Antriebslosigkeit. Er bewegt sich nicht von selbst.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 45,
+   "speaker": "Ben",
+   "text": "Die Rolle unter den Knien! Die Knie bleiben dauerhaft gebeugt, das fördert eine Beugekontraktur. Die Knie sollen möglichst gestreckt liegen.",
+   "spoken": "Die Rolle unter den Knien! Die Knie bleiben dauerhaft gebeugt, das fördert eine Beugekontraktur. Die Knie sollen möglichst gestreckt liegen.",
+   "tts": "Die Rolle unter den Knien! Die Knie bleiben dauerhaft gebeugt, das fördert eine Beugekontraktur. Die Knie sollen möglichst gestreckt liegen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 46,
+   "speaker": "Nora",
+   "text": "Und die superweiche Matratze. Keine Superweichlagerung, sonst sinkt er ein und bewegt sich noch weniger.",
+   "spoken": "Und die superweiche Matratze. Keine Superweichlagerung, sonst sinkt er ein und bewegt sich noch weniger.",
+   "tts": "Und die superweiche Matratze. Keine Superweichlagerung, sonst sinkt er ein und bewegt sich noch weniger.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 47,
+   "speaker": "Ben",
+   "text": "Maßnahme: Mobilisation. Mindestens einmal pro Schicht ein Wechsel zwischen Stehen und Liegen.",
+   "spoken": "Maßnahme: Mobilisation. Mindestens einmal pro Schicht ein Wechsel zwischen Stehen und Liegen.",
+   "tts": "Maßnahme: Mobilisation. Mindestens einmal pro Schicht ein Wechsel zwischen Stehen und Liegen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 48,
+   "speaker": "Nora",
+   "text": "Und Übungen in den Alltag einbauen. Zum Beispiel: Er trocknet sich Schultern und Beine selbst ab. Das dauert länger, aber er streckt sich dabei.",
+   "spoken": "Und Übungen in den Alltag einbauen. Zum Beispiel: Er trocknet sich Schultern und Beine selbst ab. Das dauert länger, aber er streckt sich dabei.",
+   "tts": "Und Übungen in den Alltag einbauen. Zum Beispiel: Er trocknet sich Schultern und Beine selbst ab. Das dauert länger, aber er streckt sich dabei.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 49,
+   "speaker": "Ben",
+   "text": "Wie beim Haarekämmen. Wenn der Patient sich mit Hilfe selbst kämmt, bewegt er Finger, Hand, Ellenbogen und Schulter.",
+   "spoken": "Wie beim Haarekämmen. Wenn der Patient sich mit Hilfe selbst kämmt, bewegt er Finger, Hand, Ellenbogen und Schulter.",
+   "tts": "Wie beim Haarekämmen. Wenn der Patient sich mit Hilfe selbst kämmt, bewegt er Finger, Hand, Ellenbogen und Schulter.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 50,
+   "speaker": "Nora",
+   "text": "[lacht] Du hast Thieme gelesen.",
+   "spoken": "Du hast Thieme gelesen.",
+   "tts": "[laughs] Du hast Thieme gelesen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 51,
+   "speaker": "Ben",
+   "text": "Ich hab mich vorbereitet! Letzter Punkt: Ich frag ihn bei jeder Übung nach Schmerzen, erkläre ihm vorher, was ich mache, und dokumentiere alles.",
+   "spoken": "Ich hab mich vorbereitet! Letzter Punkt: Ich frag ihn bei jeder Übung nach Schmerzen, erkläre ihm vorher, was ich mache, und dokumentiere alles.",
+   "tts": "Ich hab mich vorbereitet! Letzter Punkt: Ich frag ihn bei jeder Übung nach Schmerzen, erkläre ihm vorher, was ich mache, und dokumentiere alles.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 52,
+   "speaker": "Nora",
+   "text": "Genau das zählt, gerade weil er motiviert werden muss. [kurze Pause] Okay... den Boss-Fall haben wir eindeutig zusammen gelöst.",
+   "spoken": "Genau das zählt, gerade weil er motiviert werden muss. Okay... den Boss-Fall haben wir eindeutig zusammen gelöst.",
+   "tts": "Genau das zählt, gerade weil er motiviert werden muss. [short pause] Okay... den Boss-Fall haben wir eindeutig zusammen gelöst.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 53,
+   "speaker": "Ben",
+   "text": "Also doppelter Punkt für beide. Das heißt... vier zu drei.",
+   "spoken": "Also doppelter Punkt für beide. Das heißt... vier zu drei.",
+   "tts": "Also doppelter Punkt für beide. Das heißt... vier zu drei.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 54,
+   "speaker": "Nora",
+   "text": "Für mich.",
+   "spoken": "Für mich.",
+   "tts": "Für mich.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 55,
+   "speaker": "Ben",
+   "text": "[stöhnt] Für dich.",
+   "spoken": "Für dich.",
+   "tts": "[groans] Für dich.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 56,
+   "speaker": "Nora",
+   "text": "[lacht] Revanche geglückt. Nächste Woche,",
+   "spoken": "Revanche geglückt. Nächste Woche,",
+   "tts": "[laughs] Revanche geglückt. Nächste Woche,",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 57,
+   "speaker": "Ben",
+   "text": "deine Strümpfe.",
+   "spoken": "deine Strümpfe.",
+   "tts": "deine Strümpfe.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 58,
+   "speaker": "Ben",
+   "text": "Ich hätte bei der Hüfte einfach die Klappe halten sollen.",
+   "spoken": "Ich hätte bei der Hüfte einfach die Klappe halten sollen.",
+   "tts": "Ich hätte bei der Hüfte einfach die Klappe halten sollen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 59,
+   "speaker": "Nora",
+   "text": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung.",
+   "spoken": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung.",
+   "tts": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 60,
+   "speaker": "Ben",
+   "text": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal, immer zurück in die Neutralstellung, und immer nach Schmerzen fragen.",
+   "spoken": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal, immer zurück in die Neutralstellung, und immer nach Schmerzen fragen.",
+   "tts": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal, immer zurück in die Neutralstellung, und immer nach Schmerzen fragen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 61,
+   "speaker": "Nora",
+   "text": "Richtig lagern: Gelenke möglichst in Neutral-Null-Stellung, keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen.",
+   "spoken": "Richtig lagern: Gelenke möglichst in Neutral-Null-Stellung, keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen.",
+   "tts": "Richtig lagern: Gelenke möglichst in Neutral-Null-Stellung, keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 62,
+   "speaker": "Ben",
+   "text": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist.",
+   "spoken": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist.",
+   "tts": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 63,
+   "speaker": "Ben",
+   "text": "So, das war's für heute von uns.",
+   "spoken": "So, das war's für heute von uns.",
+   "tts": "So, das war's für heute von uns.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 64,
+   "speaker": "Nora",
+   "text": "Falls ihr bis hierhin durchgehalten habt, [lacht] Respekt, ehrlich.",
+   "spoken": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
+   "tts": "Falls ihr bis hierhin durchgehalten habt, [laughs] Respekt, ehrlich.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 65,
+   "speaker": "Ben",
+   "text": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "spoken": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "tts": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "interrupted": true,
+   "interrupts": false
+  },
+  {
+   "i": 66,
+   "speaker": "Nora",
+   "text": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "spoken": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "tts": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "interrupted": false,
+   "interrupts": true
+  },
+  {
+   "i": 67,
+   "speaker": "Ben",
+   "text": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "spoken": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "tts": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "interrupted": true,
+   "interrupts": false
+  },
+  {
+   "i": 68,
+   "speaker": "Nora",
+   "text": "[lacht] Was regelmäßig vorkommt—",
+   "spoken": "Was regelmäßig vorkommt—",
+   "tts": "[laughs] Was regelmäßig vorkommt—",
+   "interrupted": true,
+   "interrupts": false
+  },
+  {
+   "i": 69,
+   "speaker": "Ben",
+   "text": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "spoken": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "tts": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "interrupted": false,
+   "interrupts": true
+  },
+  {
+   "i": 70,
+   "speaker": "Nora",
+   "text": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "spoken": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "tts": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 71,
+   "speaker": "Ben",
+   "text": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "spoken": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "tts": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 72,
+   "speaker": "Nora",
+   "text": "Macht's gut, tschüss zusammen!",
+   "spoken": "Macht's gut, tschüss zusammen!",
+   "tts": "Macht's gut, tschüss zusammen!",
+   "interrupted": false,
+   "interrupts": false
+  }
+ ],
+ "markers": [
+  {
+   "marker": "intro",
+   "before_turn": 0
+  },
+  {
+   "marker": "countdown",
+   "before_turn": 16
+  },
+  {
+   "marker": "countdown",
+   "before_turn": 24
+  },
+  {
+   "marker": "countdown",
+   "before_turn": 31
+  },
+  {
+   "marker": "countdown",
+   "before_turn": 43
+  },
+  {
+   "marker": "outro",
+   "before_turn": 73
+  }
+ ]
+}
