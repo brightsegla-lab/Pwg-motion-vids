@@ -147,7 +147,7 @@ psychogen, etwa bei Depressionen
 und Antriebslosigkeit.
 
 34
-00:01:40,720 --> 00:01:42,300
+00:01:40,740 --> 00:01:42,300
 Okay, ich bin bereit.
 
 35
@@ -229,571 +229,556 @@ Welche gibt's noch?
 Aktiv assistiv, wenn ich nur unterstütze.
 
 53
-00:02:40,440 --> 00:02:42,180
-Aktiv, wenn sie's allein schafft.
+00:02:40,440 --> 00:02:45,100
+Aktiv, wenn sie's allein schafft und
+resistiv gegen einen Widerstand.
 
 54
-00:02:42,740 --> 00:02:45,100
-Und resistiv gegen einen Widerstand.
-
-55
 00:02:45,700 --> 00:02:46,280
 Sauber.
 
-56
+55
 00:02:46,920 --> 00:02:49,660
 Und welche Stufe passt, hängt von
 ihren Ressourcen ab.
 
-57
+56
 00:02:49,960 --> 00:02:50,600
 Punkt für dich.
 
-58
+57
 00:02:50,880 --> 00:02:51,520
 Eins zu null.
 
-59
+58
 00:02:52,060 --> 00:02:57,020
 Fall zwei: Herr B., bettlägerig, liegt
 seit Tagen auf dem Rücken.
 
-60
+59
 00:02:57,680 --> 00:03:00,060
 Die schwere Bettdecke drückt
 auf seine Füße.
 
-61
-00:03:00,480 --> 00:03:02,120
+60
+00:03:00,500 --> 00:03:02,120
 Die Füße hängen nach unten weg.
 
-62
+61
 00:03:02,720 --> 00:03:04,920
 Er kann sie kaum noch Richtung
 Schienbein ziehen.
 
-63
+62
 00:03:06,080 --> 00:03:06,800
 Den kenn ich.
 
-64
+63
 00:03:13,100 --> 00:03:17,200
 Das ist ein drohender Spitzfuß, eine
 Sonderform der Beugekontraktur.
 
-65
+64
 00:03:18,280 --> 00:03:22,320
 Erstens: Ein Bettbogen, damit die Decke
 nicht mehr auf den Füßen liegt.
 
-66
+65
 00:03:23,260 --> 00:03:23,800
 Zweitens:
 
-67
+66
 00:03:24,600 --> 00:03:28,740
 Füße im 90-Grad-Winkel lagern mit
 einer gepolsterten Fußstütze.
 
-68
+67
 00:03:30,140 --> 00:03:30,620
 Drittens:
 
+68
+00:03:31,440 --> 00:03:36,120
+Übungen am Sprunggelenk und wenn er kann, soll
+er selbst die Zehen heranziehen.
+
 69
-00:03:31,440 --> 00:03:32,740
-Übungen am Sprunggelenk.
-
-70
-00:03:33,040 --> 00:03:36,120
-Und wenn er kann, soll er selbst
-die Zehen heranziehen.
-
-71
 00:03:36,720 --> 00:03:38,020
 Moment, die Fußstütze.
 
-72
+70
 00:03:38,600 --> 00:03:39,680
 Ist da nicht ein Haken dran?
 
-73
+71
 00:03:40,560 --> 00:03:40,780
 Doch.
 
-74
+72
 00:03:41,340 --> 00:03:46,620
 Ein dauerhafter Widerstand am Fußende kann die
 Durchblutung stören und dann droht
 
-75
+73
 00:03:46,740 --> 00:03:47,020
 ein?
 
-76
+74
 00:03:47,480 --> 00:03:48,300
 Dekubitus.
 
-77
+75
 00:03:48,940 --> 00:03:50,440
 Folge eins lässt grüßen.
 
-78
+76
 00:03:51,620 --> 00:03:51,940
 Genau.
 
-79
+77
 00:03:52,620 --> 00:03:55,680
 Also regelmäßig die Haut an den
 Fersen kontrollieren.
 
-80
+78
 00:03:56,440 --> 00:03:57,200
 Eins zu eins.
 
-81
+79
 00:03:57,700 --> 00:03:57,960
 Gut.
 
-82
+80
 00:03:58,500 --> 00:03:59,580
 Fall drei für mich.
 
-83
+81
 00:04:00,020 --> 00:04:00,520
 Her damit.
 
-84
+82
 00:04:01,520 --> 00:04:02,120
 Frau L.
 
-85
+83
 00:04:02,600 --> 00:04:03,920
 Gestern eine Hüft-OP.
 
-86
+84
 00:04:04,560 --> 00:04:07,620
 Sie hat Schmerzen und liegt ganz
 verkrampft in Schonhaltung.
 
-87
+85
 00:04:08,200 --> 00:04:09,080
 Du willst ihr helfen.
 
-88
+86
 00:04:09,800 --> 00:04:11,180
 Welche Übungen machst du mit ihr?
 
-89
+87
 00:04:17,120 --> 00:04:17,459
 Okay.
 
-90
+88
 00:04:18,420 --> 00:04:20,120
 Schonhaltung, also Bewegung.
 
-91
+89
 00:04:20,920 --> 00:04:22,900
 Ich mache Bewegungsübungen an der Hüfte.
 
-92
+90
 00:04:23,380 --> 00:04:25,700
 Bein abspreizen, leicht drehen.
 
-93
+91
 00:04:26,340 --> 00:04:27,240
 Stopp, stopp, stopp.
 
-94
+92
 00:04:27,840 --> 00:04:28,120
 Was?
 
-95
+93
 00:04:28,880 --> 00:04:32,460
 Direkt nach einer Hüft-OP keine
 Bewegungsübungen an der Hüfte.
 
-96
+94
 00:04:33,020 --> 00:04:35,720
 Das Gelenk könnte luxieren,
 also rausspringen.
 
-97
+95
 00:04:36,160 --> 00:04:36,300
 Ach,
 
-98
+96
 00:04:37,080 --> 00:04:37,580
 nein.
 
-99
+97
 00:04:38,420 --> 00:04:39,420
 Das war die Falle.
 
-100
+98
 00:04:40,260 --> 00:04:41,100
 Das war die Falle.
 
-101
+99
 00:04:41,800 --> 00:04:42,660
 Was geht stattdessen?
 
-102
+100
 00:04:43,540 --> 00:04:48,260
 Schmerzen ernst nehmen und dem Arzt melden, weil
 Schmerzen die Schonhaltung fördern.
 
-103
+101
 00:04:48,880 --> 00:04:53,020
 Am besten Schmerzmittel, die nicht stark
 sedieren, sonst bewegt sie sich noch
 
-104
+102
 00:04:53,060 --> 00:04:53,460
 weniger.
 
-105
-00:04:53,980 --> 00:04:56,740
+103
+00:04:53,980 --> 00:04:56,720
 Und Übungen an Füßen, Händen und Armen.
 
-106
+104
 00:04:57,440 --> 00:05:00,600
 Was an der Hüfte erlaubt ist, legt
 die Physiotherapie fest.
 
-107
+105
 00:05:01,040 --> 00:05:03,720
 Gute Rettung, aber der Punkt geht an mich.
 
-108
+106
 00:05:04,220 --> 00:05:05,040
 Zwei zu eins.
 
-109
+107
 00:05:05,880 --> 00:05:07,220
 Die Strümpfe kommen näher.
 
-110
+108
 00:05:09,100 --> 00:05:10,940
 Und jetzt der Boss-Fall.
 
-111
+109
 00:05:11,540 --> 00:05:14,180
 Der zählt doppelt und wir
 antworten abwechselnd.
 
-112
+110
 00:05:14,640 --> 00:05:14,960
 Los.
 
-113
+111
 00:05:15,460 --> 00:05:19,100
 Herr M., 78, depressiv und antriebslos.
 
-114
+112
 00:05:19,680 --> 00:05:23,840
 Er liegt seit zehn Tagen fast nur im Bett
 auf einer super weichen Matratze.
 
-115
+113
 00:05:24,600 --> 00:05:28,000
 Damit es bequem ist, liegt eine dicke
 Rolle unter seinen Kniekehlen.
 
-116
+114
 00:05:28,400 --> 00:05:30,260
 Die Knie sind dauerhaft angewinkelt.
 
-117
+115
 00:05:31,040 --> 00:05:33,340
 Findet alle Risiken und alle Fehler.
 
-118
+116
 00:05:39,240 --> 00:05:39,800
 Ich fang an.
 
-119
+117
 00:05:40,520 --> 00:05:41,420
 Immobilität.
 
-120
+118
 00:05:42,400 --> 00:05:45,980
 Seit zehn Tagen, da können die ersten
 Veränderungen schon da sein.
 
-121
-00:05:46,680 --> 00:05:47,300
+119
+00:05:46,680 --> 00:05:47,320
 Die Psyche.
 
-122
+120
 00:05:47,980 --> 00:05:50,040
 Depression und Antriebslosigkeit.
 
-123
+121
 00:05:50,820 --> 00:05:52,280
 Er bewegt sich nicht von selbst.
 
-124
+122
 00:05:52,940 --> 00:05:54,440
 Die Rolle unter den Knien.
 
-125
+123
 00:05:55,160 --> 00:05:57,040
 Die Knie bleiben dauerhaft gebeugt.
 
-126
+124
 00:05:57,380 --> 00:05:59,200
 Das fördert eine Beugekontraktur.
 
-127
+125
 00:05:59,760 --> 00:06:02,060
 Die Knie sollen möglichst
 gestreckt liegen.
 
-128
+126
 00:06:02,800 --> 00:06:04,520
 Und die super weiche Matratze.
 
-129
+127
 00:06:05,432 --> 00:06:09,812
 Keine Superweichlagerung, sonst sinkt er ein
 und bewegt sich noch weniger.
 
-130
+128
 00:06:10,612 --> 00:06:12,852
 Maßnahme: Mobilisation.
 
-131
+129
 00:06:13,652 --> 00:06:17,692
 Mindestens einmal pro Schicht ein Wechsel
 zwischen Stehen und Liegen.
 
-132
+130
 00:06:18,372 --> 00:06:20,312
 Und Übungen in den Alltag einbauen.
 
-133
+131
 00:06:20,852 --> 00:06:24,412
 Zum Beispiel: Er trocknet sich
 Schultern und Beine selbst ab.
 
-134
+132
 00:06:25,052 --> 00:06:27,552
 Das dauert länger, aber er
 streckt sich dabei.
 
-135
+133
 00:06:28,232 --> 00:06:29,232
 Wie beim Haarekämmen.
 
-136
+134
 00:06:29,992 --> 00:06:35,352
 Wenn der Patient sich mit Hilfe selbst kämmt,
 bewegt er Finger, Hand, Ellenbogen und
 
-137
+135
 00:06:35,432 --> 00:06:35,852
 Schulter.
 
-138
-00:06:37,212 --> 00:06:38,272
+136
+00:06:37,352 --> 00:06:38,432
 Du hast Thieme gelesen.
 
-139
-00:06:38,932 --> 00:06:40,072
+137
+00:06:39,072 --> 00:06:40,212
 Ich hab mich vorbereitet.
 
-140
-00:06:40,872 --> 00:06:41,552
+138
+00:06:41,032 --> 00:06:41,712
 Letzter Punkt:
 
-141
-00:06:42,352 --> 00:06:47,252
+139
+00:06:42,492 --> 00:06:47,412
 Ich frag ihn bei jeder Übung nach Schmerzen,
 erkläre ihm vorher, was ich mache und
 
-142
-00:06:47,312 --> 00:06:48,472
+140
+00:06:47,452 --> 00:06:48,612
 dokumentiere alles.
 
-143
-00:06:48,932 --> 00:06:51,772
+141
+00:06:49,052 --> 00:06:51,532
 Genau das zählt, grade weil er
 motiviert werden muss.
 
-144
-00:06:54,652 --> 00:06:54,872
-Okay,
-
-145
-00:06:55,712 --> 00:06:58,412
-den Boss-Fall haben wir
+142
+00:06:53,452 --> 00:06:57,272
+Okay, den Bossfall haben wir
 eindeutig zusammen gelöst.
 
-146
-00:06:58,892 --> 00:07:00,632
+143
+00:06:57,892 --> 00:06:59,552
 Also doppelter Punkt für beide.
 
-147
-00:07:00,772 --> 00:07:01,372
+144
+00:06:59,852 --> 00:07:00,452
 Das heißt,
 
-148
-00:07:02,172 --> 00:07:02,952
+145
+00:07:01,232 --> 00:07:02,252
 vier zu drei.
 
-149
-00:07:03,992 --> 00:07:04,452
+146
+00:07:03,032 --> 00:07:03,532
 Für mich.
 
-150
-00:07:05,612 --> 00:07:06,072
+147
+00:07:04,732 --> 00:07:05,272
 Für dich.
 
-151
-00:07:08,232 --> 00:07:09,132
+148
+00:07:06,872 --> 00:07:07,772
 Revanche geglückt.
 
-152
-00:07:09,671 --> 00:07:10,372
-Nächste Woche ...
+149
+00:07:08,372 --> 00:07:10,311
+Nächste Woche, Ben, deine Strümpfe.
 
-153
-00:07:11,432 --> 00:07:12,192
-Deine Strümpfe.
-
-154
-00:07:13,012 --> 00:07:15,652
+150
+00:07:10,872 --> 00:07:13,632
 Ich hätte bei der Hüfte einfach die
 Klappe halten sollen.
 
-155
-00:07:16,292 --> 00:07:17,192
-Fassen wir zusammen.
+151
+00:07:14,392 --> 00:07:15,212
+Fassen wir zusammen:
 
-156
-00:07:17,972 --> 00:07:21,252
+152
+00:07:15,992 --> 00:07:19,332
 Oberstes Gebot der
 Kontrakturenprophylaxe: Bewegung.
 
+153
+00:07:19,812 --> 00:07:20,792
+Aktiv, wo es geht,
+
+154
+00:07:21,492 --> 00:07:22,812
+passiv, wo es sein muss.
+
+155
+00:07:23,552 --> 00:07:28,952
+Jede Bewegung etwa fünfmal, immer zurück in
+die Neutralstellung und immer nach
+
+156
+00:07:28,972 --> 00:07:29,832
+Schmerzen fragen.
+
 157
-00:07:21,832 --> 00:07:22,912
-Aktiv, wo es geht.
-
-158
-00:07:23,272 --> 00:07:24,732
-Passiv, wo es sein muss.
-
-159
-00:07:25,452 --> 00:07:27,152
-Jede Bewegung etwa fünfmal.
-
-160
-00:07:27,512 --> 00:07:31,352
-Immer zurück in die Neutralstellung und
-immer nach Schmerzen fragen.
-
-161
-00:07:32,032 --> 00:07:32,892
+00:07:30,812 --> 00:07:31,612
 Richtig lagern.
 
-162
-00:07:33,372 --> 00:07:35,712
+158
+00:07:32,192 --> 00:07:34,792
 Gelenke möglichst in
 Neutral-Null-Stellung.
 
-163
-00:07:36,092 --> 00:07:39,292
+159
+00:07:35,312 --> 00:07:38,492
 Keine Rolle unter den Knien, keine
 Superweichlagerung.
 
-164
-00:07:39,952 --> 00:07:41,972
+160
+00:07:39,212 --> 00:07:41,112
 Bei Spitzfußgefahr ein Bettbogen.
 
-165
-00:07:42,472 --> 00:07:43,572
-Und nach einer Hüft-OP:
+161
+00:07:41,552 --> 00:07:46,872
+Und nach einer Hüft-OP: Finger weg von
+Hüftübungen, bis die Physio sagt, was erlaubt
 
-166
-00:07:44,312 --> 00:07:48,072
-Finger weg von Hüftübungen, bis die
-Physio sagt, was erlaubt ist.
+162
+00:07:46,932 --> 00:07:47,092
+ist.
 
-167
-00:07:48,512 --> 00:07:50,372
+163
+00:07:47,532 --> 00:07:49,392
 So, das war's für heute von uns.
 
-168
-00:07:51,432 --> 00:07:54,932
+164
+00:07:50,372 --> 00:07:53,852
 Falls ihr bis hierhin durchgehalten
 habt, Respekt, ehrlich.
 
-169
-00:07:55,452 --> 00:07:59,272
+165
+00:07:54,292 --> 00:07:58,132
 Und falls euch das was gebracht hat für die
 Ausbildung oder ihr einfach Lust auf
 
-170
-00:07:59,332 --> 00:07:59,772
-mehr habt ...
+166
+00:07:58,192 --> 00:07:58,632
+mehr habt-
 
-171
-00:08:00,192 --> 00:08:01,192
+167
+00:07:59,032 --> 00:08:00,052
 Dann abonniert uns gern.
 
-172
-00:08:01,372 --> 00:08:03,452
+168
+00:08:00,232 --> 00:08:02,292
 Kostet nix und ihr verpasst
 keine Folge mehr.
 
-173
-00:08:04,032 --> 00:08:08,692
+169
+00:08:02,812 --> 00:08:07,452
 Und wenn ihr noch Fragen habt zum Thema oder was
 unklar war oder ihr wollt einfach
 
-174
-00:08:08,732 --> 00:08:10,992
+170
+00:08:07,512 --> 00:08:09,752
 mal meckern, dass ich wieder zu
-viel gequatscht hab ...
+viel gequatscht hab-
 
-175
-00:08:11,652 --> 00:08:12,972
+171
+00:08:10,592 --> 00:08:11,912
 Was regelmäßig vorkommt.
 
-176
-00:08:13,152 --> 00:08:14,912
+172
+00:08:12,092 --> 00:08:13,852
 Dann schreibt's einfach in die Kommentare.
 
-177
-00:08:15,172 --> 00:08:16,372
+173
+00:08:14,112 --> 00:08:15,312
 Wir lesen wirklich alles.
 
-178
-00:08:17,172 --> 00:08:17,552
+174
+00:08:16,232 --> 00:08:16,612
 Stimmt.
 
-179
-00:08:17,712 --> 00:08:20,552
+175
+00:08:16,772 --> 00:08:19,612
 Und manchmal wird aus euren Fragen
 sogar die nächste Folge.
 
-180
-00:08:20,852 --> 00:08:21,912
+176
+00:08:19,912 --> 00:08:20,952
 Also scheut euch nicht.
 
-181
-00:08:22,312 --> 00:08:22,632
+177
+00:08:21,292 --> 00:08:21,612
 Genau.
 
-182
-00:08:22,972 --> 00:08:24,972
+178
+00:08:21,952 --> 00:08:23,972
 Bis zum nächsten Mal bei Pflege WG.
 
-183
-00:08:25,552 --> 00:08:26,152
+179
+00:08:24,452 --> 00:08:25,032
 Macht's gut.
 
-184
-00:08:26,352 --> 00:08:27,072
+180
+00:08:25,252 --> 00:08:25,972
 Tschüss zusammen.
 

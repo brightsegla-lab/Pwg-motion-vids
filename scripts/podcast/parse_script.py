@@ -25,9 +25,12 @@ MARKERS = {"intro-musik": "intro", "outro-musik": "outro", "countdown": "countdo
 src, out = sys.argv[1], sys.argv[2]
 text = open(src, encoding="utf-8").read().replace("\f", "\n")
 # re-flow: join wrapped lines, keep turn starts and markers on their own line
+# a turn starts only where a line begins with "Nora:" / "Ben:" (a name inside a sentence,
+# e.g. "Nächste Woche, Ben: deine Strümpfe", is spoken text, not a speaker change)
+text = re.sub(r"(^|\n)\s*(Nora|Ben):\s", r"\1@@TURN@@\2: ", text)
 flat = re.sub(r"\s*\n\s*", " ", text)
 flat = re.sub(r"\s*(\[(?:(?:Intro|Outro)-Musik|Countdown)\])\s*", r"\n\1\n", flat)
-flat = re.sub(r"\s+(?=(?:Nora|Ben):\s)", "\n", flat)
+flat = re.sub(r"\s*@@TURN@@", "\n", flat)
 
 turns, markers = [], []
 unknown = set()

@@ -507,23 +507,14 @@
   {
    "i": 56,
    "speaker": "Nora",
-   "text": "[lacht] Revanche geglückt. Nächste Woche,",
-   "spoken": "Revanche geglückt. Nächste Woche,",
-   "tts": "[laughs] Revanche geglückt. Nächste Woche,",
+   "text": "[lacht] Revanche geglückt. Nächste Woche, Ben: deine Strümpfe.",
+   "spoken": "Revanche geglückt. Nächste Woche, Ben: deine Strümpfe.",
+   "tts": "[laughs] Revanche geglückt. Nächste Woche, Ben: deine Strümpfe.",
    "interrupted": false,
    "interrupts": false
   },
   {
    "i": 57,
-   "speaker": "Ben",
-   "text": "deine Strümpfe.",
-   "spoken": "deine Strümpfe.",
-   "tts": "deine Strümpfe.",
-   "interrupted": false,
-   "interrupts": false
-  },
-  {
-   "i": 58,
    "speaker": "Ben",
    "text": "Ich hätte bei der Hüfte einfach die Klappe halten sollen.",
    "spoken": "Ich hätte bei der Hüfte einfach die Klappe halten sollen.",
@@ -532,7 +523,7 @@
    "interrupts": false
   },
   {
-   "i": 59,
+   "i": 58,
    "speaker": "Nora",
    "text": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung.",
    "spoken": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung.",
@@ -541,7 +532,7 @@
    "interrupts": false
   },
   {
-   "i": 60,
+   "i": 59,
    "speaker": "Ben",
    "text": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal, immer zurück in die Neutralstellung, und immer nach Schmerzen fragen.",
    "spoken": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal, immer zurück in die Neutralstellung, und immer nach Schmerzen fragen.",
@@ -550,7 +541,7 @@
    "interrupts": false
   },
   {
-   "i": 61,
+   "i": 60,
    "speaker": "Nora",
    "text": "Richtig lagern: Gelenke möglichst in Neutral-Null-Stellung, keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen.",
    "spoken": "Richtig lagern: Gelenke möglichst in Neutral-Null-Stellung, keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen.",
@@ -559,7 +550,7 @@
    "interrupts": false
   },
   {
-   "i": 62,
+   "i": 61,
    "speaker": "Ben",
    "text": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist.",
    "spoken": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist.",
@@ -568,7 +559,7 @@
    "interrupts": false
   },
   {
-   "i": 63,
+   "i": 62,
    "speaker": "Ben",
    "text": "So, das war's für heute von uns.",
    "spoken": "So, das war's für heute von uns.",
@@ -577,7 +568,7 @@
    "interrupts": false
   },
   {
-   "i": 64,
+   "i": 63,
    "speaker": "Nora",
    "text": "Falls ihr bis hierhin durchgehalten habt, [lacht] Respekt, ehrlich.",
    "spoken": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
@@ -586,7 +577,7 @@
    "interrupts": false
   },
   {
-   "i": 65,
+   "i": 64,
    "speaker": "Ben",
    "text": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
    "spoken": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
@@ -595,7 +586,7 @@
    "interrupts": false
   },
   {
-   "i": 66,
+   "i": 65,
    "speaker": "Nora",
    "text": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
    "spoken": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
@@ -604,7 +595,7 @@
    "interrupts": true
   },
   {
-   "i": 67,
+   "i": 66,
    "speaker": "Ben",
    "text": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
    "spoken": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
@@ -613,7 +604,7 @@
    "interrupts": false
   },
   {
-   "i": 68,
+   "i": 67,
    "speaker": "Nora",
    "text": "[lacht] Was regelmäßig vorkommt—",
    "spoken": "Was regelmäßig vorkommt—",
@@ -622,7 +613,7 @@
    "interrupts": false
   },
   {
-   "i": 69,
+   "i": 68,
    "speaker": "Ben",
    "text": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
    "spoken": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
@@ -631,7 +622,7 @@
    "interrupts": true
   },
   {
-   "i": 70,
+   "i": 69,
    "speaker": "Nora",
    "text": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
    "spoken": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
@@ -640,7 +631,7 @@
    "interrupts": false
   },
   {
-   "i": 71,
+   "i": 70,
    "speaker": "Ben",
    "text": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
    "spoken": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
@@ -649,7 +640,7 @@
    "interrupts": false
   },
   {
-   "i": 72,
+   "i": 71,
    "speaker": "Nora",
    "text": "Macht's gut, tschüss zusammen!",
    "spoken": "Macht's gut, tschüss zusammen!",
@@ -681,7 +672,7 @@
   },
   {
    "marker": "outro",
-   "before_turn": 73
+   "before_turn": 72
   }
  ]
 }

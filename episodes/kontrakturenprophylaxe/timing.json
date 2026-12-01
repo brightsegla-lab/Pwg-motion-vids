@@ -1,11 +1,11 @@
 {
- "duration": 516.115,
+ "duration": 515.011,
  "intro_music": [
   19.0,
   24.5
  ],
- "outro_start": 468.441,
- "outro_music_full": 508.765,
+ "outro_start": 467.459,
+ "outro_music_full": 507.661,
  "countdowns": [
   {
    "before_turn": 16,
@@ -376,168 +376,161 @@
    "i": 49,
    "speaker": "Ben",
    "start": 387.973,
-   "end": 395.977,
+   "end": 396.597,
    "text": "Wie beim Haarekämmen. Wenn der Patient sich mit Hilfe selbst kämmt, bewegt er Finger, Hand, Ellenbogen und Schulter."
   },
   {
    "i": 50,
    "speaker": "Nora",
-   "start": 396.357,
-   "end": 398.388,
+   "start": 396.977,
+   "end": 398.537,
    "text": "Du hast Thieme gelesen."
   },
   {
    "i": 51,
    "speaker": "Ben",
-   "start": 398.648,
-   "end": 408.504,
+   "start": 398.797,
+   "end": 408.653,
    "text": "Ich hab mich vorbereitet! Letzter Punkt: Ich frag ihn bei jeder Übung nach Schmerzen, erkläre ihm vorher, was ich mache, und dokumentiere alles."
   },
   {
    "i": 52,
    "speaker": "Nora",
-   "start": 408.846,
-   "end": 418.534,
+   "start": 408.995,
+   "end": 417.344,
    "text": "Genau das zählt, gerade weil er motiviert werden muss. Okay... den Boss-Fall haben wir eindeutig zusammen gelöst."
   },
   {
    "i": 53,
    "speaker": "Ben",
-   "start": 418.756,
-   "end": 423.081,
+   "start": 417.566,
+   "end": 422.379,
    "text": "Also doppelter Punkt für beide. Das heißt... vier zu drei."
   },
   {
    "i": 54,
    "speaker": "Nora",
-   "start": 423.385,
-   "end": 424.525,
+   "start": 422.683,
+   "end": 423.596,
    "text": "Für mich."
   },
   {
    "i": 55,
    "speaker": "Ben",
-   "start": 424.911,
-   "end": 426.188,
+   "start": 423.982,
+   "end": 425.401,
    "text": "Für dich."
   },
   {
    "i": 56,
    "speaker": "Nora",
-   "start": 426.454,
-   "end": 430.474,
-   "text": "Revanche geglückt. Nächste Woche,"
+   "start": 425.667,
+   "end": 430.427,
+   "text": "Revanche geglückt. Nächste Woche, Ben: deine Strümpfe."
   },
   {
    "i": 57,
    "speaker": "Ben",
-   "start": 430.822,
-   "end": 432.302,
-   "text": "deine Strümpfe."
-  },
-  {
-   "i": 58,
-   "speaker": "Ben",
-   "start": 432.53,
-   "end": 435.742,
+   "start": 430.775,
+   "end": 433.775,
    "text": "Ich hätte bei der Hüfte einfach die Klappe halten sollen."
   },
   {
-   "i": 59,
+   "i": 58,
    "speaker": "Nora",
-   "start": 436.052,
-   "end": 441.324,
+   "start": 434.003,
+   "end": 439.414,
    "text": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung."
   },
   {
-   "i": 60,
+   "i": 59,
    "speaker": "Ben",
-   "start": 441.716,
-   "end": 451.483,
+   "start": 439.724,
+   "end": 449.974,
    "text": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal, immer zurück in die Neutralstellung, und immer nach Schmerzen fragen."
   },
   {
-   "i": 61,
+   "i": 60,
    "speaker": "Nora",
-   "start": 451.755,
-   "end": 462.052,
+   "start": 450.366,
+   "end": 461.209,
    "text": "Richtig lagern: Gelenke möglichst in Neutral-Null-Stellung, keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen."
+  },
+  {
+   "i": 61,
+   "speaker": "Ben",
+   "start": 461.481,
+   "end": 467.109,
+   "text": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist."
   },
   {
    "i": 62,
    "speaker": "Ben",
-   "start": 462.406,
-   "end": 468.09,
-   "text": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist."
-  },
-  {
-   "i": 63,
-   "speaker": "Ben",
-   "start": 468.441,
-   "end": 470.485,
+   "start": 467.459,
+   "end": 469.503,
    "text": "So, das war's für heute von uns."
   },
   {
-   "i": 64,
+   "i": 63,
    "speaker": "Nora",
-   "start": 470.801,
-   "end": 474.989,
+   "start": 469.737,
+   "end": 473.925,
    "text": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich."
   },
   {
-   "i": 65,
+   "i": 64,
    "speaker": "Ben",
-   "start": 475.387,
-   "end": 479.893,
+   "start": 474.241,
+   "end": 478.747,
    "text": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—"
   },
   {
-   "i": 66,
+   "i": 65,
    "speaker": "Nora",
-   "start": 479.953,
-   "end": 483.561,
+   "start": 478.807,
+   "end": 482.415,
    "text": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr."
   },
   {
-   "i": 67,
+   "i": 66,
    "speaker": "Ben",
-   "start": 483.921,
-   "end": 491.106,
+   "start": 482.693,
+   "end": 490.398,
    "text": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—"
   },
   {
-   "i": 68,
+   "i": 67,
    "speaker": "Nora",
-   "start": 491.166,
-   "end": 493.046,
+   "start": 490.458,
+   "end": 491.986,
    "text": "Was regelmäßig vorkommt—"
   },
   {
-   "i": 69,
+   "i": 68,
    "speaker": "Ben",
-   "start": 493.106,
-   "end": 496.498,
+   "start": 492.046,
+   "end": 495.438,
    "text": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles."
   },
   {
-   "i": 70,
+   "i": 69,
    "speaker": "Nora",
-   "start": 496.7,
-   "end": 501.975,
+   "start": 495.76,
+   "end": 501.035,
    "text": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht."
   },
   {
-   "i": 71,
+   "i": 70,
    "speaker": "Ben",
-   "start": 502.259,
-   "end": 505.109,
+   "start": 501.237,
+   "end": 504.087,
    "text": "Genau. Bis zum nächsten Mal, bei Pflege-WG."
   },
   {
-   "i": 72,
+   "i": 71,
    "speaker": "Nora",
-   "start": 505.475,
-   "end": 507.115,
+   "start": 504.371,
+   "end": 506.011,
    "text": "Macht's gut, tschüss zusammen!"
   }
  ]
