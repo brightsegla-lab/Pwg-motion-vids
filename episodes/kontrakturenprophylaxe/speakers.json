@@ -1,0 +1,670 @@
+{
+ "source": "script turns placed by the montage (timing.json); STT words matched by time",
+ "voices": {
+  "Nora": "XFigb6fqZPxl2Q2dFOXN (Nadine Convo)",
+  "Ben": "IeQubAjK1ujbppIdhJw4 (Markus)"
+ },
+ "diarization_map": {
+  "speaker_0": "Ben",
+  "speaker_1": "Nora"
+ },
+ "turns": [
+  {
+   "i": 0,
+   "speaker": "Ben",
+   "start": 0.25,
+   "end": 5.347,
+   "text": "Nora... ich muss das einfach sagen. Die Strümpfe stehen dir.",
+   "stt": "Nora, ich muss das einfach sagen: Die Strümpfe stehen dir.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 1,
+   "speaker": "Nora",
+   "start": 5.547,
+   "end": 10.484,
+   "text": "Wette ist Wette. Ich hab verloren, ich trag sie. Eine ganze Woche.",
+   "stt": "Wette ist Wette. Ich hab verloren. Ich trag sie. Eine ganze Woche.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 2,
+   "speaker": "Ben",
+   "start": 10.766,
+   "end": 12.145,
+   "text": "Und? Wie ist es?",
+   "stt": "Und? Wie ist es?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 3,
+   "speaker": "Nora",
+   "start": 12.509,
+   "end": 16.862,
+   "text": "Warm. Sehr warm. Aber heute hol ich mir meine Revanche.",
+   "stt": "Warm, sehr warm. Aber heute hol ich mir meine Revanche.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 4,
+   "speaker": "Ben",
+   "start": 17.106,
+   "end": 18.7,
+   "text": "Oh, da bin ich gespannt.",
+   "stt": "Oh, da bin ich gespannt.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 5,
+   "speaker": "Nora",
+   "start": 23.6,
+   "end": 32.3,
+   "text": "Willkommen zurück bei Pflege-WG, Folge fünf unserer Prophylaxen-Reihe! Heute geht's um die Kontrakturenprophylaxe. Und zwar als Duell.",
+   "stt": "Willkommen zurück bei Pflege-WG, Folge fünf unserer Prophylaxen-Reihe. Heute geht's um die Kontrakturenprophylaxe, und zwar als Duell.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 6,
+   "speaker": "Ben",
+   "start": 32.506,
+   "end": 41.046,
+   "text": "Fallbeispiel-Duell. Drei Fälle, abwechselnd. Wer richtig löst, kriegt den Punkt. Und am Ende kommt der Boss-Fall.",
+   "stt": "Fallbeispiel-Duell. Drei Fälle, abwechselnd. Wer richtig löst, kriegt den Punkt und am Ende kommt der Boss-Fall.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 7,
+   "speaker": "Nora",
+   "start": 41.334,
+   "end": 44.234,
+   "text": "Und wer verliert, trägt nächste Woche die Strümpfe.",
+   "stt": "Und wer verliert, trägt nächste Woche die Strümpfe.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 8,
+   "speaker": "Ben",
+   "start": 44.604,
+   "end": 46.871,
+   "text": "Ich hab keine Angst.",
+   "stt": "Ich hab keine Angst.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 9,
+   "speaker": "Nora",
+   "start": 47.121,
+   "end": 58.932,
+   "text": "Kurz die Basis, damit's fair ist. Eine Kontraktur ist eine Dauerverkürzung von Muskeln und Gewebe. Das Gelenk lässt sich nicht mehr voll beugen oder strecken, im schlimmsten Fall wird es steif.",
+   "stt": "Kurz die Basis, damit's fair ist. Eine Kontraktur ist eine Dauerverkürzung von Muskeln und Gewebe. Das Gelenk lässt sich nicht mehr voll beugen oder strecken. Im schlimmsten Fall wird es steif.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 10,
+   "speaker": "Ben",
+   "start": 59.264,
+   "end": 61.616,
+   "text": "Und das geht schneller, als viele denken, oder?",
+   "stt": "Und das geht schneller, als viele denken, oder?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 11,
+   "speaker": "Nora",
+   "start": 61.828,
+   "end": 73.835,
+   "text": "Viel schneller. Erste Veränderungen können schon nach vier bis vierzehn Tagen anfangen. Eine richtige Kontraktur nach etwa zwei Monaten. Wie schnell genau, hängt vom Allgemeinzustand ab.",
+   "stt": "Viel schneller. Erste Veränderungen können schon nach vier bis 14 Tagen anfangen. Eine richtige Kontraktur nach etwa zwei Monaten. Wie schnell genau, hängt vom Allgemeinzustand ab.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 12,
+   "speaker": "Ben",
+   "start": 74.129,
+   "end": 80.249,
+   "text": "Und die Ursachen teilt man ein in... neurogen, dermatogen, myogen...",
+   "stt": "Und die Ursachen teilt man ein in neurogen, dermatogen, myogen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 13,
+   "speaker": "Nora",
+   "start": 80.625,
+   "end": 100.399,
+   "text": "Genau. Neurogen, also durch Lähmungen oder Spastik. Dermatogen, durch Narben, zum Beispiel nach Verbrennungen. Myogen, durch verkürzte Muskeln. Dazu kommen Veränderungen am Gelenk selbst, und manche Lehrbücher nennen auch psychogen, etwa bei Depression und Antriebslosigkeit.",
+   "stt": "Genau. Neurogen, also durch Lähmung oder Spastik, dermatogen durch Narben, zum Beispiel nach Verbrennungen, myogen durch verkürzte Muskeln. Dazu kommen Veränderungen am Gelenk selbst und manche Lehrbücher nennen auch psychogen, etwa bei Depressionen und Antriebslosigkeit.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 14,
+   "speaker": "Ben",
+   "start": 100.655,
+   "end": 103.815,
+   "text": "Okay. Ich bin bereit. Fall eins geht an mich.",
+   "stt": "Okay, ich bin bereit. Fall eins geht an mich.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 15,
+   "speaker": "Nora",
+   "start": 104.153,
+   "end": 119.833,
+   "text": "Frau S., vor zwei Wochen Schlaganfall. Rechtsseitige Hemiparese. Dir fällt auf: Ihre rechte Hand liegt ständig zur Faust geballt, der Ellenbogen ist gebeugt. Welche Art Kontraktur droht, und was machst du?",
+   "stt": "Frau S. Vor zwei Wochen Schlaganfall, rechtsseitige Hemiparese. Dir fällt auf, ihre rechte Hand liegt ständig zur Faust geballt, der Ellenbogen ist gebeugt. Welche Art Kontraktur droht? Und was machst du?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 16,
+   "speaker": "Ben",
+   "start": 125.633,
+   "end": 140.515,
+   "text": "Neurogen, wegen der Lähmung. Ich mache passive Bewegungsübungen: Finger, Handgelenk, Ellenbogen, Schulter. Ganz vorsichtig, jede Bewegung etwa fünfmal, und danach immer zurück in die Neutralstellung.",
+   "stt": "Neurogen wegen der Lähmung. Ich mache passive Bewegungsübungen: Finger, Handgelenk, Ellenbogen, Schulter. Ganz vorsichtig. Jede Bewegung etwa fünfmal und danach immer zurück in die Neutralstellung.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 17,
+   "speaker": "Nora",
+   "start": 140.815,
+   "end": 141.856,
+   "text": "Und bei der Lagerung?",
+   "stt": "Und bei der Lagerung?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 18,
+   "speaker": "Ben",
+   "start": 142.238,
+   "end": 152.158,
+   "text": "Die Hand nicht in der Faust liegen lassen, sondern in Schalenstellung lagern, der Daumen gegenüber vom Zeigefinger. Und ich frag, ob die Physiotherapie schon eingebunden ist.",
+   "stt": "Die Hand nicht in der Faust liegen lassen, sondern in Schalenstellung lagern. Der Daumen gegenüber vom Zeigefinger. Und ich frag, ob die Physiotherapie schon eingebunden ist.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 19,
+   "speaker": "Nora",
+   "start": 152.42,
+   "end": 156.558,
+   "text": "Bonusfrage: Passiv ist die eine Stufe. Welche gibt's noch?",
+   "stt": "Bonusfrage: Passiv ist die eine Stufe. Welche gibt's noch?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 20,
+   "speaker": "Ben",
+   "start": 156.902,
+   "end": 165.22,
+   "text": "Aktiv-assistiv, wenn ich nur unterstütze. Aktiv, wenn sie's allein schafft. Und resistiv, gegen einen Widerstand.",
+   "stt": "Aktiv assistiv, wenn ich nur unterstütze. Aktiv, wenn sie's allein schafft. Und resistiv gegen einen Widerstand.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 21,
+   "speaker": "Nora",
+   "start": 165.444,
+   "end": 171.613,
+   "text": "Sauber. Und welche Stufe passt, hängt von ihren Ressourcen ab. Punkt für dich. Eins zu null.",
+   "stt": "Sauber. Und welche Stufe passt, hängt von ihren Ressourcen ab. Punkt für dich. Eins zu null.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 22,
+   "speaker": "Ben",
+   "start": 171.919,
+   "end": 184.994,
+   "text": "Fall zwei. Herr B., bettlägerig, liegt seit Tagen auf dem Rücken. Die schwere Bettdecke drückt auf seine Füße, die Füße hängen nach unten weg. Er kann sie kaum noch Richtung Schienbein ziehen.",
+   "stt": "Fall zwei: Herr B., bettlägerig, liegt seit Tagen auf dem Rücken. Die schwere Bettdecke drückt auf seine Füße. Die Füße hängen nach unten weg. Er kann sie kaum noch Richtung Schienbein ziehen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 23,
+   "speaker": "Nora",
+   "start": 185.382,
+   "end": 187.191,
+   "text": "Ah, den kenn ich.",
+   "stt": "Den kenn ich.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 24,
+   "speaker": "Nora",
+   "start": 192.991,
+   "end": 216.162,
+   "text": "Das ist ein drohender Spitzfuß, eine Sonderform der Beugekontraktur. Erstens: ein Bettbogen, damit die Decke nicht mehr auf den Füßen liegt. Zweitens: Füße im NeunzigGrad-Winkel lagern, mit einer gepolsterten Fußstütze. Drittens: Übungen am Sprunggelenk, und wenn er kann, soll er selbst die Zehen heranziehen.",
+   "stt": "Das ist ein drohender Spitzfuß, eine Sonderform der Beugekontraktur. Erstens: Ein Bettbogen, damit die Decke nicht mehr auf den Füßen liegt. Zweitens: Füße im 90-Grad-Winkel lagern mit einer gepolsterten Fußstütze. Drittens: Übungen am Sprunggelenk. Und wenn er kann, soll er selbst die Zehen heranziehen.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 25,
+   "speaker": "Ben",
+   "start": 216.512,
+   "end": 219.854,
+   "text": "Moment, die Fußstütze! Ist da nicht ein Haken dran?",
+   "stt": "Moment, die Fußstütze. Ist da nicht ein Haken dran?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 26,
+   "speaker": "Nora",
+   "start": 220.084,
+   "end": 227.115,
+   "text": "Doch. Ein dauerhafter Widerstand am Fußende kann die Durchblutung stören, und dann droht ein...",
+   "stt": "Doch. Ein dauerhafter Widerstand am Fußende kann die Durchblutung stören und dann droht ein?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 27,
+   "speaker": "Ben",
+   "start": 227.427,
+   "end": 230.557,
+   "text": "...Dekubitus. Folge eins lässt grüßen.",
+   "stt": "Dekubitus. Folge eins lässt grüßen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 28,
+   "speaker": "Nora",
+   "start": 230.951,
+   "end": 237.255,
+   "text": "Genau. Also regelmäßig die Haut an den Fersen kontrollieren. Eins zu eins.",
+   "stt": "Genau. Also regelmäßig die Haut an den Fersen kontrollieren. Eins zu eins.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 29,
+   "speaker": "Ben",
+   "start": 237.529,
+   "end": 240.647,
+   "text": "Gut. Fall drei, für mich. Her damit.",
+   "stt": "Gut. Fall drei für mich. Her damit.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 30,
+   "speaker": "Nora",
+   "start": 241.003,
+   "end": 251.203,
+   "text": "Frau L., gestern eine Hüft-OP. Sie hat Schmerzen und liegt ganz verkrampft in Schonhaltung. Du willst ihr helfen. Welche Übungen machst du mit ihr?",
+   "stt": "Frau L. Gestern eine Hüft-OP. Sie hat Schmerzen und liegt ganz verkrampft in Schonhaltung. Du willst ihr helfen. Welche Übungen machst du mit ihr?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 31,
+   "speaker": "Ben",
+   "start": 257.003,
+   "end": 265.803,
+   "text": "Okay... Schonhaltung, also Bewegung. Ich mache Bewegungsübungen an der Hüfte, Bein abspreizen, leicht drehen...",
+   "stt": "Okay. Schonhaltung, also Bewegung. Ich mache Bewegungsübungen an der Hüfte. Bein abspreizen, leicht drehen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 32,
+   "speaker": "Nora",
+   "start": 266.121,
+   "end": 267.337,
+   "text": "Stopp, stopp, stopp!",
+   "stt": "Stopp, stopp, stopp.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 33,
+   "speaker": "Ben",
+   "start": 267.737,
+   "end": 268.24,
+   "text": "Was?",
+   "stt": "Was?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 34,
+   "speaker": "Nora",
+   "start": 268.52,
+   "end": 276.6,
+   "text": "Direkt nach einer Hüft-OP keine Bewegungsübungen an der Hüfte. Das Gelenk könnte luxieren, also rausspringen.",
+   "stt": "Direkt nach einer Hüft-OP keine Bewegungsübungen an der Hüfte. Das Gelenk könnte luxieren, also rausspringen. Ach,",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 35,
+   "speaker": "Ben",
+   "start": 276.962,
+   "end": 279.542,
+   "text": "Nein... das war die Falle.",
+   "stt": "nein. Das war die Falle.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 36,
+   "speaker": "Nora",
+   "start": 279.784,
+   "end": 282.747,
+   "text": "Das war die Falle. Was geht stattdessen?",
+   "stt": "Das war die Falle. Was geht stattdessen?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 37,
+   "speaker": "Ben",
+   "start": 283.071,
+   "end": 300.734,
+   "text": "Schmerzen ernst nehmen und dem Arzt melden, weil Schmerzen die Schonhaltung fördern. Am besten Schmerzmittel, die nicht stark sedieren, sonst bewegt sie sich noch weniger. Und Übungen an Füßen, Händen und Armen. Was an der Hüfte erlaubt ist, legt die Physiotherapie fest.",
+   "stt": "Schmerzen ernst nehmen und dem Arzt melden, weil Schmerzen die Schonhaltung fördern. Am besten Schmerzmittel, die nicht stark sedieren, sonst bewegt sie sich noch weniger. Und Übungen an Füßen, Händen und Armen. Was an der Hüfte erlaubt ist, legt die Physiotherapie fest.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 38,
+   "speaker": "Nora",
+   "start": 300.938,
+   "end": 305.08,
+   "text": "Gute Rettung, aber der Punkt geht an mich. Zwei zu eins.",
+   "stt": "Gute Rettung, aber der Punkt geht an mich. Zwei zu eins.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 39,
+   "speaker": "Ben",
+   "start": 305.366,
+   "end": 307.353,
+   "text": "Die Strümpfe kommen näher.",
+   "stt": "Die Strümpfe kommen näher.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 40,
+   "speaker": "Nora",
+   "start": 307.721,
+   "end": 314.269,
+   "text": "Und jetzt: der Boss-Fall. Der zählt doppelt, und wir antworten abwechselnd.",
+   "stt": "Und jetzt der Boss-Fall. Der zählt doppelt und wir antworten abwechselnd.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 41,
+   "speaker": "Ben",
+   "start": 314.517,
+   "end": 315.041,
+   "text": "Los.",
+   "stt": "Los.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 42,
+   "speaker": "Nora",
+   "start": 315.371,
+   "end": 333.356,
+   "text": "Herr M., achtundsiebzig, depressiv und antriebslos. Er liegt seit zehn Tagen fast nur im Bett, auf einer superweichen Matratze. Damit es bequem ist, liegt eine dicke Rolle unter seinen Kniekehlen, die Knie sind dauerhaft angewinkelt. Findet alle Risiken und alle Fehler.",
+   "stt": "Herr M., 78, depressiv und antriebslos. Er liegt seit zehn Tagen fast nur im Bett auf einer super weichen Matratze. Damit es bequem ist, liegt eine dicke Rolle unter seinen Kniekehlen. Die Knie sind dauerhaft angewinkelt. Findet alle Risiken und alle Fehler.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 43,
+   "speaker": "Ben",
+   "start": 339.156,
+   "end": 346.094,
+   "text": "Ich fang an: Immobilität. Seit zehn Tagen, da können die ersten Veränderungen schon da sein.",
+   "stt": "Ich fang an. Immobilität. Seit zehn Tagen, da können die ersten Veränderungen schon da sein.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 44,
+   "speaker": "Nora",
+   "start": 346.386,
+   "end": 352.371,
+   "text": "Die Psyche. Depression und Antriebslosigkeit. Er bewegt sich nicht von selbst.",
+   "stt": "Die Psyche. Depression und Antriebslosigkeit. Er bewegt sich nicht von selbst.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 45,
+   "speaker": "Ben",
+   "start": 352.745,
+   "end": 362.169,
+   "text": "Die Rolle unter den Knien! Die Knie bleiben dauerhaft gebeugt, das fördert eine Beugekontraktur. Die Knie sollen möglichst gestreckt liegen.",
+   "stt": "Die Rolle unter den Knien. Die Knie bleiben dauerhaft gebeugt. Das fördert eine Beugekontraktur. Die Knie sollen möglichst gestreckt liegen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 46,
+   "speaker": "Nora",
+   "start": 362.423,
+   "end": 369.923,
+   "text": "Und die superweiche Matratze. Keine Superweichlagerung, sonst sinkt er ein und bewegt sich noch weniger.",
+   "stt": "Und die super weiche Matratze. Keine Superweichlagerung, sonst sinkt er ein und bewegt sich noch weniger.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 47,
+   "speaker": "Ben",
+   "start": 370.259,
+   "end": 377.799,
+   "text": "Maßnahme: Mobilisation. Mindestens einmal pro Schicht ein Wechsel zwischen Stehen und Liegen.",
+   "stt": "Maßnahme: Mobilisation. Mindestens einmal pro Schicht ein Wechsel zwischen Stehen und Liegen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 48,
+   "speaker": "Nora",
+   "start": 378.015,
+   "end": 387.675,
+   "text": "Und Übungen in den Alltag einbauen. Zum Beispiel: Er trocknet sich Schultern und Beine selbst ab. Das dauert länger, aber er streckt sich dabei.",
+   "stt": "Und Übungen in den Alltag einbauen. Zum Beispiel: Er trocknet sich Schultern und Beine selbst ab. Das dauert länger, aber er streckt sich dabei.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 49,
+   "speaker": "Ben",
+   "start": 387.973,
+   "end": 395.977,
+   "text": "Wie beim Haarekämmen. Wenn der Patient sich mit Hilfe selbst kämmt, bewegt er Finger, Hand, Ellenbogen und Schulter.",
+   "stt": "Wie beim Haarekämmen. Wenn der Patient sich mit Hilfe selbst kämmt, bewegt er Finger, Hand, Ellenbogen und Schulter.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 50,
+   "speaker": "Nora",
+   "start": 396.357,
+   "end": 398.388,
+   "text": "Du hast Thieme gelesen.",
+   "stt": "Du hast Thieme gelesen.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 51,
+   "speaker": "Ben",
+   "start": 398.648,
+   "end": 408.504,
+   "text": "Ich hab mich vorbereitet! Letzter Punkt: Ich frag ihn bei jeder Übung nach Schmerzen, erkläre ihm vorher, was ich mache, und dokumentiere alles.",
+   "stt": "Ich hab mich vorbereitet. Letzter Punkt: Ich frag ihn bei jeder Übung nach Schmerzen, erkläre ihm vorher, was ich mache und dokumentiere alles.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 52,
+   "speaker": "Nora",
+   "start": 408.846,
+   "end": 418.534,
+   "text": "Genau das zählt, gerade weil er motiviert werden muss. Okay... den Boss-Fall haben wir eindeutig zusammen gelöst.",
+   "stt": "Genau das zählt, grade weil er motiviert werden muss. Okay, den Boss-Fall haben wir eindeutig zusammen gelöst.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 53,
+   "speaker": "Ben",
+   "start": 418.756,
+   "end": 423.081,
+   "text": "Also doppelter Punkt für beide. Das heißt... vier zu drei.",
+   "stt": "Also doppelter Punkt für beide. Das heißt, vier zu drei.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 54,
+   "speaker": "Nora",
+   "start": 423.385,
+   "end": 424.525,
+   "text": "Für mich.",
+   "stt": "Für mich.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 55,
+   "speaker": "Ben",
+   "start": 424.911,
+   "end": 426.188,
+   "text": "Für dich.",
+   "stt": "Für dich.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 56,
+   "speaker": "Nora",
+   "start": 426.454,
+   "end": 430.474,
+   "text": "Revanche geglückt. Nächste Woche,",
+   "stt": "Revanche geglückt. Nächste Woche ...",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 57,
+   "speaker": "Ben",
+   "start": 430.822,
+   "end": 432.302,
+   "text": "deine Strümpfe.",
+   "stt": "Deine Strümpfe.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 58,
+   "speaker": "Ben",
+   "start": 432.53,
+   "end": 435.742,
+   "text": "Ich hätte bei der Hüfte einfach die Klappe halten sollen.",
+   "stt": "Ich hätte bei der Hüfte einfach die Klappe halten sollen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 59,
+   "speaker": "Nora",
+   "start": 436.052,
+   "end": 441.324,
+   "text": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung.",
+   "stt": "Fassen wir zusammen. Oberstes Gebot der Kontrakturenprophylaxe: Bewegung.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 60,
+   "speaker": "Ben",
+   "start": 441.716,
+   "end": 451.483,
+   "text": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal, immer zurück in die Neutralstellung, und immer nach Schmerzen fragen.",
+   "stt": "Aktiv, wo es geht. Passiv, wo es sein muss. Jede Bewegung etwa fünfmal. Immer zurück in die Neutralstellung und immer nach Schmerzen fragen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 61,
+   "speaker": "Nora",
+   "start": 451.755,
+   "end": 462.052,
+   "text": "Richtig lagern: Gelenke möglichst in Neutral-Null-Stellung, keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen.",
+   "stt": "Richtig lagern. Gelenke möglichst in Neutral-Null-Stellung. Keine Rolle unter den Knien, keine Superweichlagerung. Bei Spitzfußgefahr ein Bettbogen.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 62,
+   "speaker": "Ben",
+   "start": 462.406,
+   "end": 468.09,
+   "text": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist.",
+   "stt": "Und nach einer Hüft-OP: Finger weg von Hüftübungen, bis die Physio sagt, was erlaubt ist.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 63,
+   "speaker": "Ben",
+   "start": 468.441,
+   "end": 470.485,
+   "text": "So, das war's für heute von uns.",
+   "stt": "So, das war's für heute von uns.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 64,
+   "speaker": "Nora",
+   "start": 470.801,
+   "end": 474.989,
+   "text": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
+   "stt": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 65,
+   "speaker": "Ben",
+   "start": 475.387,
+   "end": 479.893,
+   "text": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "stt": "Und falls euch das was gebracht hat für die Ausbildung oder ihr einfach Lust auf mehr habt ...",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 66,
+   "speaker": "Nora",
+   "start": 479.953,
+   "end": 483.561,
+   "text": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "stt": "Dann abonniert uns gern. Kostet nix und ihr verpasst keine Folge mehr.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 67,
+   "speaker": "Ben",
+   "start": 483.921,
+   "end": 491.106,
+   "text": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "stt": "Und wenn ihr noch Fragen habt zum Thema oder was unklar war oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab ...",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 68,
+   "speaker": "Nora",
+   "start": 491.166,
+   "end": 493.046,
+   "text": "Was regelmäßig vorkommt—",
+   "stt": "Was regelmäßig vorkommt.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 69,
+   "speaker": "Ben",
+   "start": 493.106,
+   "end": 496.498,
+   "text": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "stt": "Dann schreibt's einfach in die Kommentare. Wir lesen wirklich alles.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 70,
+   "speaker": "Nora",
+   "start": 496.7,
+   "end": 501.975,
+   "text": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "stt": "Stimmt. Und manchmal wird aus euren Fragen sogar die nächste Folge. Also scheut euch nicht.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 71,
+   "speaker": "Ben",
+   "start": 502.259,
+   "end": 505.109,
+   "text": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "stt": "Genau. Bis zum nächsten Mal bei Pflege WG.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 72,
+   "speaker": "Nora",
+   "start": 505.475,
+   "end": 507.115,
+   "text": "Macht's gut, tschüss zusammen!",
+   "stt": "Macht's gut. Tschüss zusammen.",
+   "diarization": "speaker_1"
+  }
+ ]
+}
