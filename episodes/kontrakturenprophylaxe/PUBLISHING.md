@@ -123,7 +123,7 @@ Hinweis: Dieser Podcast dient der Ausbildung und ersetzt keine Anleitung durch P
 
 ## Shorts (Schnitt aus dem finalen Video, `release/shorts/`)
 
-### Short 1 · Fall 1 – Hand zur Faust (1:40 – 2:32)
+### Short 1 · Fall 1 – Hand zur Faust (1:44 – 2:32)
 
 ```
 Schlaganfall, Hand zur Faust – was machst du?
@@ -159,7 +159,7 @@ Ganze Folge Kontrakturenprophylaxe: [LINK]
 #Spitzfuß #Kontrakturenprophylaxe #Pflegeausbildung #PflegeAzubi #Shorts
 ```
 
-### Short 4 · Fall 3 – die Falle (3:57 – 5:05)
+### Short 4 · Fall 3 – die Falle (3:57 – 5:07)
 
 ```
 Gestern Hüft-OP: Bewegungsübungen an der Hüfte?
@@ -183,7 +183,7 @@ Ganze Folge Kontrakturenprophylaxe: [LINK]
 #Kontrakturenprophylaxe #Fallbeispiel #Pflegeausbildung #PflegeAzubi #Shorts
 ```
 
-### Short 6 · Boss-Fall – die Maßnahmen (6:10 – 6:57)
+### Short 6 · Boss-Fall – die Maßnahmen (6:10 – 7:08)
 
 ```
 Was hat Haarekämmen mit Kontrakturenprophylaxe zu tun?

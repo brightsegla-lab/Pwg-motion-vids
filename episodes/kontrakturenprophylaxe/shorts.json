@@ -1,0 +1,367 @@
+{
+ "_doc": "Vertical Shorts (scripts/make_shorts.py): one per case (patient file → countdown → answer → point), the bonus question, the Boss-Fall in two parts. crop = [x, y, w, h] in the 1920×1080 frame; panels top to bottom: score, scene header, 3D, card, orbs. Cut points on word boundaries (words.json).",
+ "source": "release/kontrakturenprophylaxe-final-1080p.mp4",
+ "background": "0xF3EEE5",
+ "shorts": [
+  {
+   "id": "1-fall1-hand-zur-faust",
+   "segments": [
+    {
+     "start": 104.4,
+     "end": 152.2,
+     "panels": [
+      {
+       "crop": [
+        700,
+        15,
+        520,
+        110
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        100,
+        70,
+        1100,
+        160
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        0,
+        200,
+        1060,
+        850
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1060,
+        200,
+        780,
+        700
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2-bonusfrage-stufen",
+   "segments": [
+    {
+     "start": 152.35,
+     "end": 171.7,
+     "panels": [
+      {
+       "crop": [
+        700,
+        15,
+        520,
+        110
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        100,
+        70,
+        1100,
+        160
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        60,
+        170,
+        1800,
+        700
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3-fall2-spitzfuss",
+   "segments": [
+    {
+     "start": 171.9,
+     "end": 237.4,
+     "panels": [
+      {
+       "crop": [
+        700,
+        15,
+        520,
+        110
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        100,
+        70,
+        1100,
+        160
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        0,
+        200,
+        1060,
+        850
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1060,
+        200,
+        780,
+        700
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4-fall3-hueft-op-falle",
+   "segments": [
+    {
+     "start": 237.55,
+     "end": 307.3,
+     "panels": [
+      {
+       "crop": [
+        700,
+        15,
+        520,
+        110
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        100,
+        70,
+        1700,
+        160
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        0,
+        200,
+        1060,
+        850
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1060,
+        200,
+        780,
+        700
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5-bossfall-risiken",
+   "segments": [
+    {
+     "start": 309.0,
+     "end": 370.0,
+     "panels": [
+      {
+       "crop": [
+        700,
+        15,
+        520,
+        110
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        100,
+        70,
+        1100,
+        160
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        0,
+        200,
+        1060,
+        850
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1060,
+        200,
+        780,
+        700
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6-bossfall-haarekaemmen",
+   "segments": [
+    {
+     "start": 370.5,
+     "end": 417.4,
+     "panels": [
+      {
+       "crop": [
+        700,
+        15,
+        520,
+        110
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        100,
+        70,
+        1100,
+        160
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        80,
+        230,
+        1120,
+        560
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        1220,
+        230,
+        600,
+        700
+       ],
+       "width": 640
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    },
+    {
+     "start": 417.4,
+     "end": 427.95,
+     "panels": [
+      {
+       "crop": [
+        700,
+        15,
+        520,
+        110
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        200,
+        300,
+        1520,
+        400
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
