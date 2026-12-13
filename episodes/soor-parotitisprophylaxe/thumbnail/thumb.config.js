@@ -1,20 +1,27 @@
-// Per-episode thumbnail content. Values for Sturzprophylaxe shown as the reference.
+// Soor- und Parotitisprophylaxe thumbnail — Krimi hook "Tatort Mund" + clean 3D frames from the episode
+// (scripts/grab_world.sh): a = open mouth under the lamp, white plaques on the tongue (1:40),
+// b = Frau Weber's swollen parotid gland with bacteria, nasal cannula (2:20). Callout words are said in the episode.
 window.THUMB = {
+  theme: "light",
   chip: "Prophylaxen-Reihe",
-  headline: "«THEMA»",          // ≤ 1–2 words, e.g. "STURZ"
-  headlineSize: 250,             // shrink for longer words
-  accent: "vorbeugen",           // handwritten yellow highlight
+  headline: "SOOR & PAROTITIS",
+  headlineSize: 112,
+  accent: "Tatort Mund",
   sub: "Einfach erklärt für Pflege-Azubis",
-  callout: "«Hinweis!»",         // optional yellow pill; must be said in the episode
+  callout: "weiße Beläge",
   variants: {
-    // bg: clean 3D frame (grab_world.sh), placed/scaled freely; shade: left-side darkening for the copy
     a: {
-      bg: { src: "world-a.png", x: 470, y: -60, w: 1920, h: 1140, scale: 1.12, origin: "30% 60%" },
-      shade: "linear-gradient(90deg, #0b1622 0%, #0b1622 30%, rgba(11,22,34,.7) 46%, rgba(11,22,34,0) 62%)",
-      callout: { box: [1150, 250], from: [1330, 350], to: [1300, 598] },
+      bg: { src: "world-a.png", x: 880, y: 0, w: 1920, h: 1080, scale: 1.0, origin: "0% 0%" },
+      base: "#f1ebde",
+      shade: "linear-gradient(90deg, #f1ebde 0%, #f1ebde 44%, rgba(241,235,222,0) 58%)",
+      callout: { box: [1220, 170], from: [1420, 260], to: [1500, 660] },
     },
     b: {
-      bg: { src: "world-b.png" },
+      bg: { src: "world-b.png", x: 900, y: 40, w: 1920, h: 1080, scale: 1.0, origin: "0% 0%" },
+      base: "#e4ece6",
+      shade: "linear-gradient(90deg, #e4ece6 0%, #e4ece6 44%, rgba(228,236,230,0) 58%)",
+      callout: { box: [1250, 120], from: [1430, 210], to: [1560, 540] },
+      calloutText: "geschwollen",
     },
   },
 };
