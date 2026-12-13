@@ -46,6 +46,9 @@ if outro_from is None:
     outro_from = next(t["i"] for t in turns if t["spoken"].startswith("So, das war"))
 COUNTDOWN = {m["before_turn"] for m in dlg.get("markers", []) if m["marker"] == "countdown"}
 WELCOME = next((t["i"] for t in turns if t["spoken"].startswith("Willkommen")), None)
+# the script may put [Intro-Musik] after a hook: then the podcast opens on the hook too (full jingle after it)
+INTRO_AT = next((m["before_turn"] for m in dlg.get("markers", []) if m["marker"] == "intro"), 0)
+HOOK_FIRST = INTRO_AT > 0 and WELCOME is not None and INTRO_AT <= WELCOME
 
 def load(path, start=None, dur=None):
     cmd = ["ffmpeg", "-v", "error"] + (["-ss", str(start)] if start is not None else []) + \
@@ -135,9 +138,10 @@ def build(turn_ids, cds=None):
 jingle = load(JINGLE, 0, JINGLE_TAIL)
 voice_ref = None
 
-def mix(body_ids, outro_ids, cold=False):
+def mix(body_ids, outro_ids, cold=False, full=False):
     """intro jingle + body + outro over the music bed; returns audio + timing (seconds in the mix).
-    cold=True (video): the lines before "Willkommen" come first, then a short jingle sting, then the rest."""
+    cold=True (video): the lines before "Willkommen" come first, then a short jingle sting, then the rest.
+    full=True (podcast whose script puts [Intro-Musik] after the hook): the hook, then the full jingle."""
     global voice_ref
     cds_b = []
     cold_ids = [i for i in body_ids if WELCOME is not None and i < WELCOME] if cold else []
@@ -152,15 +156,22 @@ def mix(body_ids, outro_ids, cold=False):
         cpart, t_cold = build(cold_ids)
         c0 = 0.25
         s0 = c0 + len(cpart) / SR + 0.3                                         # sting starts after the hook
-        sting = jingle[: int(STING * SR)].copy() * j_norm
-        fo = int(1.2 * SR)
-        sting[-fo:] *= np.linspace(1, 0, fo)[:, None]
-        intro = np.zeros((int((s0 + STING) * SR) + 1, 2), np.float32)
+        if full:
+            sting = jingle.copy() * j_norm
+        else:
+            sting = jingle[: int(STING * SR)].copy() * j_norm
+            fo = int(1.2 * SR)
+            sting[-fo:] *= np.linspace(1, 0, fo)[:, None]
+        intro = np.zeros((int(s0 * SR) + len(sting) + 1, 2), np.float32)
         intro[int(c0 * SR): int(c0 * SR) + len(cpart)] += cpart
         intro[int(s0 * SR): int(s0 * SR) + len(sting)] += sting
         t_cold = [dict(x, start=round(x["start"] + c0, 3), end=round(x["end"] + c0, 3)) for x in t_cold]
-        start_body = s0 + STING - 0.9
-        intro_music = [round(s0, 3), round(s0 + STING, 3)]
+        if full:
+            start_body = s0 + JINGLE_MUSIC_END - INTRO_OVERLAP
+            intro_music = [round(s0, 3), round(s0 + JINGLE_TAIL, 3)]
+        else:
+            start_body = s0 + STING - 0.9
+            intro_music = [round(s0, 3), round(s0 + STING, 3)]
     else:
         intro = jingle * j_norm
         intro[: int(0.05 * SR)] *= np.linspace(0, 1, int(0.05 * SR))[:, None]
@@ -225,7 +236,7 @@ def master(x, wav_out, mp3_out=None):
 if test:
     head = [i for i in present if i < outro_from]
     tail = [i for i in present if i >= outro_from]
-    x, timing, marks = mix(head, tail)
+    x, timing, marks = mix(head, tail, cold=HOOK_FIRST, full=HOOK_FIRST)
     # test file: intro + first block, then a 20 s extract of the ending (bed level + rise)
     first_end = int((timing[len(head) - 1]["end"] + 0.6) * SR)
     end_extract = x[-int(min(len(x) / SR, 20.0 + 0.0) * SR):]
@@ -241,8 +252,8 @@ if test:
 else:
     body_ids = [t["i"] for t in turns if t["i"] < outro_from]
     outro_ids = [t["i"] for t in turns if t["i"] >= outro_from]
-    # podcast: classic full-jingle intro
-    x, timing, marks = mix(body_ids, outro_ids)
+    # podcast: classic full-jingle intro (or the script's hook first, then the full jingle)
+    x, timing, marks = mix(body_ids, outro_ids, cold=HOOK_FIRST, full=HOOK_FIRST)
     I, P = master(x, ep / "audio_gen" / "_podcast.wav", ep / "podcast_spotify.mp3")
     (ep / "audio_gen" / "_podcast.wav").unlink()
     json.dump({"duration": round(len(x) / SR, 3), **marks, "turns": timing}, open(ep / "timing_podcast.json", "w"), ensure_ascii=False, indent=1)

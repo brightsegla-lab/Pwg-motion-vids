@@ -1,0 +1,697 @@
+{
+ "source": "script turns placed by the montage (timing.json); STT words matched by time",
+ "voices": {
+  "Nora": "XFigb6fqZPxl2Q2dFOXN (Nadine Convo)",
+  "Ben": "IeQubAjK1ujbppIdhJw4 (Markus)"
+ },
+ "diarization_map": {
+  "speaker_0": "Ben",
+  "speaker_1": "Nora"
+ },
+ "turns": [
+  {
+   "i": 0,
+   "speaker": "Ben",
+   "start": 0.25,
+   "end": 5.663,
+   "text": "Tatort: Zimmer zwölf. Das Opfer: eine Mundschleimhaut.",
+   "stt": "Tatort Zimmer 12. Das Opfer: eine Mundschleimhaut.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 1,
+   "speaker": "Nora",
+   "start": 5.863,
+   "end": 9.485,
+   "text": "Ben. Wir sind ein Pflegepodcast, kein Krimi.",
+   "stt": "Ben, wir sind ein Pflegepodcast, kein Krimi.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 2,
+   "speaker": "Ben",
+   "start": 9.767,
+   "end": 10.621,
+   "text": "Heute schon.",
+   "stt": "Heute schon.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 3,
+   "speaker": "Nora",
+   "start": 15.521,
+   "end": 26.181,
+   "text": "Willkommen zurück bei Pflege-WG, Folge sechs unserer Prophylaxen-Reihe. Heute: Soor- und Parotitisprophylaxe. Und bevor jemand fragt...",
+   "stt": "Willkommen zurück bei Pflege WG, Folge sechs unserer Prophylaxenreihe. Heute: Soor- und Parotitisprophylaxe. Und bevor jemand fragt ...",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 4,
+   "speaker": "Ben",
+   "start": 26.425,
+   "end": 30.22,
+   "text": "Ja. Ich trage die Strümpfe. Wette ist Wette.",
+   "stt": "Ja, ich trage die Strümpfe. Wette ist Wette.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 5,
+   "speaker": "Nora",
+   "start": 30.546,
+   "end": 31.826,
+   "text": "Wie fühlt es sich an?",
+   "stt": "Wie fühlt es sich an?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 6,
+   "speaker": "Ben",
+   "start": 32.032,
+   "end": 35.478,
+   "text": "Warm. Eng. Ich verstehe jetzt jeden Patienten.",
+   "stt": "Warm, eng. Ich verstehe jetzt jeden Patienten.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 7,
+   "speaker": "Nora",
+   "start": 35.766,
+   "end": 38.434,
+   "text": "Gut. Dann zum Fall.",
+   "stt": "Gut, dann zum Fall.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 8,
+   "speaker": "Ben",
+   "start": 38.804,
+   "end": 53.06,
+   "text": "Frau Weber, einundachtzig Jahre. Seit einer Woche bei uns wegen einer Lungenentzündung. Sie bekommt Antibiotika und Sauerstoff über eine Nasenbrille. Sie trägt eine Zahnprothese, trinkt wenig und isst seit Tagen kaum etwas.",
+   "stt": "Frau Weber, 81 Jahre. Seit einer Woche bei uns wegen einer Lungenentzündung. Sie bekommt Antibiotika und Sauerstoff über eine Nasenbrille. Sie trägt eine Zahnprothese, trinkt wenig und isst seit Tagen kaum etwas.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 9,
+   "speaker": "Nora",
+   "start": 53.31,
+   "end": 55.133,
+   "text": "Und heute Morgen sagt sie...",
+   "stt": "Und heute Morgen sagt sie ...",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 10,
+   "speaker": "Ben",
+   "start": 55.465,
+   "end": 58.052,
+   "text": "„Es brennt im Mund. Ich mag nichts essen.“",
+   "stt": "Es brennt im Mund. Ich mag nichts essen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 11,
+   "speaker": "Nora",
+   "start": 58.264,
+   "end": 60.067,
+   "text": "Klingt nach einem Fall für uns.",
+   "stt": "Klingt nach einem Fall für uns.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 12,
+   "speaker": "Ben",
+   "start": 60.361,
+   "end": 63.145,
+   "text": "Also: Spurensicherung. Was brauchen wir?",
+   "stt": "Also Spurensicherung. Was brauchen wir?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 13,
+   "speaker": "Nora",
+   "start": 63.521,
+   "end": 74.682,
+   "text": "Handschuhe, eine kleine Lampe und einen Spatel. Und ganz wichtig: Erst erklären wir Frau Weber, was wir machen. Niemand mag es, wenn ihm einfach jemand in den Mund leuchtet.",
+   "stt": "Handschuhe, eine kleine Lampe und einen Spatel. Und ganz wichtig: Erst erklären wir Frau Weber, was wir machen. Niemand mag es, wenn ihm einfach jemand in den Mund leuchtet.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 14,
+   "speaker": "Ben",
+   "start": 74.938,
+   "end": 85.581,
+   "text": "Okay, Prothese raus, Lampe an... Nora. Da sind weiße Beläge. An der Zunge und innen an der Wange. Drumherum ist alles gerötet.",
+   "stt": "Okay, Prothese raus, Lampe an. Nora, da sind weiße Belege an der Zunge und innen an der Wange. Drumherum ist alles gerötet.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 15,
+   "speaker": "Nora",
+   "start": 85.919,
+   "end": 88.154,
+   "text": "Erster Verdächtiger. Soor.",
+   "stt": "Erster Verdächtiger: Soor.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 16,
+   "speaker": "Ben",
+   "start": 88.372,
+   "end": 90.272,
+   "text": "Und wer steckt dahinter?",
+   "stt": "Und wer steckt dahinter?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 17,
+   "speaker": "Nora",
+   "start": 90.572,
+   "end": 104.337,
+   "text": "Meistens ein Hefepilz. Candida albicans. Soor ist eine Pilzinfektion der Mundschleimhaut. Typisch sind weiße Beläge, Rötungen und Schmerzen. Deshalb mag sie auch nicht mehr essen und trinken.",
+   "stt": "Meistens ein Hefepilz, Candida albicans. Soor ist eine Pilzinfektion der Mundschleimhaut. Typisch sind weiße Belege, Rötungen und Schmerzen. Deshalb mag sie auch nicht mehr essen und trinken.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 18,
+   "speaker": "Ben",
+   "start": 104.719,
+   "end": 109.596,
+   "text": "Und das macht's noch schlimmer, oder? Wer nicht trinkt, hat einen trockenen Mund.",
+   "stt": "Und das macht's noch schlimmer, oder? Wer nicht trinkt, hat einen trockenen Mund.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 19,
+   "speaker": "Nora",
+   "start": 109.858,
+   "end": 115.948,
+   "text": "Genau, ein Teufelskreis. Aber warte, schau mal genauer hin. Sie hält sich die Wange.",
+   "stt": "Genau, ein Teufelskreis. Aber warte, schau mal genauer hin. Sie hält sich die Wange.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 20,
+   "speaker": "Ben",
+   "start": 116.292,
+   "end": 123.272,
+   "text": "Stimmt. Die linke Wange ist geschwollen. Hier, vor dem Ohr. Und sie sagt, Kauen tut weh.",
+   "stt": "Stimmt. Die linke Wange ist geschwollen. Hier vor dem Ohr. Und sie sagt, kauen tut weh.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 21,
+   "speaker": "Nora",
+   "start": 123.496,
+   "end": 126.499,
+   "text": "Zweiter Verdächtiger. Parotitis.",
+   "stt": "Zweiter Verdächtiger: Parotitis.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 22,
+   "speaker": "Ben",
+   "start": 126.805,
+   "end": 128.189,
+   "text": "Die Ohrspeicheldrüse?",
+   "stt": "Die Ohrspeicheldrüse?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 23,
+   "speaker": "Nora",
+   "start": 128.577,
+   "end": 140.994,
+   "text": "Genau. Eine Parotitis ist eine Entzündung der Ohrspeicheldrüse. Sie entsteht oft, wenn zu wenig Speichel fließt und sich Bakterien ansammeln. Dann schwillt die Wange an und tut weh.",
+   "stt": "Genau. Eine Parotitis ist eine Entzündung der Ohrspeicheldrüse. Sie entsteht oft, wenn zu wenig Speichel fließt und sich Bakterien ansammeln. Dann schwillt die Wange an und tut weh.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 24,
+   "speaker": "Ben",
+   "start": 141.262,
+   "end": 145.014,
+   "text": "Zwei Täter in einem Mund. Das ist ja eine richtige Bande.",
+   "stt": "Zwei Täter in einem Mund. Das ist ja eine richtige Bande.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 25,
+   "speaker": "Nora",
+   "start": 145.364,
+   "end": 151.893,
+   "text": "Und jetzt die wichtigste Frage für jeden Krimi: das Motiv. Warum gerade Frau Weber?",
+   "stt": "Und jetzt die wichtigste Frage für jeden Krimi: das Motiv. Warum gerade Frau Weber?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 26,
+   "speaker": "Ben",
+   "start": 152.123,
+   "end": 156.4,
+   "text": "Lass mich, ich hab mitgeschrieben. Erstens: die Antibiotika.",
+   "stt": "Lass mich, ich hab mitgeschrieben. Erstens: die Antibiotika.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 27,
+   "speaker": "Nora",
+   "start": 156.712,
+   "end": 157.511,
+   "text": "Warum?",
+   "stt": "Warum?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 28,
+   "speaker": "Ben",
+   "start": 157.905,
+   "end": 164.802,
+   "text": "Weil Antibiotika nicht nur die bösen Bakterien treffen, sondern auch die guten im Mund. Und dann hat der Pilz freie Bahn.",
+   "stt": "Weil Antibiotika nicht nur die bösen Bakterien treffen, sondern auch die guten im Mund. Und dann hat der Pilz freie Bahn.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 29,
+   "speaker": "Nora",
+   "start": 165.076,
+   "end": 166.271,
+   "text": "Gut. Zweitens?",
+   "stt": "Gut. Zweitens?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 30,
+   "speaker": "Ben",
+   "start": 166.627,
+   "end": 169.587,
+   "text": "Der Sauerstoff. Der trocknet den Mund aus.",
+   "stt": "Der Sauerstoff. Der trocknet den Mund aus.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 31,
+   "speaker": "Nora",
+   "start": 169.823,
+   "end": 170.403,
+   "text": "Drittens?",
+   "stt": "Drittens?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 32,
+   "speaker": "Ben",
+   "start": 170.721,
+   "end": 174.3,
+   "text": "Sie trinkt wenig, also noch trockener. Und sie isst kaum.",
+   "stt": "Sie trinkt wenig, also noch trockener und sie isst kaum.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 33,
+   "speaker": "Nora",
+   "start": 174.7,
+   "end": 176.56,
+   "text": "Und warum ist das Essen so wichtig?",
+   "stt": "Und warum ist das Essen so wichtig?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 34,
+   "speaker": "Ben",
+   "start": 176.84,
+   "end": 180.32,
+   "text": "Weil... beim Kauen Speichel fließt?",
+   "stt": "Weil beim Kauen Speichel fließt?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 35,
+   "speaker": "Nora",
+   "start": 180.682,
+   "end": 191.596,
+   "text": "Genau! Wer nicht kaut, bei dem fließt kaum Speichel. Speichel spült und schützt den Mund. Ohne ihn haben Bakterien leichtes Spiel, vor allem an der Ohrspeicheldrüse.",
+   "stt": "Genau. Wer nicht kaut, bei dem fließt kaum Speichel. Speichel spült und schützt den Mund. Ohne ihn haben Bakterien leichtes Spiel, vor allem an der Ohrspeicheldrüse.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 36,
+   "speaker": "Ben",
+   "start": 191.838,
+   "end": 196.775,
+   "text": "Viertens: die Zahnprothese. Darunter kann sich einiges verstecken.",
+   "stt": "Viertens: die Zahnprothese. Darunter kann sich einiges verstecken.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 37,
+   "speaker": "Nora",
+   "start": 197.099,
+   "end": 203.079,
+   "text": "Und fünftens: Sie ist durch die Lungenentzündung geschwächt, ihr Immunsystem hat gerade genug zu tun.",
+   "stt": "Und fünftens: Sie ist durch die Lungenentzündung geschwächt. Ihr Immunsystem hat gerade genug zu tun.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 38,
+   "speaker": "Ben",
+   "start": 203.283,
+   "end": 205.444,
+   "text": "Also ein perfektes Tatmotiv.",
+   "stt": "Also ein perfektes Tatmotiv.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 39,
+   "speaker": "Nora",
+   "start": 205.73,
+   "end": 219.206,
+   "text": "Und das ist der Punkt: Wer im Krankenhaus oder im Pflegeheim liegt, hat oft gleich mehrere davon. Bettlägerigkeit, Mundtrockenheit, Prothese, Antibiotika, manchmal auch Bewusstseinsstörungen. Die muss man auf dem Schirm haben.",
+   "stt": "Und das ist der Punkt. Wer im Krankenhaus oder im Pflegeheim liegt, hat oft gleich mehrere davon. Bettlägerigkeit, Mundtrockenheit, Prothese, Antibiotika, manchmal auch Bewusstseinsstörung. Die muss man auf dem Schirm haben.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 40,
+   "speaker": "Ben",
+   "start": 219.574,
+   "end": 226.256,
+   "text": "Okay, jetzt kommt mein Plan. Ich nehme einen Tupfer und wische die weißen Beläge einfach weg. Fall gelöst.",
+   "stt": "Okay, jetzt kommt mein Plan. Ich nehme einen Tupfer und wische die weißen Belege einfach weg. Fall gelöst.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 41,
+   "speaker": "Nora",
+   "start": 226.504,
+   "end": 229.375,
+   "text": "Nein, Herr Kommissar. Fall nicht gelöst.",
+   "stt": "Nein, Herr Kommissar. Fall nicht gelöst.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 42,
+   "speaker": "Ben",
+   "start": 229.705,
+   "end": 230.422,
+   "text": "Warum nicht?",
+   "stt": "Warum nicht?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 43,
+   "speaker": "Nora",
+   "start": 230.632,
+   "end": 243.213,
+   "text": "Weil der Soor schon da ist. Dann ist Prophylaxe zu spät. Jetzt informierst du den Arzt, der entscheidet über die Behandlung. Und du dokumentierst genau, was du gesehen hast. Die Schwellung an der Wange natürlich auch.",
+   "stt": "Weil der Soor schon da ist. Dann ist Prophylaxe zu spät. Jetzt informierst du den Arzt, der entscheidet über die Behandlung. Und du dokumentierst genau, was du gesehen hast. Die Schwellung an der Wange natürlich auch.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 44,
+   "speaker": "Ben",
+   "start": 243.505,
+   "end": 251.649,
+   "text": "Okay. Arzt informieren, dokumentieren. Aber dann die eigentliche Frage: Wie verhindern wir, dass es überhaupt so weit kommt?",
+   "stt": "Okay, Arzt informieren, dokumentieren. Aber dann die eigentliche Frage: Wie verhindern wir, dass es überhaupt so weit kommt?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 45,
+   "speaker": "Nora",
+   "start": 252.023,
+   "end": 259.822,
+   "text": "Das ist die Prophylaxe. Erstens: regelmäßige, gründliche Mundpflege. Nicht nur mal schnell, sondern richtig.",
+   "stt": "Das ist die Prophylaxe. Erstens: regelmäßige, gründliche Mundpflege. Nicht nur mal schnell, sondern richtig.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 46,
+   "speaker": "Ben",
+   "start": 260.076,
+   "end": 265.884,
+   "text": "Zweitens: jeden Tag hineinschauen. Gibt es Beläge, Rötungen oder Verletzungen?",
+   "stt": "Zweitens: Jeden Tag hineinschauen. Gibt es Belege, Rötungen oder Verletzungen?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 47,
+   "speaker": "Nora",
+   "start": 266.22,
+   "end": 274.726,
+   "text": "Drittens: Die Zahnprothese wird regelmäßig herausgenommen und gereinigt. Und dabei schaust du dir die Schleimhaut darunter an.",
+   "stt": "Drittens: Die Zahnprothese wird regelmäßig herausgenommen und gereinigt. Und dabei schaust du dir die Schleimhaut darunter an.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 48,
+   "speaker": "Ben",
+   "start": 274.942,
+   "end": 276.468,
+   "text": "Das wird oft vergessen, oder?",
+   "stt": "Das wird oft vergessen, oder?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 49,
+   "speaker": "Nora",
+   "start": 276.766,
+   "end": 283.132,
+   "text": "Leider ja. Viertens: die Mundschleimhaut feucht halten. Gerade bei Sauerstoff.",
+   "stt": "Leider ja. Viertens: Die Mundschleimhaut feucht halten, gerade bei Sauerstoff.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 50,
+   "speaker": "Ben",
+   "start": 283.512,
+   "end": 289.022,
+   "text": "Fünftens: den Speichelfluss anregen. Ausreichend trinken, wenn erlaubt.",
+   "stt": "Fünftens: Den Speichelfluss anregen. Ausreichend trinken, wenn erlaubt.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 51,
+   "speaker": "Nora",
+   "start": 289.282,
+   "end": 297.89,
+   "text": "Und zuckerfreier Kaugummi, falls die Patientin das kann. Oder saure Geschmacksreize nach Absprache, zum Beispiel ein Zitronentee.",
+   "stt": "Und zuckerfreier Kaugummi, falls die Patientin das kann. Oder saure Geschmacksreize nach Absprache, zum Beispiel ein Zitronentee.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 52,
+   "speaker": "Ben",
+   "start": 298.232,
+   "end": 302.11,
+   "text": "Zitronentee gegen Parotitis. Das klingt wie ein Geheimrezept.",
+   "stt": "Zitronentee gegen Parotitis. Das klingt wie ein Geheimrezept.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 53,
+   "speaker": "Nora",
+   "start": 302.332,
+   "end": 312.911,
+   "text": "Kein Geheimrezept. Es ist einfach so: Saures bringt die Speicheldrüsen zum Arbeiten. Und eine Drüse, die arbeitet, entzündet sich nicht so schnell.",
+   "stt": "Kein Geheimrezept. Es ist einfach so: Saures bringt die Speicheldrüsen zum Arbeiten. Und eine Drüse, die arbeitet, entzündet sich nicht so schnell.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 54,
+   "speaker": "Ben",
+   "start": 313.215,
+   "end": 314.695,
+   "text": "Und wenn sie wieder etwas isst?",
+   "stt": "Und wenn sie wieder etwas isst?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 55,
+   "speaker": "Nora",
+   "start": 315.081,
+   "end": 319.201,
+   "text": "Dann kaut sie, dann fließt Speichel. Alles hängt zusammen.",
+   "stt": "Dann kaut sie, dann fließt Speichel. Alles hängt zusammen.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 56,
+   "speaker": "Ben",
+   "start": 319.467,
+   "end": 322.431,
+   "text": "Akte geschlossen. Darf ich das Urteil sprechen?",
+   "stt": "Akte geschlossen. Darf ich das Urteil sprechen?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 57,
+   "speaker": "Nora",
+   "start": 322.779,
+   "end": 324.212,
+   "text": "Bitte, Herr Kommissar.",
+   "stt": "Bitte, Herr Kommissar.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 58,
+   "speaker": "Ben",
+   "start": 324.44,
+   "end": 334.439,
+   "text": "Soor: eine Pilzinfektion der Mundschleimhaut, meist durch Candida albicans, mit weißen Belägen, Rötungen und Schmerzen.",
+   "stt": "Soor, eine Pilzinfektion der Mundschleimhaut, meist durch Candida albicans, mit weißen Belegen, Rötungen und Schmerzen.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 59,
+   "speaker": "Nora",
+   "start": 334.749,
+   "end": 343.906,
+   "text": "Parotitis: eine Entzündung der Ohrspeicheldrüse, oft durch zu wenig Speichel und Bakterien, mit Schwellung und Schmerzen an der Wange.",
+   "stt": "Parotitis, eine Entzündung der Ohrspeicheldrüse, oft durch zu wenig Speichel und Bakterien, mit Schwellung und Schmerzen an der Wange.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 60,
+   "speaker": "Ben",
+   "start": 344.298,
+   "end": 354.537,
+   "text": "Die Hauptverdächtigen: Antibiotika, ein trockener Mund, Sauerstoff, zu wenig trinken und essen, Zahnprothesen und ein schwaches Immunsystem.",
+   "stt": "Die Hauptverdächtigen: Antibiotika, ein trockener Mund, Sauerstoff, zu wenig Trinken und Essen, Zahnprothesen und ein schwaches Immunsystem.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 61,
+   "speaker": "Nora",
+   "start": 354.809,
+   "end": 364.706,
+   "text": "Die Prophylaxe: gründliche Mundpflege, täglich kontrollieren, Prothese reinigen, Schleimhaut feucht halten und den Speichelfluss anregen.",
+   "stt": "Die Prophylaxe: Gründliche Mundpflege, täglich kontrollieren, Prothese reinigen, Schleimhaut feucht halten und den Speichelfluss anregen.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 62,
+   "speaker": "Ben",
+   "start": 365.06,
+   "end": 369.443,
+   "text": "Und wenn der Täter schon da ist: Arzt informieren und dokumentieren.",
+   "stt": "Und wenn der Täter schon da ist, Arzt informieren und dokumentieren.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 63,
+   "speaker": "Nora",
+   "start": 369.677,
+   "end": 371.719,
+   "text": "Fall gelöst. Und Ben?",
+   "stt": "Fall gelöst. Und Ben?",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 64,
+   "speaker": "Ben",
+   "start": 372.035,
+   "end": 372.48,
+   "text": "Ja?",
+   "stt": "Ja?",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 65,
+   "speaker": "Nora",
+   "start": 372.878,
+   "end": 374.598,
+   "text": "Die Strümpfe stehen dir.",
+   "stt": "Die Strümpfe stehen dir.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 66,
+   "speaker": "Ben",
+   "start": 374.948,
+   "end": 380.057,
+   "text": "Ich weiß. So, das war's für heute von uns.",
+   "stt": "Ich weiß. So, das war's für heute von uns.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 67,
+   "speaker": "Nora",
+   "start": 380.417,
+   "end": 384.517,
+   "text": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
+   "stt": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 68,
+   "speaker": "Ben",
+   "start": 384.757,
+   "end": 389.817,
+   "text": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "stt": "Und falls euch das was gebracht hat für die Ausbildung oder ihr einfach Lust auf mehr habt ...",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 69,
+   "speaker": "Nora",
+   "start": 389.877,
+   "end": 394.074,
+   "text": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "stt": "Dann abonniert uns gern. Kostet nix und ihr verpasst keine Folge mehr.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 70,
+   "speaker": "Ben",
+   "start": 394.276,
+   "end": 401.772,
+   "text": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "stt": "Und wenn ihr noch Fragen habt zum Thema oder was unklar war oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab ...",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 71,
+   "speaker": "Nora",
+   "start": 401.832,
+   "end": 403.875,
+   "text": "Was regelmäßig vorkommt—",
+   "stt": "Was regelmäßig vorkommt.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 72,
+   "speaker": "Ben",
+   "start": 403.935,
+   "end": 407.32,
+   "text": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "stt": "Dann schreibt's einfach in die Kommentare. Wir lesen wirklich alles.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 73,
+   "speaker": "Nora",
+   "start": 407.566,
+   "end": 412.679,
+   "text": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "stt": "Stimmt. Und manchmal wird aus euren Fragen sogar die nächste Folge. Also scheut euch nicht.",
+   "diarization": "speaker_1"
+  },
+  {
+   "i": 74,
+   "speaker": "Ben",
+   "start": 413.007,
+   "end": 415.908,
+   "text": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "stt": "Genau. Bis zum nächsten Mal bei Pflege WG.",
+   "diarization": "speaker_0"
+  },
+  {
+   "i": 75,
+   "speaker": "Nora",
+   "start": 416.116,
+   "end": 418.116,
+   "text": "Macht's gut, tschüss zusammen!",
+   "stt": "Macht's gut. Tschüss zusammen.",
+   "diarization": "speaker_1"
+  }
+ ]
+}

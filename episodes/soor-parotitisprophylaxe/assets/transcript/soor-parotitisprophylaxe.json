@@ -1,0 +1,5151 @@
+{
+ "language_code": "deu",
+ "segments": [
+  {
+   "text": "Tatort Zimmer 12. Das Opfer: eine Mundschleimhaut.",
+   "start_time": 0.25,
+   "end_time": 5.663,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Tatort",
+     "start_time": 0.32,
+     "end_time": 0.84
+    },
+    {
+     "text": "Zimmer",
+     "start_time": 1.24,
+     "end_time": 1.56
+    },
+    {
+     "text": "12.",
+     "start_time": 1.64,
+     "end_time": 2.1
+    },
+    {
+     "text": "Das",
+     "start_time": 2.88,
+     "end_time": 3.0
+    },
+    {
+     "text": "Opfer:",
+     "start_time": 3.08,
+     "end_time": 3.4
+    },
+    {
+     "text": "eine",
+     "start_time": 4.36,
+     "end_time": 4.58
+    },
+    {
+     "text": "Mundschleimhaut.",
+     "start_time": 4.64,
+     "end_time": 5.54
+    }
+   ]
+  },
+  {
+   "text": "Ben, wir sind ein Pflegepodcast, kein Krimi.",
+   "start_time": 5.863,
+   "end_time": 9.485,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Ben,",
+     "start_time": 6.6,
+     "end_time": 6.9
+    },
+    {
+     "text": "wir",
+     "start_time": 7.38,
+     "end_time": 7.46
+    },
+    {
+     "text": "sind",
+     "start_time": 7.48,
+     "end_time": 7.6
+    },
+    {
+     "text": "ein",
+     "start_time": 7.64,
+     "end_time": 7.76
+    },
+    {
+     "text": "Pflegepodcast,",
+     "start_time": 7.78,
+     "end_time": 8.68
+    },
+    {
+     "text": "kein",
+     "start_time": 8.78,
+     "end_time": 8.94
+    },
+    {
+     "text": "Krimi.",
+     "start_time": 9.0,
+     "end_time": 9.38
+    }
+   ]
+  },
+  {
+   "text": "Heute schon.",
+   "start_time": 9.767,
+   "end_time": 10.621,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Heute",
+     "start_time": 9.86,
+     "end_time": 10.14
+    },
+    {
+     "text": "schon.",
+     "start_time": 10.2,
+     "end_time": 10.5
+    }
+   ]
+  },
+  {
+   "text": "Willkommen zurück bei Pflege WG, Folge sechs unserer Prophylaxenreihe. Heute: Soor- und Parotitisprophylaxe. Und bevor jemand fragt ...",
+   "start_time": 15.521,
+   "end_time": 26.181,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Willkommen",
+     "start_time": 15.94,
+     "end_time": 16.26
+    },
+    {
+     "text": "zurück",
+     "start_time": 16.32,
+     "end_time": 16.6
+    },
+    {
+     "text": "bei",
+     "start_time": 16.66,
+     "end_time": 16.82
+    },
+    {
+     "text": "Pflege",
+     "start_time": 16.92,
+     "end_time": 17.2
+    },
+    {
+     "text": "WG,",
+     "start_time": 17.26,
+     "end_time": 17.58
+    },
+    {
+     "text": "Folge",
+     "start_time": 18.0,
+     "end_time": 18.22
+    },
+    {
+     "text": "sechs",
+     "start_time": 18.3,
+     "end_time": 18.58
+    },
+    {
+     "text": "unserer",
+     "start_time": 18.66,
+     "end_time": 18.98
+    },
+    {
+     "text": "Prophylaxenreihe.",
+     "start_time": 19.06,
+     "end_time": 20.0
+    },
+    {
+     "text": "Heute:",
+     "start_time": 20.6,
+     "end_time": 20.98
+    },
+    {
+     "text": "Soor-",
+     "start_time": 21.6,
+     "end_time": 21.88
+    },
+    {
+     "text": "und",
+     "start_time": 22.04,
+     "end_time": 22.18
+    },
+    {
+     "text": "Parotitisprophylaxe.",
+     "start_time": 22.28,
+     "end_time": 23.68
+    },
+    {
+     "text": "Und",
+     "start_time": 24.72,
+     "end_time": 24.88
+    },
+    {
+     "text": "bevor",
+     "start_time": 24.98,
+     "end_time": 25.28
+    },
+    {
+     "text": "jemand",
+     "start_time": 25.32,
+     "end_time": 25.58
+    },
+    {
+     "text": "fragt",
+     "start_time": 25.64,
+     "end_time": 26.06
+    },
+    {
+     "text": "...",
+     "start_time": 26.08,
+     "end_time": 26.08
+    }
+   ]
+  },
+  {
+   "text": "Ja, ich trage die Strümpfe. Wette ist Wette.",
+   "start_time": 26.425,
+   "end_time": 30.22,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Ja,",
+     "start_time": 27.12,
+     "end_time": 27.26
+    },
+    {
+     "text": "ich",
+     "start_time": 27.74,
+     "end_time": 27.92
+    },
+    {
+     "text": "trage",
+     "start_time": 27.96,
+     "end_time": 28.26
+    },
+    {
+     "text": "die",
+     "start_time": 28.3,
+     "end_time": 28.38
+    },
+    {
+     "text": "Strümpfe.",
+     "start_time": 28.42,
+     "end_time": 28.9
+    },
+    {
+     "text": "Wette",
+     "start_time": 29.36,
+     "end_time": 29.6
+    },
+    {
+     "text": "ist",
+     "start_time": 29.64,
+     "end_time": 29.78
+    },
+    {
+     "text": "Wette.",
+     "start_time": 29.84,
+     "end_time": 30.1
+    }
+   ]
+  },
+  {
+   "text": "Wie fühlt es sich an?",
+   "start_time": 30.546,
+   "end_time": 31.826,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Wie",
+     "start_time": 30.92,
+     "end_time": 31.04
+    },
+    {
+     "text": "fühlt",
+     "start_time": 31.1,
+     "end_time": 31.26
+    },
+    {
+     "text": "es",
+     "start_time": 31.3,
+     "end_time": 31.38
+    },
+    {
+     "text": "sich",
+     "start_time": 31.4,
+     "end_time": 31.54
+    },
+    {
+     "text": "an?",
+     "start_time": 31.62,
+     "end_time": 31.76
+    }
+   ]
+  },
+  {
+   "text": "Warm, eng. Ich verstehe jetzt jeden Patienten.",
+   "start_time": 32.032,
+   "end_time": 35.478,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Warm,",
+     "start_time": 32.18,
+     "end_time": 32.54
+    },
+    {
+     "text": "eng.",
+     "start_time": 33.06,
+     "end_time": 33.26
+    },
+    {
+     "text": "Ich",
+     "start_time": 33.78,
+     "end_time": 33.88
+    },
+    {
+     "text": "verstehe",
+     "start_time": 33.92,
+     "end_time": 34.26
+    },
+    {
+     "text": "jetzt",
+     "start_time": 34.3,
+     "end_time": 34.52
+    },
+    {
+     "text": "jeden",
+     "start_time": 34.58,
+     "end_time": 34.78
+    },
+    {
+     "text": "Patienten.",
+     "start_time": 34.84,
+     "end_time": 35.36
+    }
+   ]
+  },
+  {
+   "text": "Gut, dann zum Fall.",
+   "start_time": 35.766,
+   "end_time": 38.434,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Gut,",
+     "start_time": 36.76,
+     "end_time": 37.02
+    },
+    {
+     "text": "dann",
+     "start_time": 37.5,
+     "end_time": 37.76
+    },
+    {
+     "text": "zum",
+     "start_time": 37.84,
+     "end_time": 37.98
+    },
+    {
+     "text": "Fall.",
+     "start_time": 38.06,
+     "end_time": 38.32
+    }
+   ]
+  },
+  {
+   "text": "Frau Weber, 81 Jahre. Seit einer Woche bei uns wegen einer Lungenentzündung. Sie bekommt Antibiotika und Sauerstoff über eine Nasenbrille. Sie trägt eine Zahnprothese, trinkt wenig und isst seit Tagen kaum etwas.",
+   "start_time": 38.804,
+   "end_time": 53.06,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Frau",
+     "start_time": 38.98,
+     "end_time": 39.18
+    },
+    {
+     "text": "Weber,",
+     "start_time": 39.26,
+     "end_time": 39.6
+    },
+    {
+     "text": "81",
+     "start_time": 40.0,
+     "end_time": 40.6
+    },
+    {
+     "text": "Jahre.",
+     "start_time": 40.66,
+     "end_time": 40.98
+    },
+    {
+     "text": "Seit",
+     "start_time": 41.42,
+     "end_time": 41.62
+    },
+    {
+     "text": "einer",
+     "start_time": 41.7,
+     "end_time": 41.9
+    },
+    {
+     "text": "Woche",
+     "start_time": 41.94,
+     "end_time": 42.16
+    },
+    {
+     "text": "bei",
+     "start_time": 42.22,
+     "end_time": 42.36
+    },
+    {
+     "text": "uns",
+     "start_time": 42.42,
+     "end_time": 42.64
+    },
+    {
+     "text": "wegen",
+     "start_time": 42.68,
+     "end_time": 42.86
+    },
+    {
+     "text": "einer",
+     "start_time": 42.9,
+     "end_time": 43.1
+    },
+    {
+     "text": "Lungenentzündung.",
+     "start_time": 43.14,
+     "end_time": 44.0
+    },
+    {
+     "text": "Sie",
+     "start_time": 44.6,
+     "end_time": 44.7
+    },
+    {
+     "text": "bekommt",
+     "start_time": 44.72,
+     "end_time": 45.06
+    },
+    {
+     "text": "Antibiotika",
+     "start_time": 45.1,
+     "end_time": 45.86
+    },
+    {
+     "text": "und",
+     "start_time": 46.02,
+     "end_time": 46.12
+    },
+    {
+     "text": "Sauerstoff",
+     "start_time": 46.18,
+     "end_time": 46.8
+    },
+    {
+     "text": "über",
+     "start_time": 46.86,
+     "end_time": 47.0
+    },
+    {
+     "text": "eine",
+     "start_time": 47.02,
+     "end_time": 47.2
+    },
+    {
+     "text": "Nasenbrille.",
+     "start_time": 47.26,
+     "end_time": 47.92
+    },
+    {
+     "text": "Sie",
+     "start_time": 48.42,
+     "end_time": 48.52
+    },
+    {
+     "text": "trägt",
+     "start_time": 48.58,
+     "end_time": 48.84
+    },
+    {
+     "text": "eine",
+     "start_time": 48.88,
+     "end_time": 49.06
+    },
+    {
+     "text": "Zahnprothese,",
+     "start_time": 49.14,
+     "end_time": 49.94
+    },
+    {
+     "text": "trinkt",
+     "start_time": 50.36,
+     "end_time": 50.64
+    },
+    {
+     "text": "wenig",
+     "start_time": 50.7,
+     "end_time": 51.1
+    },
+    {
+     "text": "und",
+     "start_time": 51.3,
+     "end_time": 51.4
+    },
+    {
+     "text": "isst",
+     "start_time": 51.46,
+     "end_time": 51.62
+    },
+    {
+     "text": "seit",
+     "start_time": 51.68,
+     "end_time": 51.84
+    },
+    {
+     "text": "Tagen",
+     "start_time": 51.9,
+     "end_time": 52.22
+    },
+    {
+     "text": "kaum",
+     "start_time": 52.32,
+     "end_time": 52.54
+    },
+    {
+     "text": "etwas.",
+     "start_time": 52.6,
+     "end_time": 52.94
+    }
+   ]
+  },
+  {
+   "text": "Und heute Morgen sagt sie ...",
+   "start_time": 53.31,
+   "end_time": 55.133,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 53.58,
+     "end_time": 53.68
+    },
+    {
+     "text": "heute",
+     "start_time": 53.74,
+     "end_time": 53.96
+    },
+    {
+     "text": "Morgen",
+     "start_time": 54.04,
+     "end_time": 54.38
+    },
+    {
+     "text": "sagt",
+     "start_time": 54.46,
+     "end_time": 54.72
+    },
+    {
+     "text": "sie",
+     "start_time": 54.78,
+     "end_time": 55.0
+    },
+    {
+     "text": "...",
+     "start_time": 55.0,
+     "end_time": 55.0
+    }
+   ]
+  },
+  {
+   "text": "Es brennt im Mund. Ich mag nichts essen.",
+   "start_time": 55.465,
+   "end_time": 58.052,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Es",
+     "start_time": 55.66,
+     "end_time": 55.78
+    },
+    {
+     "text": "brennt",
+     "start_time": 55.86,
+     "end_time": 56.14
+    },
+    {
+     "text": "im",
+     "start_time": 56.18,
+     "end_time": 56.24
+    },
+    {
+     "text": "Mund.",
+     "start_time": 56.3,
+     "end_time": 56.56
+    },
+    {
+     "text": "Ich",
+     "start_time": 56.9,
+     "end_time": 57.02
+    },
+    {
+     "text": "mag",
+     "start_time": 57.08,
+     "end_time": 57.28
+    },
+    {
+     "text": "nichts",
+     "start_time": 57.34,
+     "end_time": 57.58
+    },
+    {
+     "text": "essen.",
+     "start_time": 57.64,
+     "end_time": 57.92
+    }
+   ]
+  },
+  {
+   "text": "Klingt nach einem Fall für uns.",
+   "start_time": 58.264,
+   "end_time": 60.067,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Klingt",
+     "start_time": 58.68,
+     "end_time": 58.88
+    },
+    {
+     "text": "nach",
+     "start_time": 58.92,
+     "end_time": 59.04
+    },
+    {
+     "text": "einem",
+     "start_time": 59.08,
+     "end_time": 59.28
+    },
+    {
+     "text": "Fall",
+     "start_time": 59.32,
+     "end_time": 59.52
+    },
+    {
+     "text": "für",
+     "start_time": 59.56,
+     "end_time": 59.68
+    },
+    {
+     "text": "uns.",
+     "start_time": 59.74,
+     "end_time": 60.0
+    }
+   ]
+  },
+  {
+   "text": "Also Spurensicherung. Was brauchen wir?",
+   "start_time": 60.361,
+   "end_time": 63.145,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Also",
+     "start_time": 60.5,
+     "end_time": 60.8
+    },
+    {
+     "text": "Spurensicherung.",
+     "start_time": 61.02,
+     "end_time": 61.9
+    },
+    {
+     "text": "Was",
+     "start_time": 62.24,
+     "end_time": 62.4
+    },
+    {
+     "text": "brauchen",
+     "start_time": 62.44,
+     "end_time": 62.8
+    },
+    {
+     "text": "wir?",
+     "start_time": 62.84,
+     "end_time": 63.0
+    }
+   ]
+  },
+  {
+   "text": "Handschuhe, eine kleine Lampe und einen Spatel. Und ganz wichtig: Erst erklären wir Frau Weber, was wir machen. Niemand mag es, wenn ihm einfach jemand in den Mund leuchtet.",
+   "start_time": 63.521,
+   "end_time": 74.682,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Handschuhe,",
+     "start_time": 63.76,
+     "end_time": 64.34
+    },
+    {
+     "text": "eine",
+     "start_time": 64.62,
+     "end_time": 64.8
+    },
+    {
+     "text": "kleine",
+     "start_time": 64.84,
+     "end_time": 65.099
+    },
+    {
+     "text": "Lampe",
+     "start_time": 65.14,
+     "end_time": 65.58
+    },
+    {
+     "text": "und",
+     "start_time": 65.8,
+     "end_time": 65.92
+    },
+    {
+     "text": "einen",
+     "start_time": 65.98,
+     "end_time": 66.14
+    },
+    {
+     "text": "Spatel.",
+     "start_time": 66.18,
+     "end_time": 66.72
+    },
+    {
+     "text": "Und",
+     "start_time": 67.4,
+     "end_time": 67.5
+    },
+    {
+     "text": "ganz",
+     "start_time": 67.58,
+     "end_time": 67.82
+    },
+    {
+     "text": "wichtig:",
+     "start_time": 67.86,
+     "end_time": 68.32
+    },
+    {
+     "text": "Erst",
+     "start_time": 68.9,
+     "end_time": 69.16
+    },
+    {
+     "text": "erklären",
+     "start_time": 69.18,
+     "end_time": 69.54
+    },
+    {
+     "text": "wir",
+     "start_time": 69.58,
+     "end_time": 69.72
+    },
+    {
+     "text": "Frau",
+     "start_time": 69.76,
+     "end_time": 69.92
+    },
+    {
+     "text": "Weber,",
+     "start_time": 69.98,
+     "end_time": 70.2
+    },
+    {
+     "text": "was",
+     "start_time": 70.28,
+     "end_time": 70.42
+    },
+    {
+     "text": "wir",
+     "start_time": 70.46,
+     "end_time": 70.56
+    },
+    {
+     "text": "machen.",
+     "start_time": 70.6,
+     "end_time": 70.96
+    },
+    {
+     "text": "Niemand",
+     "start_time": 71.52,
+     "end_time": 71.92
+    },
+    {
+     "text": "mag",
+     "start_time": 71.96,
+     "end_time": 72.2
+    },
+    {
+     "text": "es,",
+     "start_time": 72.26,
+     "end_time": 72.42
+    },
+    {
+     "text": "wenn",
+     "start_time": 72.54,
+     "end_time": 72.62
+    },
+    {
+     "text": "ihm",
+     "start_time": 72.66,
+     "end_time": 72.74
+    },
+    {
+     "text": "einfach",
+     "start_time": 72.8,
+     "end_time": 73.12
+    },
+    {
+     "text": "jemand",
+     "start_time": 73.16,
+     "end_time": 73.48
+    },
+    {
+     "text": "in",
+     "start_time": 73.52,
+     "end_time": 73.58
+    },
+    {
+     "text": "den",
+     "start_time": 73.6,
+     "end_time": 73.7
+    },
+    {
+     "text": "Mund",
+     "start_time": 73.74,
+     "end_time": 73.96
+    },
+    {
+     "text": "leuchtet.",
+     "start_time": 74.02,
+     "end_time": 74.56
+    }
+   ]
+  },
+  {
+   "text": "Okay, Prothese raus, Lampe an. Nora, da sind weiße Belege an der Zunge und innen an der Wange. Drumherum ist alles gerötet.",
+   "start_time": 74.938,
+   "end_time": 85.581,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Okay,",
+     "start_time": 75.1,
+     "end_time": 75.38
+    },
+    {
+     "text": "Prothese",
+     "start_time": 75.72,
+     "end_time": 76.18
+    },
+    {
+     "text": "raus,",
+     "start_time": 76.24,
+     "end_time": 76.6
+    },
+    {
+     "text": "Lampe",
+     "start_time": 76.96,
+     "end_time": 77.26
+    },
+    {
+     "text": "an.",
+     "start_time": 77.38,
+     "end_time": 77.62
+    },
+    {
+     "text": "Nora,",
+     "start_time": 79.02,
+     "end_time": 79.34
+    },
+    {
+     "text": "da",
+     "start_time": 79.92,
+     "end_time": 79.98
+    },
+    {
+     "text": "sind",
+     "start_time": 80.04,
+     "end_time": 80.2
+    },
+    {
+     "text": "weiße",
+     "start_time": 80.24,
+     "end_time": 80.56
+    },
+    {
+     "text": "Belege",
+     "start_time": 80.62,
+     "end_time": 81.08
+    },
+    {
+     "text": "an",
+     "start_time": 81.52,
+     "end_time": 81.6
+    },
+    {
+     "text": "der",
+     "start_time": 81.62,
+     "end_time": 81.74
+    },
+    {
+     "text": "Zunge",
+     "start_time": 81.82,
+     "end_time": 82.12
+    },
+    {
+     "text": "und",
+     "start_time": 82.3,
+     "end_time": 82.46
+    },
+    {
+     "text": "innen",
+     "start_time": 82.52,
+     "end_time": 82.7
+    },
+    {
+     "text": "an",
+     "start_time": 82.76,
+     "end_time": 82.84
+    },
+    {
+     "text": "der",
+     "start_time": 82.88,
+     "end_time": 82.98
+    },
+    {
+     "text": "Wange.",
+     "start_time": 83.02,
+     "end_time": 83.34
+    },
+    {
+     "text": "Drumherum",
+     "start_time": 84.06,
+     "end_time": 84.5
+    },
+    {
+     "text": "ist",
+     "start_time": 84.56,
+     "end_time": 84.72
+    },
+    {
+     "text": "alles",
+     "start_time": 84.8,
+     "end_time": 85.02
+    },
+    {
+     "text": "gerötet.",
+     "start_time": 85.06,
+     "end_time": 85.56
+    }
+   ]
+  },
+  {
+   "text": "Erster Verdächtiger: Soor.",
+   "start_time": 85.919,
+   "end_time": 88.154,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Erster",
+     "start_time": 86.06,
+     "end_time": 86.34
+    },
+    {
+     "text": "Verdächtiger:",
+     "start_time": 86.38,
+     "end_time": 86.96
+    },
+    {
+     "text": "Soor.",
+     "start_time": 87.72,
+     "end_time": 88.04
+    }
+   ]
+  },
+  {
+   "text": "Und wer steckt dahinter?",
+   "start_time": 88.372,
+   "end_time": 90.272,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 89.02,
+     "end_time": 89.2
+    },
+    {
+     "text": "wer",
+     "start_time": 89.28,
+     "end_time": 89.42
+    },
+    {
+     "text": "steckt",
+     "start_time": 89.46,
+     "end_time": 89.7
+    },
+    {
+     "text": "dahinter?",
+     "start_time": 89.74,
+     "end_time": 90.16
+    }
+   ]
+  },
+  {
+   "text": "Meistens ein Hefepilz, Candida albicans. Soor ist eine Pilzinfektion der Mundschleimhaut. Typisch sind weiße Belege, Rötungen und Schmerzen. Deshalb mag sie auch nicht mehr essen und trinken.",
+   "start_time": 90.572,
+   "end_time": 104.337,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Meistens",
+     "start_time": 91.0,
+     "end_time": 91.42
+    },
+    {
+     "text": "ein",
+     "start_time": 91.46,
+     "end_time": 91.56
+    },
+    {
+     "text": "Hefepilz,",
+     "start_time": 91.6,
+     "end_time": 92.22
+    },
+    {
+     "text": "Candida",
+     "start_time": 92.78,
+     "end_time": 93.16
+    },
+    {
+     "text": "albicans.",
+     "start_time": 93.24,
+     "end_time": 93.88
+    },
+    {
+     "text": "Soor",
+     "start_time": 94.72,
+     "end_time": 95.0
+    },
+    {
+     "text": "ist",
+     "start_time": 95.06,
+     "end_time": 95.18
+    },
+    {
+     "text": "eine",
+     "start_time": 95.22,
+     "end_time": 95.38
+    },
+    {
+     "text": "Pilzinfektion",
+     "start_time": 95.44,
+     "end_time": 96.22
+    },
+    {
+     "text": "der",
+     "start_time": 96.26,
+     "end_time": 96.36
+    },
+    {
+     "text": "Mundschleimhaut.",
+     "start_time": 96.4,
+     "end_time": 97.18
+    },
+    {
+     "text": "Typisch",
+     "start_time": 98.0,
+     "end_time": 98.36
+    },
+    {
+     "text": "sind",
+     "start_time": 98.44,
+     "end_time": 98.64
+    },
+    {
+     "text": "weiße",
+     "start_time": 98.7,
+     "end_time": 98.98
+    },
+    {
+     "text": "Belege,",
+     "start_time": 99.02,
+     "end_time": 99.48
+    },
+    {
+     "text": "Rötungen",
+     "start_time": 99.84,
+     "end_time": 100.42
+    },
+    {
+     "text": "und",
+     "start_time": 100.46,
+     "end_time": 100.54
+    },
+    {
+     "text": "Schmerzen.",
+     "start_time": 100.58,
+     "end_time": 101.18
+    },
+    {
+     "text": "Deshalb",
+     "start_time": 101.98,
+     "end_time": 102.4
+    },
+    {
+     "text": "mag",
+     "start_time": 102.44,
+     "end_time": 102.6
+    },
+    {
+     "text": "sie",
+     "start_time": 102.64,
+     "end_time": 102.74
+    },
+    {
+     "text": "auch",
+     "start_time": 102.76,
+     "end_time": 102.86
+    },
+    {
+     "text": "nicht",
+     "start_time": 102.9,
+     "end_time": 103.06
+    },
+    {
+     "text": "mehr",
+     "start_time": 103.1,
+     "end_time": 103.18
+    },
+    {
+     "text": "essen",
+     "start_time": 103.24,
+     "end_time": 103.62
+    },
+    {
+     "text": "und",
+     "start_time": 103.66,
+     "end_time": 103.78
+    },
+    {
+     "text": "trinken.",
+     "start_time": 103.82,
+     "end_time": 104.26
+    }
+   ]
+  },
+  {
+   "text": "Und das macht's noch schlimmer, oder? Wer nicht trinkt, hat einen trockenen Mund.",
+   "start_time": 104.719,
+   "end_time": 109.596,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 104.78,
+     "end_time": 104.94
+    },
+    {
+     "text": "das",
+     "start_time": 104.98,
+     "end_time": 105.2
+    },
+    {
+     "text": "macht's",
+     "start_time": 105.26,
+     "end_time": 105.5
+    },
+    {
+     "text": "noch",
+     "start_time": 105.54,
+     "end_time": 105.68
+    },
+    {
+     "text": "schlimmer,",
+     "start_time": 105.7,
+     "end_time": 106.1
+    },
+    {
+     "text": "oder?",
+     "start_time": 106.2,
+     "end_time": 106.42
+    },
+    {
+     "text": "Wer",
+     "start_time": 107.34,
+     "end_time": 107.46
+    },
+    {
+     "text": "nicht",
+     "start_time": 107.5,
+     "end_time": 107.68
+    },
+    {
+     "text": "trinkt,",
+     "start_time": 107.74,
+     "end_time": 108.1
+    },
+    {
+     "text": "hat",
+     "start_time": 108.34,
+     "end_time": 108.46
+    },
+    {
+     "text": "einen",
+     "start_time": 108.5,
+     "end_time": 108.68
+    },
+    {
+     "text": "trockenen",
+     "start_time": 108.72,
+     "end_time": 109.16
+    },
+    {
+     "text": "Mund.",
+     "start_time": 109.22,
+     "end_time": 109.48
+    }
+   ]
+  },
+  {
+   "text": "Genau, ein Teufelskreis. Aber warte, schau mal genauer hin. Sie hält sich die Wange.",
+   "start_time": 109.858,
+   "end_time": 115.948,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Genau,",
+     "start_time": 110.18,
+     "end_time": 110.5
+    },
+    {
+     "text": "ein",
+     "start_time": 110.74,
+     "end_time": 110.86
+    },
+    {
+     "text": "Teufelskreis.",
+     "start_time": 110.9,
+     "end_time": 111.68
+    },
+    {
+     "text": "Aber",
+     "start_time": 112.42,
+     "end_time": 112.58
+    },
+    {
+     "text": "warte,",
+     "start_time": 112.62,
+     "end_time": 113.0
+    },
+    {
+     "text": "schau",
+     "start_time": 113.34,
+     "end_time": 113.5
+    },
+    {
+     "text": "mal",
+     "start_time": 113.54,
+     "end_time": 113.62
+    },
+    {
+     "text": "genauer",
+     "start_time": 113.66,
+     "end_time": 114.02
+    },
+    {
+     "text": "hin.",
+     "start_time": 114.06,
+     "end_time": 114.28
+    },
+    {
+     "text": "Sie",
+     "start_time": 114.94,
+     "end_time": 115.04
+    },
+    {
+     "text": "hält",
+     "start_time": 115.08,
+     "end_time": 115.22
+    },
+    {
+     "text": "sich",
+     "start_time": 115.26,
+     "end_time": 115.38
+    },
+    {
+     "text": "die",
+     "start_time": 115.42,
+     "end_time": 115.5
+    },
+    {
+     "text": "Wange.",
+     "start_time": 115.54,
+     "end_time": 115.84
+    }
+   ]
+  },
+  {
+   "text": "Stimmt. Die linke Wange ist geschwollen. Hier vor dem Ohr. Und sie sagt, kauen tut weh.",
+   "start_time": 116.292,
+   "end_time": 123.272,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Stimmt.",
+     "start_time": 116.64,
+     "end_time": 117.12
+    },
+    {
+     "text": "Die",
+     "start_time": 117.62,
+     "end_time": 117.7
+    },
+    {
+     "text": "linke",
+     "start_time": 117.76,
+     "end_time": 118.02
+    },
+    {
+     "text": "Wange",
+     "start_time": 118.1,
+     "end_time": 118.36
+    },
+    {
+     "text": "ist",
+     "start_time": 118.4,
+     "end_time": 118.52
+    },
+    {
+     "text": "geschwollen.",
+     "start_time": 118.54,
+     "end_time": 119.1
+    },
+    {
+     "text": "Hier",
+     "start_time": 119.46,
+     "end_time": 119.68
+    },
+    {
+     "text": "vor",
+     "start_time": 120.08,
+     "end_time": 120.2
+    },
+    {
+     "text": "dem",
+     "start_time": 120.22,
+     "end_time": 120.38
+    },
+    {
+     "text": "Ohr.",
+     "start_time": 120.44,
+     "end_time": 120.64
+    },
+    {
+     "text": "Und",
+     "start_time": 121.46,
+     "end_time": 121.56
+    },
+    {
+     "text": "sie",
+     "start_time": 121.62,
+     "end_time": 121.72
+    },
+    {
+     "text": "sagt,",
+     "start_time": 121.78,
+     "end_time": 122.06
+    },
+    {
+     "text": "kauen",
+     "start_time": 122.34,
+     "end_time": 122.64
+    },
+    {
+     "text": "tut",
+     "start_time": 122.7,
+     "end_time": 122.88
+    },
+    {
+     "text": "weh.",
+     "start_time": 122.94,
+     "end_time": 123.14
+    }
+   ]
+  },
+  {
+   "text": "Zweiter Verdächtiger: Parotitis.",
+   "start_time": 123.496,
+   "end_time": 126.499,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Zweiter",
+     "start_time": 123.9,
+     "end_time": 124.24
+    },
+    {
+     "text": "Verdächtiger:",
+     "start_time": 124.3,
+     "end_time": 124.88
+    },
+    {
+     "text": "Parotitis.",
+     "start_time": 125.58,
+     "end_time": 126.42
+    }
+   ]
+  },
+  {
+   "text": "Die Ohrspeicheldrüse?",
+   "start_time": 126.805,
+   "end_time": 128.189,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Die",
+     "start_time": 126.86,
+     "end_time": 126.96
+    },
+    {
+     "text": "Ohrspeicheldrüse?",
+     "start_time": 127.08,
+     "end_time": 128.08
+    }
+   ]
+  },
+  {
+   "text": "Genau. Eine Parotitis ist eine Entzündung der Ohrspeicheldrüse. Sie entsteht oft, wenn zu wenig Speichel fließt und sich Bakterien ansammeln. Dann schwillt die Wange an und tut weh.",
+   "start_time": 128.577,
+   "end_time": 140.994,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Genau.",
+     "start_time": 128.919,
+     "end_time": 129.259
+    },
+    {
+     "text": "Eine",
+     "start_time": 129.9,
+     "end_time": 130.06
+    },
+    {
+     "text": "Parotitis",
+     "start_time": 130.12,
+     "end_time": 130.82
+    },
+    {
+     "text": "ist",
+     "start_time": 130.94,
+     "end_time": 131.06
+    },
+    {
+     "text": "eine",
+     "start_time": 131.1,
+     "end_time": 131.24
+    },
+    {
+     "text": "Entzündung",
+     "start_time": 131.28,
+     "end_time": 131.78
+    },
+    {
+     "text": "der",
+     "start_time": 131.84,
+     "end_time": 131.94
+    },
+    {
+     "text": "Ohrspeicheldrüse.",
+     "start_time": 132.0,
+     "end_time": 133.0
+    },
+    {
+     "text": "Sie",
+     "start_time": 133.88,
+     "end_time": 133.98
+    },
+    {
+     "text": "entsteht",
+     "start_time": 134.02,
+     "end_time": 134.36
+    },
+    {
+     "text": "oft,",
+     "start_time": 134.46,
+     "end_time": 134.7
+    },
+    {
+     "text": "wenn",
+     "start_time": 134.86,
+     "end_time": 134.98
+    },
+    {
+     "text": "zu",
+     "start_time": 135.02,
+     "end_time": 135.12
+    },
+    {
+     "text": "wenig",
+     "start_time": 135.16,
+     "end_time": 135.4
+    },
+    {
+     "text": "Speichel",
+     "start_time": 135.44,
+     "end_time": 135.84
+    },
+    {
+     "text": "fließt",
+     "start_time": 135.94,
+     "end_time": 136.32
+    },
+    {
+     "text": "und",
+     "start_time": 136.72,
+     "end_time": 136.8
+    },
+    {
+     "text": "sich",
+     "start_time": 136.84,
+     "end_time": 136.96
+    },
+    {
+     "text": "Bakterien",
+     "start_time": 137.0,
+     "end_time": 137.56
+    },
+    {
+     "text": "ansammeln.",
+     "start_time": 137.62,
+     "end_time": 138.16
+    },
+    {
+     "text": "Dann",
+     "start_time": 139.02,
+     "end_time": 139.2
+    },
+    {
+     "text": "schwillt",
+     "start_time": 139.26,
+     "end_time": 139.48
+    },
+    {
+     "text": "die",
+     "start_time": 139.52,
+     "end_time": 139.6
+    },
+    {
+     "text": "Wange",
+     "start_time": 139.64,
+     "end_time": 139.86
+    },
+    {
+     "text": "an",
+     "start_time": 139.94,
+     "end_time": 140.12
+    },
+    {
+     "text": "und",
+     "start_time": 140.32,
+     "end_time": 140.42
+    },
+    {
+     "text": "tut",
+     "start_time": 140.46,
+     "end_time": 140.62
+    },
+    {
+     "text": "weh.",
+     "start_time": 140.68,
+     "end_time": 140.92
+    }
+   ]
+  },
+  {
+   "text": "Zwei Täter in einem Mund. Das ist ja eine richtige Bande.",
+   "start_time": 141.262,
+   "end_time": 145.014,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Zwei",
+     "start_time": 141.4,
+     "end_time": 141.68
+    },
+    {
+     "text": "Täter",
+     "start_time": 141.78,
+     "end_time": 142.16
+    },
+    {
+     "text": "in",
+     "start_time": 142.22,
+     "end_time": 142.34
+    },
+    {
+     "text": "einem",
+     "start_time": 142.42,
+     "end_time": 142.68
+    },
+    {
+     "text": "Mund.",
+     "start_time": 142.74,
+     "end_time": 143.0
+    },
+    {
+     "text": "Das",
+     "start_time": 143.56,
+     "end_time": 143.72
+    },
+    {
+     "text": "ist",
+     "start_time": 143.78,
+     "end_time": 143.92
+    },
+    {
+     "text": "ja",
+     "start_time": 143.96,
+     "end_time": 144.04
+    },
+    {
+     "text": "eine",
+     "start_time": 144.06,
+     "end_time": 144.24
+    },
+    {
+     "text": "richtige",
+     "start_time": 144.28,
+     "end_time": 144.62
+    },
+    {
+     "text": "Bande.",
+     "start_time": 144.7,
+     "end_time": 145.0
+    }
+   ]
+  },
+  {
+   "text": "Und jetzt die wichtigste Frage für jeden Krimi: das Motiv. Warum gerade Frau Weber?",
+   "start_time": 145.364,
+   "end_time": 151.893,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 146.48,
+     "end_time": 146.58
+    },
+    {
+     "text": "jetzt",
+     "start_time": 146.62,
+     "end_time": 146.78
+    },
+    {
+     "text": "die",
+     "start_time": 146.82,
+     "end_time": 146.9
+    },
+    {
+     "text": "wichtigste",
+     "start_time": 146.92,
+     "end_time": 147.34
+    },
+    {
+     "text": "Frage",
+     "start_time": 147.42,
+     "end_time": 147.7
+    },
+    {
+     "text": "für",
+     "start_time": 147.76,
+     "end_time": 147.86
+    },
+    {
+     "text": "jeden",
+     "start_time": 147.92,
+     "end_time": 148.14
+    },
+    {
+     "text": "Krimi:",
+     "start_time": 148.2,
+     "end_time": 148.54
+    },
+    {
+     "text": "das",
+     "start_time": 148.98,
+     "end_time": 149.14
+    },
+    {
+     "text": "Motiv.",
+     "start_time": 149.22,
+     "end_time": 149.7
+    },
+    {
+     "text": "Warum",
+     "start_time": 150.24,
+     "end_time": 150.72
+    },
+    {
+     "text": "gerade",
+     "start_time": 150.88,
+     "end_time": 151.22
+    },
+    {
+     "text": "Frau",
+     "start_time": 151.28,
+     "end_time": 151.42
+    },
+    {
+     "text": "Weber?",
+     "start_time": 151.48,
+     "end_time": 151.78
+    }
+   ]
+  },
+  {
+   "text": "Lass mich, ich hab mitgeschrieben. Erstens: die Antibiotika.",
+   "start_time": 152.123,
+   "end_time": 156.4,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Lass",
+     "start_time": 152.46,
+     "end_time": 152.66
+    },
+    {
+     "text": "mich,",
+     "start_time": 152.72,
+     "end_time": 152.88
+    },
+    {
+     "text": "ich",
+     "start_time": 153.04,
+     "end_time": 153.12
+    },
+    {
+     "text": "hab",
+     "start_time": 153.14,
+     "end_time": 153.26
+    },
+    {
+     "text": "mitgeschrieben.",
+     "start_time": 153.28,
+     "end_time": 153.88
+    },
+    {
+     "text": "Erstens:",
+     "start_time": 154.48,
+     "end_time": 154.96
+    },
+    {
+     "text": "die",
+     "start_time": 155.26,
+     "end_time": 155.38
+    },
+    {
+     "text": "Antibiotika.",
+     "start_time": 155.44,
+     "end_time": 156.28
+    }
+   ]
+  },
+  {
+   "text": "Warum?",
+   "start_time": 156.712,
+   "end_time": 157.511,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Warum?",
+     "start_time": 157.12,
+     "end_time": 157.42
+    }
+   ]
+  },
+  {
+   "text": "Weil Antibiotika nicht nur die bösen Bakterien treffen, sondern auch die guten im Mund. Und dann hat der Pilz freie Bahn.",
+   "start_time": 157.905,
+   "end_time": 164.802,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Weil",
+     "start_time": 157.96,
+     "end_time": 158.1
+    },
+    {
+     "text": "Antibiotika",
+     "start_time": 158.16,
+     "end_time": 158.98
+    },
+    {
+     "text": "nicht",
+     "start_time": 159.02,
+     "end_time": 159.18
+    },
+    {
+     "text": "nur",
+     "start_time": 159.22,
+     "end_time": 159.3
+    },
+    {
+     "text": "die",
+     "start_time": 159.32,
+     "end_time": 159.42
+    },
+    {
+     "text": "bösen",
+     "start_time": 159.48,
+     "end_time": 159.76
+    },
+    {
+     "text": "Bakterien",
+     "start_time": 159.8,
+     "end_time": 160.34
+    },
+    {
+     "text": "treffen,",
+     "start_time": 160.4,
+     "end_time": 160.74
+    },
+    {
+     "text": "sondern",
+     "start_time": 161.08,
+     "end_time": 161.34
+    },
+    {
+     "text": "auch",
+     "start_time": 161.4,
+     "end_time": 161.52
+    },
+    {
+     "text": "die",
+     "start_time": 161.56,
+     "end_time": 161.66
+    },
+    {
+     "text": "guten",
+     "start_time": 161.72,
+     "end_time": 162.06
+    },
+    {
+     "text": "im",
+     "start_time": 162.1,
+     "end_time": 162.2
+    },
+    {
+     "text": "Mund.",
+     "start_time": 162.24,
+     "end_time": 162.52
+    },
+    {
+     "text": "Und",
+     "start_time": 162.96,
+     "end_time": 163.08
+    },
+    {
+     "text": "dann",
+     "start_time": 163.12,
+     "end_time": 163.28
+    },
+    {
+     "text": "hat",
+     "start_time": 163.32,
+     "end_time": 163.44
+    },
+    {
+     "text": "der",
+     "start_time": 163.46,
+     "end_time": 163.6
+    },
+    {
+     "text": "Pilz",
+     "start_time": 163.64,
+     "end_time": 163.94
+    },
+    {
+     "text": "freie",
+     "start_time": 163.98,
+     "end_time": 164.26
+    },
+    {
+     "text": "Bahn.",
+     "start_time": 164.34,
+     "end_time": 164.64
+    }
+   ]
+  },
+  {
+   "text": "Gut. Zweitens?",
+   "start_time": 165.076,
+   "end_time": 166.271,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Gut.",
+     "start_time": 165.16,
+     "end_time": 165.38
+    },
+    {
+     "text": "Zweitens?",
+     "start_time": 165.78,
+     "end_time": 166.2
+    }
+   ]
+  },
+  {
+   "text": "Der Sauerstoff. Der trocknet den Mund aus.",
+   "start_time": 166.627,
+   "end_time": 169.587,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Der",
+     "start_time": 166.9,
+     "end_time": 167.02
+    },
+    {
+     "text": "Sauerstoff.",
+     "start_time": 167.06,
+     "end_time": 167.72
+    },
+    {
+     "text": "Der",
+     "start_time": 168.1,
+     "end_time": 168.22
+    },
+    {
+     "text": "trocknet",
+     "start_time": 168.28,
+     "end_time": 168.66
+    },
+    {
+     "text": "den",
+     "start_time": 168.7,
+     "end_time": 168.82
+    },
+    {
+     "text": "Mund",
+     "start_time": 168.88,
+     "end_time": 169.06
+    },
+    {
+     "text": "aus.",
+     "start_time": 169.18,
+     "end_time": 169.44
+    }
+   ]
+  },
+  {
+   "text": "Drittens?",
+   "start_time": 169.823,
+   "end_time": 170.403,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Drittens?",
+     "start_time": 169.88,
+     "end_time": 170.34
+    }
+   ]
+  },
+  {
+   "text": "Sie trinkt wenig, also noch trockener und sie isst kaum.",
+   "start_time": 170.721,
+   "end_time": 174.3,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Sie",
+     "start_time": 170.8,
+     "end_time": 170.92
+    },
+    {
+     "text": "trinkt",
+     "start_time": 170.98,
+     "end_time": 171.26
+    },
+    {
+     "text": "wenig,",
+     "start_time": 171.32,
+     "end_time": 171.66
+    },
+    {
+     "text": "also",
+     "start_time": 171.9,
+     "end_time": 172.14
+    },
+    {
+     "text": "noch",
+     "start_time": 172.2,
+     "end_time": 172.42
+    },
+    {
+     "text": "trockener",
+     "start_time": 172.48,
+     "end_time": 172.96
+    },
+    {
+     "text": "und",
+     "start_time": 173.28,
+     "end_time": 173.38
+    },
+    {
+     "text": "sie",
+     "start_time": 173.42,
+     "end_time": 173.54
+    },
+    {
+     "text": "isst",
+     "start_time": 173.6,
+     "end_time": 173.82
+    },
+    {
+     "text": "kaum.",
+     "start_time": 173.88,
+     "end_time": 174.16
+    }
+   ]
+  },
+  {
+   "text": "Und warum ist das Essen so wichtig?",
+   "start_time": 174.7,
+   "end_time": 176.56,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 174.84,
+     "end_time": 175.02
+    },
+    {
+     "text": "warum",
+     "start_time": 175.08,
+     "end_time": 175.3
+    },
+    {
+     "text": "ist",
+     "start_time": 175.34,
+     "end_time": 175.42
+    },
+    {
+     "text": "das",
+     "start_time": 175.44,
+     "end_time": 175.6
+    },
+    {
+     "text": "Essen",
+     "start_time": 175.64,
+     "end_time": 175.84
+    },
+    {
+     "text": "so",
+     "start_time": 175.9,
+     "end_time": 175.98
+    },
+    {
+     "text": "wichtig?",
+     "start_time": 176.0,
+     "end_time": 176.44
+    }
+   ]
+  },
+  {
+   "text": "Weil beim Kauen Speichel fließt?",
+   "start_time": 176.84,
+   "end_time": 180.32,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Weil",
+     "start_time": 177.02,
+     "end_time": 177.6
+    },
+    {
+     "text": "beim",
+     "start_time": 178.46,
+     "end_time": 178.68
+    },
+    {
+     "text": "Kauen",
+     "start_time": 178.76,
+     "end_time": 179.04
+    },
+    {
+     "text": "Speichel",
+     "start_time": 179.12,
+     "end_time": 179.62
+    },
+    {
+     "text": "fließt?",
+     "start_time": 179.74,
+     "end_time": 180.2
+    }
+   ]
+  },
+  {
+   "text": "Genau. Wer nicht kaut, bei dem fließt kaum Speichel. Speichel spült und schützt den Mund. Ohne ihn haben Bakterien leichtes Spiel, vor allem an der Ohrspeicheldrüse.",
+   "start_time": 180.682,
+   "end_time": 191.596,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Genau.",
+     "start_time": 181.04,
+     "end_time": 181.32
+    },
+    {
+     "text": "Wer",
+     "start_time": 181.92,
+     "end_time": 182.02
+    },
+    {
+     "text": "nicht",
+     "start_time": 182.06,
+     "end_time": 182.22
+    },
+    {
+     "text": "kaut,",
+     "start_time": 182.28,
+     "end_time": 182.62
+    },
+    {
+     "text": "bei",
+     "start_time": 182.78,
+     "end_time": 182.86
+    },
+    {
+     "text": "dem",
+     "start_time": 182.9,
+     "end_time": 183.04
+    },
+    {
+     "text": "fließt",
+     "start_time": 183.08,
+     "end_time": 183.3
+    },
+    {
+     "text": "kaum",
+     "start_time": 183.36,
+     "end_time": 183.52
+    },
+    {
+     "text": "Speichel.",
+     "start_time": 183.56,
+     "end_time": 184.06
+    },
+    {
+     "text": "Speichel",
+     "start_time": 184.64,
+     "end_time": 185.16
+    },
+    {
+     "text": "spült",
+     "start_time": 185.3,
+     "end_time": 185.72
+    },
+    {
+     "text": "und",
+     "start_time": 185.78,
+     "end_time": 185.86
+    },
+    {
+     "text": "schützt",
+     "start_time": 185.88,
+     "end_time": 186.12
+    },
+    {
+     "text": "den",
+     "start_time": 186.16,
+     "end_time": 186.28
+    },
+    {
+     "text": "Mund.",
+     "start_time": 186.32,
+     "end_time": 186.58
+    },
+    {
+     "text": "Ohne",
+     "start_time": 187.22,
+     "end_time": 187.42
+    },
+    {
+     "text": "ihn",
+     "start_time": 187.52,
+     "end_time": 187.76
+    },
+    {
+     "text": "haben",
+     "start_time": 187.82,
+     "end_time": 188.02
+    },
+    {
+     "text": "Bakterien",
+     "start_time": 188.04,
+     "end_time": 188.58
+    },
+    {
+     "text": "leichtes",
+     "start_time": 188.62,
+     "end_time": 188.96
+    },
+    {
+     "text": "Spiel,",
+     "start_time": 189.0,
+     "end_time": 189.3
+    },
+    {
+     "text": "vor",
+     "start_time": 189.78,
+     "end_time": 189.88
+    },
+    {
+     "text": "allem",
+     "start_time": 189.96,
+     "end_time": 190.28
+    },
+    {
+     "text": "an",
+     "start_time": 190.34,
+     "end_time": 190.4
+    },
+    {
+     "text": "der",
+     "start_time": 190.44,
+     "end_time": 190.52
+    },
+    {
+     "text": "Ohrspeicheldrüse.",
+     "start_time": 190.56,
+     "end_time": 191.46
+    }
+   ]
+  },
+  {
+   "text": "Viertens: die Zahnprothese. Darunter kann sich einiges verstecken.",
+   "start_time": 191.838,
+   "end_time": 196.775,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Viertens:",
+     "start_time": 192.38,
+     "end_time": 192.86
+    },
+    {
+     "text": "die",
+     "start_time": 193.22,
+     "end_time": 193.32
+    },
+    {
+     "text": "Zahnprothese.",
+     "start_time": 193.4,
+     "end_time": 194.2
+    },
+    {
+     "text": "Darunter",
+     "start_time": 194.6,
+     "end_time": 195.02
+    },
+    {
+     "text": "kann",
+     "start_time": 195.1,
+     "end_time": 195.26
+    },
+    {
+     "text": "sich",
+     "start_time": 195.3,
+     "end_time": 195.54
+    },
+    {
+     "text": "einiges",
+     "start_time": 195.64,
+     "end_time": 196.06
+    },
+    {
+     "text": "verstecken.",
+     "start_time": 196.12,
+     "end_time": 196.64
+    }
+   ]
+  },
+  {
+   "text": "Und fünftens: Sie ist durch die Lungenentzündung geschwächt. Ihr Immunsystem hat gerade genug zu tun.",
+   "start_time": 197.099,
+   "end_time": 203.079,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 197.6,
+     "end_time": 197.7
+    },
+    {
+     "text": "fünftens:",
+     "start_time": 197.8,
+     "end_time": 198.34
+    },
+    {
+     "text": "Sie",
+     "start_time": 198.92,
+     "end_time": 199.0
+    },
+    {
+     "text": "ist",
+     "start_time": 199.04,
+     "end_time": 199.12
+    },
+    {
+     "text": "durch",
+     "start_time": 199.16,
+     "end_time": 199.3
+    },
+    {
+     "text": "die",
+     "start_time": 199.32,
+     "end_time": 199.42
+    },
+    {
+     "text": "Lungenentzündung",
+     "start_time": 199.46,
+     "end_time": 200.06
+    },
+    {
+     "text": "geschwächt.",
+     "start_time": 200.08,
+     "end_time": 200.6
+    },
+    {
+     "text": "Ihr",
+     "start_time": 200.86,
+     "end_time": 201.0
+    },
+    {
+     "text": "Immunsystem",
+     "start_time": 201.1,
+     "end_time": 201.74
+    },
+    {
+     "text": "hat",
+     "start_time": 201.78,
+     "end_time": 201.9
+    },
+    {
+     "text": "gerade",
+     "start_time": 201.94,
+     "end_time": 202.26
+    },
+    {
+     "text": "genug",
+     "start_time": 202.32,
+     "end_time": 202.58
+    },
+    {
+     "text": "zu",
+     "start_time": 202.64,
+     "end_time": 202.74
+    },
+    {
+     "text": "tun.",
+     "start_time": 202.78,
+     "end_time": 203.06
+    }
+   ]
+  },
+  {
+   "text": "Also ein perfektes Tatmotiv.",
+   "start_time": 203.283,
+   "end_time": 205.444,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Also",
+     "start_time": 203.42,
+     "end_time": 203.7
+    },
+    {
+     "text": "ein",
+     "start_time": 203.94,
+     "end_time": 204.08
+    },
+    {
+     "text": "perfektes",
+     "start_time": 204.1,
+     "end_time": 204.62
+    },
+    {
+     "text": "Tatmotiv.",
+     "start_time": 204.7,
+     "end_time": 205.32
+    }
+   ]
+  },
+  {
+   "text": "Und das ist der Punkt. Wer im Krankenhaus oder im Pflegeheim liegt, hat oft gleich mehrere davon. Bettlägerigkeit, Mundtrockenheit, Prothese, Antibiotika, manchmal auch Bewusstseinsstörung. Die muss man auf dem Schirm haben.",
+   "start_time": 205.73,
+   "end_time": 219.206,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 206.08,
+     "end_time": 206.16
+    },
+    {
+     "text": "das",
+     "start_time": 206.22,
+     "end_time": 206.36
+    },
+    {
+     "text": "ist",
+     "start_time": 206.4,
+     "end_time": 206.48
+    },
+    {
+     "text": "der",
+     "start_time": 206.5,
+     "end_time": 206.62
+    },
+    {
+     "text": "Punkt.",
+     "start_time": 206.66,
+     "end_time": 206.98
+    },
+    {
+     "text": "Wer",
+     "start_time": 207.34,
+     "end_time": 207.4
+    },
+    {
+     "text": "im",
+     "start_time": 207.44,
+     "end_time": 207.52
+    },
+    {
+     "text": "Krankenhaus",
+     "start_time": 207.56,
+     "end_time": 208.14
+    },
+    {
+     "text": "oder",
+     "start_time": 208.18,
+     "end_time": 208.28
+    },
+    {
+     "text": "im",
+     "start_time": 208.32,
+     "end_time": 208.4
+    },
+    {
+     "text": "Pflegeheim",
+     "start_time": 208.42,
+     "end_time": 208.84
+    },
+    {
+     "text": "liegt,",
+     "start_time": 208.9,
+     "end_time": 209.14
+    },
+    {
+     "text": "hat",
+     "start_time": 209.22,
+     "end_time": 209.36
+    },
+    {
+     "text": "oft",
+     "start_time": 209.42,
+     "end_time": 209.56
+    },
+    {
+     "text": "gleich",
+     "start_time": 209.58,
+     "end_time": 209.82
+    },
+    {
+     "text": "mehrere",
+     "start_time": 209.86,
+     "end_time": 210.22
+    },
+    {
+     "text": "davon.",
+     "start_time": 210.26,
+     "end_time": 210.64
+    },
+    {
+     "text": "Bettlägerigkeit,",
+     "start_time": 211.12,
+     "end_time": 212.02
+    },
+    {
+     "text": "Mundtrockenheit,",
+     "start_time": 212.2,
+     "end_time": 213.04
+    },
+    {
+     "text": "Prothese,",
+     "start_time": 213.2,
+     "end_time": 213.8
+    },
+    {
+     "text": "Antibiotika,",
+     "start_time": 214.02,
+     "end_time": 214.82
+    },
+    {
+     "text": "manchmal",
+     "start_time": 215.38,
+     "end_time": 215.74
+    },
+    {
+     "text": "auch",
+     "start_time": 215.84,
+     "end_time": 216.04
+    },
+    {
+     "text": "Bewusstseinsstörung.",
+     "start_time": 216.06,
+     "end_time": 217.12
+    },
+    {
+     "text": "Die",
+     "start_time": 217.72,
+     "end_time": 217.86
+    },
+    {
+     "text": "muss",
+     "start_time": 217.9,
+     "end_time": 218.06
+    },
+    {
+     "text": "man",
+     "start_time": 218.1,
+     "end_time": 218.22
+    },
+    {
+     "text": "auf",
+     "start_time": 218.24,
+     "end_time": 218.34
+    },
+    {
+     "text": "dem",
+     "start_time": 218.38,
+     "end_time": 218.48
+    },
+    {
+     "text": "Schirm",
+     "start_time": 218.52,
+     "end_time": 218.74
+    },
+    {
+     "text": "haben.",
+     "start_time": 218.78,
+     "end_time": 219.1
+    }
+   ]
+  },
+  {
+   "text": "Okay, jetzt kommt mein Plan. Ich nehme einen Tupfer und wische die weißen Belege einfach weg. Fall gelöst.",
+   "start_time": 219.574,
+   "end_time": 226.256,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Okay,",
+     "start_time": 219.64,
+     "end_time": 219.9
+    },
+    {
+     "text": "jetzt",
+     "start_time": 220.2,
+     "end_time": 220.42
+    },
+    {
+     "text": "kommt",
+     "start_time": 220.46,
+     "end_time": 220.62
+    },
+    {
+     "text": "mein",
+     "start_time": 220.66,
+     "end_time": 220.84
+    },
+    {
+     "text": "Plan.",
+     "start_time": 220.88,
+     "end_time": 221.24
+    },
+    {
+     "text": "Ich",
+     "start_time": 221.82,
+     "end_time": 221.92
+    },
+    {
+     "text": "nehme",
+     "start_time": 221.96,
+     "end_time": 222.18
+    },
+    {
+     "text": "einen",
+     "start_time": 222.2,
+     "end_time": 222.36
+    },
+    {
+     "text": "Tupfer",
+     "start_time": 222.4,
+     "end_time": 222.8
+    },
+    {
+     "text": "und",
+     "start_time": 223.06,
+     "end_time": 223.18
+    },
+    {
+     "text": "wische",
+     "start_time": 223.22,
+     "end_time": 223.48
+    },
+    {
+     "text": "die",
+     "start_time": 223.52,
+     "end_time": 223.62
+    },
+    {
+     "text": "weißen",
+     "start_time": 223.66,
+     "end_time": 223.98
+    },
+    {
+     "text": "Belege",
+     "start_time": 224.02,
+     "end_time": 224.36
+    },
+    {
+     "text": "einfach",
+     "start_time": 224.4,
+     "end_time": 224.72
+    },
+    {
+     "text": "weg.",
+     "start_time": 224.76,
+     "end_time": 224.96
+    },
+    {
+     "text": "Fall",
+     "start_time": 225.48,
+     "end_time": 225.66
+    },
+    {
+     "text": "gelöst.",
+     "start_time": 225.68,
+     "end_time": 226.14
+    }
+   ]
+  },
+  {
+   "text": "Nein, Herr Kommissar. Fall nicht gelöst.",
+   "start_time": 226.504,
+   "end_time": 229.375,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Nein,",
+     "start_time": 226.9,
+     "end_time": 227.08
+    },
+    {
+     "text": "Herr",
+     "start_time": 227.12,
+     "end_time": 227.18
+    },
+    {
+     "text": "Kommissar.",
+     "start_time": 227.24,
+     "end_time": 227.72
+    },
+    {
+     "text": "Fall",
+     "start_time": 228.38,
+     "end_time": 228.56
+    },
+    {
+     "text": "nicht",
+     "start_time": 228.6,
+     "end_time": 228.76
+    },
+    {
+     "text": "gelöst.",
+     "start_time": 228.78,
+     "end_time": 229.28
+    }
+   ]
+  },
+  {
+   "text": "Warum nicht?",
+   "start_time": 229.705,
+   "end_time": 230.422,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Warum",
+     "start_time": 229.76,
+     "end_time": 230.06
+    },
+    {
+     "text": "nicht?",
+     "start_time": 230.1,
+     "end_time": 230.3
+    }
+   ]
+  },
+  {
+   "text": "Weil der Soor schon da ist. Dann ist Prophylaxe zu spät. Jetzt informierst du den Arzt, der entscheidet über die Behandlung. Und du dokumentierst genau, was du gesehen hast. Die Schwellung an der Wange natürlich auch.",
+   "start_time": 230.632,
+   "end_time": 243.213,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Weil",
+     "start_time": 230.88,
+     "end_time": 231.0
+    },
+    {
+     "text": "der",
+     "start_time": 231.02,
+     "end_time": 231.12
+    },
+    {
+     "text": "Soor",
+     "start_time": 231.16,
+     "end_time": 231.32
+    },
+    {
+     "text": "schon",
+     "start_time": 231.38,
+     "end_time": 231.54
+    },
+    {
+     "text": "da",
+     "start_time": 231.58,
+     "end_time": 231.74
+    },
+    {
+     "text": "ist.",
+     "start_time": 231.82,
+     "end_time": 232.06
+    },
+    {
+     "text": "Dann",
+     "start_time": 232.62,
+     "end_time": 232.78
+    },
+    {
+     "text": "ist",
+     "start_time": 232.82,
+     "end_time": 232.92
+    },
+    {
+     "text": "Prophylaxe",
+     "start_time": 232.94,
+     "end_time": 233.44
+    },
+    {
+     "text": "zu",
+     "start_time": 233.5,
+     "end_time": 233.58
+    },
+    {
+     "text": "spät.",
+     "start_time": 233.62,
+     "end_time": 234.0
+    },
+    {
+     "text": "Jetzt",
+     "start_time": 234.92,
+     "end_time": 235.18
+    },
+    {
+     "text": "informierst",
+     "start_time": 235.22,
+     "end_time": 235.62
+    },
+    {
+     "text": "du",
+     "start_time": 235.64,
+     "end_time": 235.7
+    },
+    {
+     "text": "den",
+     "start_time": 235.72,
+     "end_time": 235.86
+    },
+    {
+     "text": "Arzt,",
+     "start_time": 235.96,
+     "end_time": 236.32
+    },
+    {
+     "text": "der",
+     "start_time": 236.56,
+     "end_time": 236.64
+    },
+    {
+     "text": "entscheidet",
+     "start_time": 236.66,
+     "end_time": 237.1
+    },
+    {
+     "text": "über",
+     "start_time": 237.12,
+     "end_time": 237.26
+    },
+    {
+     "text": "die",
+     "start_time": 237.28,
+     "end_time": 237.36
+    },
+    {
+     "text": "Behandlung.",
+     "start_time": 237.38,
+     "end_time": 237.96
+    },
+    {
+     "text": "Und",
+     "start_time": 238.66,
+     "end_time": 238.74
+    },
+    {
+     "text": "du",
+     "start_time": 238.78,
+     "end_time": 238.86
+    },
+    {
+     "text": "dokumentierst",
+     "start_time": 238.9,
+     "end_time": 239.5
+    },
+    {
+     "text": "genau,",
+     "start_time": 239.54,
+     "end_time": 239.82
+    },
+    {
+     "text": "was",
+     "start_time": 239.92,
+     "end_time": 240.04
+    },
+    {
+     "text": "du",
+     "start_time": 240.06,
+     "end_time": 240.12
+    },
+    {
+     "text": "gesehen",
+     "start_time": 240.16,
+     "end_time": 240.52
+    },
+    {
+     "text": "hast.",
+     "start_time": 240.56,
+     "end_time": 240.9
+    },
+    {
+     "text": "Die",
+     "start_time": 241.34,
+     "end_time": 241.44
+    },
+    {
+     "text": "Schwellung",
+     "start_time": 241.46,
+     "end_time": 241.8
+    },
+    {
+     "text": "an",
+     "start_time": 241.84,
+     "end_time": 241.9
+    },
+    {
+     "text": "der",
+     "start_time": 241.92,
+     "end_time": 242.02
+    },
+    {
+     "text": "Wange",
+     "start_time": 242.06,
+     "end_time": 242.32
+    },
+    {
+     "text": "natürlich",
+     "start_time": 242.4,
+     "end_time": 242.78
+    },
+    {
+     "text": "auch.",
+     "start_time": 242.88,
+     "end_time": 243.12
+    }
+   ]
+  },
+  {
+   "text": "Okay, Arzt informieren, dokumentieren. Aber dann die eigentliche Frage: Wie verhindern wir, dass es überhaupt so weit kommt?",
+   "start_time": 243.505,
+   "end_time": 251.649,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Okay,",
+     "start_time": 243.6,
+     "end_time": 243.88
+    },
+    {
+     "text": "Arzt",
+     "start_time": 244.3,
+     "end_time": 244.54
+    },
+    {
+     "text": "informieren,",
+     "start_time": 244.6,
+     "end_time": 245.16
+    },
+    {
+     "text": "dokumentieren.",
+     "start_time": 245.42,
+     "end_time": 246.16
+    },
+    {
+     "text": "Aber",
+     "start_time": 246.96,
+     "end_time": 247.14
+    },
+    {
+     "text": "dann",
+     "start_time": 247.18,
+     "end_time": 247.34
+    },
+    {
+     "text": "die",
+     "start_time": 247.38,
+     "end_time": 247.48
+    },
+    {
+     "text": "eigentliche",
+     "start_time": 247.56,
+     "end_time": 247.96
+    },
+    {
+     "text": "Frage:",
+     "start_time": 248.04,
+     "end_time": 248.4
+    },
+    {
+     "text": "Wie",
+     "start_time": 249.06,
+     "end_time": 249.18
+    },
+    {
+     "text": "verhindern",
+     "start_time": 249.28,
+     "end_time": 249.76
+    },
+    {
+     "text": "wir,",
+     "start_time": 249.8,
+     "end_time": 249.98
+    },
+    {
+     "text": "dass",
+     "start_time": 250.24,
+     "end_time": 250.34
+    },
+    {
+     "text": "es",
+     "start_time": 250.38,
+     "end_time": 250.48
+    },
+    {
+     "text": "überhaupt",
+     "start_time": 250.52,
+     "end_time": 250.94
+    },
+    {
+     "text": "so",
+     "start_time": 250.98,
+     "end_time": 251.06
+    },
+    {
+     "text": "weit",
+     "start_time": 251.1,
+     "end_time": 251.28
+    },
+    {
+     "text": "kommt?",
+     "start_time": 251.32,
+     "end_time": 251.6
+    }
+   ]
+  },
+  {
+   "text": "Das ist die Prophylaxe. Erstens: regelmäßige, gründliche Mundpflege. Nicht nur mal schnell, sondern richtig.",
+   "start_time": 252.023,
+   "end_time": 259.822,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Das",
+     "start_time": 252.1,
+     "end_time": 252.22
+    },
+    {
+     "text": "ist",
+     "start_time": 252.26,
+     "end_time": 252.34
+    },
+    {
+     "text": "die",
+     "start_time": 252.38,
+     "end_time": 252.46
+    },
+    {
+     "text": "Prophylaxe.",
+     "start_time": 252.5,
+     "end_time": 253.16
+    },
+    {
+     "text": "Erstens:",
+     "start_time": 253.78,
+     "end_time": 254.28
+    },
+    {
+     "text": "regelmäßige,",
+     "start_time": 254.8,
+     "end_time": 255.54
+    },
+    {
+     "text": "gründliche",
+     "start_time": 255.72,
+     "end_time": 256.22
+    },
+    {
+     "text": "Mundpflege.",
+     "start_time": 256.32,
+     "end_time": 256.94
+    },
+    {
+     "text": "Nicht",
+     "start_time": 257.579,
+     "end_time": 257.779
+    },
+    {
+     "text": "nur",
+     "start_time": 257.82,
+     "end_time": 257.94
+    },
+    {
+     "text": "mal",
+     "start_time": 257.98,
+     "end_time": 258.1
+    },
+    {
+     "text": "schnell,",
+     "start_time": 258.14,
+     "end_time": 258.459
+    },
+    {
+     "text": "sondern",
+     "start_time": 258.899,
+     "end_time": 259.2
+    },
+    {
+     "text": "richtig.",
+     "start_time": 259.24,
+     "end_time": 259.72
+    }
+   ]
+  },
+  {
+   "text": "Zweitens: Jeden Tag hineinschauen. Gibt es Belege, Rötungen oder Verletzungen?",
+   "start_time": 260.076,
+   "end_time": 265.884,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Zweitens:",
+     "start_time": 260.32,
+     "end_time": 260.82
+    },
+    {
+     "text": "Jeden",
+     "start_time": 261.32,
+     "end_time": 261.6
+    },
+    {
+     "text": "Tag",
+     "start_time": 261.7,
+     "end_time": 261.959
+    },
+    {
+     "text": "hineinschauen.",
+     "start_time": 261.98,
+     "end_time": 262.72
+    },
+    {
+     "text": "Gibt",
+     "start_time": 263.1,
+     "end_time": 263.28
+    },
+    {
+     "text": "es",
+     "start_time": 263.3,
+     "end_time": 263.42
+    },
+    {
+     "text": "Belege,",
+     "start_time": 263.46,
+     "end_time": 263.92
+    },
+    {
+     "text": "Rötungen",
+     "start_time": 264.24,
+     "end_time": 264.76
+    },
+    {
+     "text": "oder",
+     "start_time": 264.9,
+     "end_time": 265.04
+    },
+    {
+     "text": "Verletzungen?",
+     "start_time": 265.12,
+     "end_time": 265.76
+    }
+   ]
+  },
+  {
+   "text": "Drittens: Die Zahnprothese wird regelmäßig herausgenommen und gereinigt. Und dabei schaust du dir die Schleimhaut darunter an.",
+   "start_time": 266.22,
+   "end_time": 274.726,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Drittens:",
+     "start_time": 266.76,
+     "end_time": 267.24
+    },
+    {
+     "text": "Die",
+     "start_time": 267.82,
+     "end_time": 267.92
+    },
+    {
+     "text": "Zahnprothese",
+     "start_time": 267.98,
+     "end_time": 268.74
+    },
+    {
+     "text": "wird",
+     "start_time": 268.9,
+     "end_time": 269.04
+    },
+    {
+     "text": "regelmäßig",
+     "start_time": 269.1,
+     "end_time": 269.64
+    },
+    {
+     "text": "herausgenommen",
+     "start_time": 269.68,
+     "end_time": 270.4
+    },
+    {
+     "text": "und",
+     "start_time": 270.62,
+     "end_time": 270.74
+    },
+    {
+     "text": "gereinigt.",
+     "start_time": 270.78,
+     "end_time": 271.46
+    },
+    {
+     "text": "Und",
+     "start_time": 272.16,
+     "end_time": 272.24
+    },
+    {
+     "text": "dabei",
+     "start_time": 272.3,
+     "end_time": 272.7
+    },
+    {
+     "text": "schaust",
+     "start_time": 272.8,
+     "end_time": 273.06
+    },
+    {
+     "text": "du",
+     "start_time": 273.08,
+     "end_time": 273.16
+    },
+    {
+     "text": "dir",
+     "start_time": 273.18,
+     "end_time": 273.28
+    },
+    {
+     "text": "die",
+     "start_time": 273.32,
+     "end_time": 273.4
+    },
+    {
+     "text": "Schleimhaut",
+     "start_time": 273.44,
+     "end_time": 273.9
+    },
+    {
+     "text": "darunter",
+     "start_time": 273.92,
+     "end_time": 274.36
+    },
+    {
+     "text": "an.",
+     "start_time": 274.44,
+     "end_time": 274.62
+    }
+   ]
+  },
+  {
+   "text": "Das wird oft vergessen, oder?",
+   "start_time": 274.942,
+   "end_time": 276.468,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Das",
+     "start_time": 275.12,
+     "end_time": 275.24
+    },
+    {
+     "text": "wird",
+     "start_time": 275.28,
+     "end_time": 275.4
+    },
+    {
+     "text": "oft",
+     "start_time": 275.46,
+     "end_time": 275.58
+    },
+    {
+     "text": "vergessen,",
+     "start_time": 275.62,
+     "end_time": 276.06
+    },
+    {
+     "text": "oder?",
+     "start_time": 276.16,
+     "end_time": 276.36
+    }
+   ]
+  },
+  {
+   "text": "Leider ja. Viertens: Die Mundschleimhaut feucht halten, gerade bei Sauerstoff.",
+   "start_time": 276.766,
+   "end_time": 283.132,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Leider",
+     "start_time": 277.32,
+     "end_time": 277.58
+    },
+    {
+     "text": "ja.",
+     "start_time": 277.64,
+     "end_time": 277.84
+    },
+    {
+     "text": "Viertens:",
+     "start_time": 278.62,
+     "end_time": 279.14
+    },
+    {
+     "text": "Die",
+     "start_time": 279.56,
+     "end_time": 279.64
+    },
+    {
+     "text": "Mundschleimhaut",
+     "start_time": 279.7,
+     "end_time": 280.34
+    },
+    {
+     "text": "feucht",
+     "start_time": 280.44,
+     "end_time": 280.72
+    },
+    {
+     "text": "halten,",
+     "start_time": 280.76,
+     "end_time": 281.16
+    },
+    {
+     "text": "gerade",
+     "start_time": 281.76,
+     "end_time": 282.14
+    },
+    {
+     "text": "bei",
+     "start_time": 282.2,
+     "end_time": 282.32
+    },
+    {
+     "text": "Sauerstoff.",
+     "start_time": 282.36,
+     "end_time": 283.04
+    }
+   ]
+  },
+  {
+   "text": "Fünftens: Den Speichelfluss anregen. Ausreichend trinken, wenn erlaubt.",
+   "start_time": 283.512,
+   "end_time": 289.022,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Fünftens:",
+     "start_time": 283.72,
+     "end_time": 284.28
+    },
+    {
+     "text": "Den",
+     "start_time": 284.66,
+     "end_time": 284.78
+    },
+    {
+     "text": "Speichelfluss",
+     "start_time": 284.86,
+     "end_time": 285.68
+    },
+    {
+     "text": "anregen.",
+     "start_time": 285.82,
+     "end_time": 286.3
+    },
+    {
+     "text": "Ausreichend",
+     "start_time": 286.84,
+     "end_time": 287.4
+    },
+    {
+     "text": "trinken,",
+     "start_time": 287.44,
+     "end_time": 287.86
+    },
+    {
+     "text": "wenn",
+     "start_time": 288.22,
+     "end_time": 288.38
+    },
+    {
+     "text": "erlaubt.",
+     "start_time": 288.42,
+     "end_time": 288.9
+    }
+   ]
+  },
+  {
+   "text": "Und zuckerfreier Kaugummi, falls die Patientin das kann. Oder saure Geschmacksreize nach Absprache, zum Beispiel ein Zitronentee.",
+   "start_time": 289.282,
+   "end_time": 297.89,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 289.72,
+     "end_time": 289.82
+    },
+    {
+     "text": "zuckerfreier",
+     "start_time": 289.88,
+     "end_time": 290.48
+    },
+    {
+     "text": "Kaugummi,",
+     "start_time": 290.52,
+     "end_time": 291.04
+    },
+    {
+     "text": "falls",
+     "start_time": 291.58,
+     "end_time": 291.8
+    },
+    {
+     "text": "die",
+     "start_time": 291.84,
+     "end_time": 291.92
+    },
+    {
+     "text": "Patientin",
+     "start_time": 291.96,
+     "end_time": 292.38
+    },
+    {
+     "text": "das",
+     "start_time": 292.42,
+     "end_time": 292.58
+    },
+    {
+     "text": "kann.",
+     "start_time": 292.64,
+     "end_time": 292.9
+    },
+    {
+     "text": "Oder",
+     "start_time": 293.74,
+     "end_time": 293.92
+    },
+    {
+     "text": "saure",
+     "start_time": 294.02,
+     "end_time": 294.32
+    },
+    {
+     "text": "Geschmacksreize",
+     "start_time": 294.36,
+     "end_time": 295.08
+    },
+    {
+     "text": "nach",
+     "start_time": 295.12,
+     "end_time": 295.26
+    },
+    {
+     "text": "Absprache,",
+     "start_time": 295.3,
+     "end_time": 295.92
+    },
+    {
+     "text": "zum",
+     "start_time": 296.42,
+     "end_time": 296.52
+    },
+    {
+     "text": "Beispiel",
+     "start_time": 296.56,
+     "end_time": 296.88
+    },
+    {
+     "text": "ein",
+     "start_time": 296.92,
+     "end_time": 297.02
+    },
+    {
+     "text": "Zitronentee.",
+     "start_time": 297.06,
+     "end_time": 297.78
+    }
+   ]
+  },
+  {
+   "text": "Zitronentee gegen Parotitis. Das klingt wie ein Geheimrezept.",
+   "start_time": 298.232,
+   "end_time": 302.11,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Zitronentee",
+     "start_time": 298.3,
+     "end_time": 299.02
+    },
+    {
+     "text": "gegen",
+     "start_time": 299.1,
+     "end_time": 299.32
+    },
+    {
+     "text": "Parotitis.",
+     "start_time": 299.36,
+     "end_time": 300.1
+    },
+    {
+     "text": "Das",
+     "start_time": 300.46,
+     "end_time": 300.58
+    },
+    {
+     "text": "klingt",
+     "start_time": 300.64,
+     "end_time": 300.88
+    },
+    {
+     "text": "wie",
+     "start_time": 300.9,
+     "end_time": 300.98
+    },
+    {
+     "text": "ein",
+     "start_time": 301.02,
+     "end_time": 301.14
+    },
+    {
+     "text": "Geheimrezept.",
+     "start_time": 301.18,
+     "end_time": 302.0
+    }
+   ]
+  },
+  {
+   "text": "Kein Geheimrezept. Es ist einfach so: Saures bringt die Speicheldrüsen zum Arbeiten. Und eine Drüse, die arbeitet, entzündet sich nicht so schnell.",
+   "start_time": 302.332,
+   "end_time": 312.911,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Kein",
+     "start_time": 303.42,
+     "end_time": 303.62
+    },
+    {
+     "text": "Geheimrezept.",
+     "start_time": 303.68,
+     "end_time": 304.46
+    },
+    {
+     "text": "Es",
+     "start_time": 305.08,
+     "end_time": 305.18
+    },
+    {
+     "text": "ist",
+     "start_time": 305.22,
+     "end_time": 305.34
+    },
+    {
+     "text": "einfach",
+     "start_time": 305.38,
+     "end_time": 305.7
+    },
+    {
+     "text": "so:",
+     "start_time": 305.76,
+     "end_time": 305.94
+    },
+    {
+     "text": "Saures",
+     "start_time": 306.64,
+     "end_time": 307.12
+    },
+    {
+     "text": "bringt",
+     "start_time": 307.2,
+     "end_time": 307.38
+    },
+    {
+     "text": "die",
+     "start_time": 307.4,
+     "end_time": 307.48
+    },
+    {
+     "text": "Speicheldrüsen",
+     "start_time": 307.52,
+     "end_time": 308.26
+    },
+    {
+     "text": "zum",
+     "start_time": 308.32,
+     "end_time": 308.46
+    },
+    {
+     "text": "Arbeiten.",
+     "start_time": 308.54,
+     "end_time": 309.06
+    },
+    {
+     "text": "Und",
+     "start_time": 309.8,
+     "end_time": 309.9
+    },
+    {
+     "text": "eine",
+     "start_time": 309.94,
+     "end_time": 310.12
+    },
+    {
+     "text": "Drüse,",
+     "start_time": 310.16,
+     "end_time": 310.46
+    },
+    {
+     "text": "die",
+     "start_time": 310.52,
+     "end_time": 310.62
+    },
+    {
+     "text": "arbeitet,",
+     "start_time": 310.7,
+     "end_time": 311.22
+    },
+    {
+     "text": "entzündet",
+     "start_time": 311.62,
+     "end_time": 312.04
+    },
+    {
+     "text": "sich",
+     "start_time": 312.08,
+     "end_time": 312.2
+    },
+    {
+     "text": "nicht",
+     "start_time": 312.24,
+     "end_time": 312.38
+    },
+    {
+     "text": "so",
+     "start_time": 312.44,
+     "end_time": 312.5
+    },
+    {
+     "text": "schnell.",
+     "start_time": 312.56,
+     "end_time": 312.88
+    }
+   ]
+  },
+  {
+   "text": "Und wenn sie wieder etwas isst?",
+   "start_time": 313.215,
+   "end_time": 314.695,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 313.32,
+     "end_time": 313.42
+    },
+    {
+     "text": "wenn",
+     "start_time": 313.46,
+     "end_time": 313.58
+    },
+    {
+     "text": "sie",
+     "start_time": 313.62,
+     "end_time": 313.7
+    },
+    {
+     "text": "wieder",
+     "start_time": 313.74,
+     "end_time": 313.94
+    },
+    {
+     "text": "etwas",
+     "start_time": 313.98,
+     "end_time": 314.26
+    },
+    {
+     "text": "isst?",
+     "start_time": 314.34,
+     "end_time": 314.56
+    }
+   ]
+  },
+  {
+   "text": "Dann kaut sie, dann fließt Speichel. Alles hängt zusammen.",
+   "start_time": 315.081,
+   "end_time": 319.201,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Dann",
+     "start_time": 315.62,
+     "end_time": 315.78
+    },
+    {
+     "text": "kaut",
+     "start_time": 315.88,
+     "end_time": 316.16
+    },
+    {
+     "text": "sie,",
+     "start_time": 316.22,
+     "end_time": 316.44
+    },
+    {
+     "text": "dann",
+     "start_time": 316.7,
+     "end_time": 316.84
+    },
+    {
+     "text": "fließt",
+     "start_time": 316.92,
+     "end_time": 317.16
+    },
+    {
+     "text": "Speichel.",
+     "start_time": 317.2,
+     "end_time": 317.76
+    },
+    {
+     "text": "Alles",
+     "start_time": 318.26,
+     "end_time": 318.44
+    },
+    {
+     "text": "hängt",
+     "start_time": 318.48,
+     "end_time": 318.62
+    },
+    {
+     "text": "zusammen.",
+     "start_time": 318.66,
+     "end_time": 319.08
+    }
+   ]
+  },
+  {
+   "text": "Akte geschlossen. Darf ich das Urteil sprechen?",
+   "start_time": 319.467,
+   "end_time": 322.431,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Akte",
+     "start_time": 319.76,
+     "end_time": 320.0
+    },
+    {
+     "text": "geschlossen.",
+     "start_time": 320.04,
+     "end_time": 320.6
+    },
+    {
+     "text": "Darf",
+     "start_time": 321.12,
+     "end_time": 321.26
+    },
+    {
+     "text": "ich",
+     "start_time": 321.3,
+     "end_time": 321.38
+    },
+    {
+     "text": "das",
+     "start_time": 321.42,
+     "end_time": 321.54
+    },
+    {
+     "text": "Urteil",
+     "start_time": 321.58,
+     "end_time": 321.86
+    },
+    {
+     "text": "sprechen?",
+     "start_time": 321.9,
+     "end_time": 322.32
+    }
+   ]
+  },
+  {
+   "text": "Bitte, Herr Kommissar.",
+   "start_time": 322.779,
+   "end_time": 324.212,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Bitte,",
+     "start_time": 323.22,
+     "end_time": 323.4
+    },
+    {
+     "text": "Herr",
+     "start_time": 323.44,
+     "end_time": 323.54
+    },
+    {
+     "text": "Kommissar.",
+     "start_time": 323.6,
+     "end_time": 324.1
+    }
+   ]
+  },
+  {
+   "text": "Soor, eine Pilzinfektion der Mundschleimhaut, meist durch Candida albicans, mit weißen Belegen, Rötungen und Schmerzen.",
+   "start_time": 324.44,
+   "end_time": 334.439,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Soor,",
+     "start_time": 325.7,
+     "end_time": 325.96
+    },
+    {
+     "text": "eine",
+     "start_time": 326.62,
+     "end_time": 326.8
+    },
+    {
+     "text": "Pilzinfektion",
+     "start_time": 326.88,
+     "end_time": 327.68
+    },
+    {
+     "text": "der",
+     "start_time": 327.72,
+     "end_time": 327.82
+    },
+    {
+     "text": "Mundschleimhaut,",
+     "start_time": 327.88,
+     "end_time": 328.6
+    },
+    {
+     "text": "meist",
+     "start_time": 329.18,
+     "end_time": 329.46
+    },
+    {
+     "text": "durch",
+     "start_time": 329.5,
+     "end_time": 329.66
+    },
+    {
+     "text": "Candida",
+     "start_time": 329.7,
+     "end_time": 330.1
+    },
+    {
+     "text": "albicans,",
+     "start_time": 330.2,
+     "end_time": 330.78
+    },
+    {
+     "text": "mit",
+     "start_time": 331.4,
+     "end_time": 331.52
+    },
+    {
+     "text": "weißen",
+     "start_time": 331.56,
+     "end_time": 331.86
+    },
+    {
+     "text": "Belegen,",
+     "start_time": 331.9,
+     "end_time": 332.34
+    },
+    {
+     "text": "Rötungen",
+     "start_time": 332.76,
+     "end_time": 333.3
+    },
+    {
+     "text": "und",
+     "start_time": 333.56,
+     "end_time": 333.68
+    },
+    {
+     "text": "Schmerzen.",
+     "start_time": 333.74,
+     "end_time": 334.32
+    }
+   ]
+  },
+  {
+   "text": "Parotitis, eine Entzündung der Ohrspeicheldrüse, oft durch zu wenig Speichel und Bakterien, mit Schwellung und Schmerzen an der Wange.",
+   "start_time": 334.749,
+   "end_time": 343.906,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Parotitis,",
+     "start_time": 334.94,
+     "end_time": 335.68
+    },
+    {
+     "text": "eine",
+     "start_time": 336.26,
+     "end_time": 336.42
+    },
+    {
+     "text": "Entzündung",
+     "start_time": 336.46,
+     "end_time": 336.96
+    },
+    {
+     "text": "der",
+     "start_time": 337.0,
+     "end_time": 337.1
+    },
+    {
+     "text": "Ohrspeicheldrüse,",
+     "start_time": 337.16,
+     "end_time": 338.24
+    },
+    {
+     "text": "oft",
+     "start_time": 338.86,
+     "end_time": 339.08
+    },
+    {
+     "text": "durch",
+     "start_time": 339.2,
+     "end_time": 339.36
+    },
+    {
+     "text": "zu",
+     "start_time": 339.42,
+     "end_time": 339.5
+    },
+    {
+     "text": "wenig",
+     "start_time": 339.56,
+     "end_time": 339.78
+    },
+    {
+     "text": "Speichel",
+     "start_time": 339.82,
+     "end_time": 340.34
+    },
+    {
+     "text": "und",
+     "start_time": 340.4,
+     "end_time": 340.46
+    },
+    {
+     "text": "Bakterien,",
+     "start_time": 340.52,
+     "end_time": 341.24
+    },
+    {
+     "text": "mit",
+     "start_time": 341.88,
+     "end_time": 342.0
+    },
+    {
+     "text": "Schwellung",
+     "start_time": 342.04,
+     "end_time": 342.48
+    },
+    {
+     "text": "und",
+     "start_time": 342.58,
+     "end_time": 342.64
+    },
+    {
+     "text": "Schmerzen",
+     "start_time": 342.7,
+     "end_time": 343.18
+    },
+    {
+     "text": "an",
+     "start_time": 343.22,
+     "end_time": 343.28
+    },
+    {
+     "text": "der",
+     "start_time": 343.32,
+     "end_time": 343.44
+    },
+    {
+     "text": "Wange.",
+     "start_time": 343.48,
+     "end_time": 343.78
+    }
+   ]
+  },
+  {
+   "text": "Die Hauptverdächtigen: Antibiotika, ein trockener Mund, Sauerstoff, zu wenig Trinken und Essen, Zahnprothesen und ein schwaches Immunsystem.",
+   "start_time": 344.298,
+   "end_time": 354.537,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Die",
+     "start_time": 344.34,
+     "end_time": 344.42
+    },
+    {
+     "text": "Hauptverdächtigen:",
+     "start_time": 344.46,
+     "end_time": 345.28
+    },
+    {
+     "text": "Antibiotika,",
+     "start_time": 345.9,
+     "end_time": 346.7
+    },
+    {
+     "text": "ein",
+     "start_time": 347.2,
+     "end_time": 347.3
+    },
+    {
+     "text": "trockener",
+     "start_time": 347.34,
+     "end_time": 347.7
+    },
+    {
+     "text": "Mund,",
+     "start_time": 347.76,
+     "end_time": 348.0
+    },
+    {
+     "text": "Sauerstoff,",
+     "start_time": 348.64,
+     "end_time": 349.26
+    },
+    {
+     "text": "zu",
+     "start_time": 349.76,
+     "end_time": 349.86
+    },
+    {
+     "text": "wenig",
+     "start_time": 349.92,
+     "end_time": 350.2
+    },
+    {
+     "text": "Trinken",
+     "start_time": 350.24,
+     "end_time": 350.56
+    },
+    {
+     "text": "und",
+     "start_time": 350.6,
+     "end_time": 350.7
+    },
+    {
+     "text": "Essen,",
+     "start_time": 350.78,
+     "end_time": 351.06
+    },
+    {
+     "text": "Zahnprothesen",
+     "start_time": 351.76,
+     "end_time": 352.58
+    },
+    {
+     "text": "und",
+     "start_time": 352.92,
+     "end_time": 353.0
+    },
+    {
+     "text": "ein",
+     "start_time": 353.04,
+     "end_time": 353.16
+    },
+    {
+     "text": "schwaches",
+     "start_time": 353.2,
+     "end_time": 353.62
+    },
+    {
+     "text": "Immunsystem.",
+     "start_time": 353.68,
+     "end_time": 354.4
+    }
+   ]
+  },
+  {
+   "text": "Die Prophylaxe: Gründliche Mundpflege, täglich kontrollieren, Prothese reinigen, Schleimhaut feucht halten und den Speichelfluss anregen.",
+   "start_time": 354.809,
+   "end_time": 364.706,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Die",
+     "start_time": 354.94,
+     "end_time": 355.04
+    },
+    {
+     "text": "Prophylaxe:",
+     "start_time": 355.08,
+     "end_time": 355.78
+    },
+    {
+     "text": "Gründliche",
+     "start_time": 356.52,
+     "end_time": 356.98
+    },
+    {
+     "text": "Mundpflege,",
+     "start_time": 357.06,
+     "end_time": 357.72
+    },
+    {
+     "text": "täglich",
+     "start_time": 358.18,
+     "end_time": 358.56
+    },
+    {
+     "text": "kontrollieren,",
+     "start_time": 358.6,
+     "end_time": 359.26
+    },
+    {
+     "text": "Prothese",
+     "start_time": 359.7,
+     "end_time": 360.14
+    },
+    {
+     "text": "reinigen,",
+     "start_time": 360.22,
+     "end_time": 360.7
+    },
+    {
+     "text": "Schleimhaut",
+     "start_time": 361.24,
+     "end_time": 361.78
+    },
+    {
+     "text": "feucht",
+     "start_time": 361.82,
+     "end_time": 362.14
+    },
+    {
+     "text": "halten",
+     "start_time": 362.16,
+     "end_time": 362.58
+    },
+    {
+     "text": "und",
+     "start_time": 363.02,
+     "end_time": 363.1
+    },
+    {
+     "text": "den",
+     "start_time": 363.14,
+     "end_time": 363.26
+    },
+    {
+     "text": "Speichelfluss",
+     "start_time": 363.3,
+     "end_time": 364.0
+    },
+    {
+     "text": "anregen.",
+     "start_time": 364.08,
+     "end_time": 364.62
+    }
+   ]
+  },
+  {
+   "text": "Und wenn der Täter schon da ist, Arzt informieren und dokumentieren.",
+   "start_time": 365.06,
+   "end_time": 369.443,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 365.12,
+     "end_time": 365.22
+    },
+    {
+     "text": "wenn",
+     "start_time": 365.26,
+     "end_time": 365.36
+    },
+    {
+     "text": "der",
+     "start_time": 365.4,
+     "end_time": 365.5
+    },
+    {
+     "text": "Täter",
+     "start_time": 365.54,
+     "end_time": 365.78
+    },
+    {
+     "text": "schon",
+     "start_time": 365.82,
+     "end_time": 365.98
+    },
+    {
+     "text": "da",
+     "start_time": 366.02,
+     "end_time": 366.22
+    },
+    {
+     "text": "ist,",
+     "start_time": 366.3,
+     "end_time": 366.52
+    },
+    {
+     "text": "Arzt",
+     "start_time": 367.2,
+     "end_time": 367.44
+    },
+    {
+     "text": "informieren",
+     "start_time": 367.5,
+     "end_time": 368.1
+    },
+    {
+     "text": "und",
+     "start_time": 368.34,
+     "end_time": 368.48
+    },
+    {
+     "text": "dokumentieren.",
+     "start_time": 368.54,
+     "end_time": 369.32
+    }
+   ]
+  },
+  {
+   "text": "Fall gelöst. Und Ben?",
+   "start_time": 369.677,
+   "end_time": 371.719,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Fall",
+     "start_time": 369.8,
+     "end_time": 370.0
+    },
+    {
+     "text": "gelöst.",
+     "start_time": 370.04,
+     "end_time": 370.62
+    },
+    {
+     "text": "Und",
+     "start_time": 371.24,
+     "end_time": 371.36
+    },
+    {
+     "text": "Ben?",
+     "start_time": 371.4,
+     "end_time": 371.66
+    }
+   ]
+  },
+  {
+   "text": "Ja?",
+   "start_time": 372.035,
+   "end_time": 372.48,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Ja?",
+     "start_time": 372.16,
+     "end_time": 372.36
+    }
+   ]
+  },
+  {
+   "text": "Die Strümpfe stehen dir.",
+   "start_time": 372.878,
+   "end_time": 374.598,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Die",
+     "start_time": 373.42,
+     "end_time": 373.5
+    },
+    {
+     "text": "Strümpfe",
+     "start_time": 373.52,
+     "end_time": 373.9
+    },
+    {
+     "text": "stehen",
+     "start_time": 373.94,
+     "end_time": 374.22
+    },
+    {
+     "text": "dir.",
+     "start_time": 374.26,
+     "end_time": 374.48
+    }
+   ]
+  },
+  {
+   "text": "Ich weiß. So, das war's für heute von uns.",
+   "start_time": 374.948,
+   "end_time": 380.057,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Ich",
+     "start_time": 375.4,
+     "end_time": 375.5
+    },
+    {
+     "text": "weiß.",
+     "start_time": 375.58,
+     "end_time": 375.9
+    },
+    {
+     "text": "So,",
+     "start_time": 378.12,
+     "end_time": 378.22
+    },
+    {
+     "text": "das",
+     "start_time": 378.66,
+     "end_time": 378.82
+    },
+    {
+     "text": "war's",
+     "start_time": 378.88,
+     "end_time": 379.08
+    },
+    {
+     "text": "für",
+     "start_time": 379.12,
+     "end_time": 379.2
+    },
+    {
+     "text": "heute",
+     "start_time": 379.24,
+     "end_time": 379.5
+    },
+    {
+     "text": "von",
+     "start_time": 379.56,
+     "end_time": 379.68
+    },
+    {
+     "text": "uns.",
+     "start_time": 379.74,
+     "end_time": 379.98
+    }
+   ]
+  },
+  {
+   "text": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
+   "start_time": 380.417,
+   "end_time": 384.517,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Falls",
+     "start_time": 380.86,
+     "end_time": 381.14
+    },
+    {
+     "text": "ihr",
+     "start_time": 381.2,
+     "end_time": 381.36
+    },
+    {
+     "text": "bis",
+     "start_time": 381.42,
+     "end_time": 381.58
+    },
+    {
+     "text": "hierhin",
+     "start_time": 381.62,
+     "end_time": 381.92
+    },
+    {
+     "text": "durchgehalten",
+     "start_time": 381.96,
+     "end_time": 382.56
+    },
+    {
+     "text": "habt,",
+     "start_time": 382.62,
+     "end_time": 382.86
+    },
+    {
+     "text": "Respekt,",
+     "start_time": 383.26,
+     "end_time": 383.84
+    },
+    {
+     "text": "ehrlich.",
+     "start_time": 384.04,
+     "end_time": 384.44
+    }
+   ]
+  },
+  {
+   "text": "Und falls euch das was gebracht hat für die Ausbildung oder ihr einfach Lust auf mehr habt ...",
+   "start_time": 384.757,
+   "end_time": 389.817,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 384.98,
+     "end_time": 385.08
+    },
+    {
+     "text": "falls",
+     "start_time": 385.16,
+     "end_time": 385.36
+    },
+    {
+     "text": "euch",
+     "start_time": 385.4,
+     "end_time": 385.5
+    },
+    {
+     "text": "das",
+     "start_time": 385.56,
+     "end_time": 385.68
+    },
+    {
+     "text": "was",
+     "start_time": 385.72,
+     "end_time": 385.84
+    },
+    {
+     "text": "gebracht",
+     "start_time": 385.9,
+     "end_time": 386.32
+    },
+    {
+     "text": "hat",
+     "start_time": 386.38,
+     "end_time": 386.52
+    },
+    {
+     "text": "für",
+     "start_time": 386.6,
+     "end_time": 386.68
+    },
+    {
+     "text": "die",
+     "start_time": 386.72,
+     "end_time": 386.82
+    },
+    {
+     "text": "Ausbildung",
+     "start_time": 386.9,
+     "end_time": 387.48
+    },
+    {
+     "text": "oder",
+     "start_time": 388.1,
+     "end_time": 388.3
+    },
+    {
+     "text": "ihr",
+     "start_time": 388.36,
+     "end_time": 388.44
+    },
+    {
+     "text": "einfach",
+     "start_time": 388.48,
+     "end_time": 388.8
+    },
+    {
+     "text": "Lust",
+     "start_time": 388.84,
+     "end_time": 389.02
+    },
+    {
+     "text": "auf",
+     "start_time": 389.08,
+     "end_time": 389.2
+    },
+    {
+     "text": "mehr",
+     "start_time": 389.26,
+     "end_time": 389.4
+    },
+    {
+     "text": "habt",
+     "start_time": 389.44,
+     "end_time": 389.7
+    },
+    {
+     "text": "...",
+     "start_time": 389.72,
+     "end_time": 389.72
+    }
+   ]
+  },
+  {
+   "text": "Dann abonniert uns gern. Kostet nix und ihr verpasst keine Folge mehr.",
+   "start_time": 389.877,
+   "end_time": 394.074,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Dann",
+     "start_time": 390.28,
+     "end_time": 390.48
+    },
+    {
+     "text": "abonniert",
+     "start_time": 390.54,
+     "end_time": 390.9
+    },
+    {
+     "text": "uns",
+     "start_time": 390.94,
+     "end_time": 391.08
+    },
+    {
+     "text": "gern.",
+     "start_time": 391.12,
+     "end_time": 391.38
+    },
+    {
+     "text": "Kostet",
+     "start_time": 391.64,
+     "end_time": 391.96
+    },
+    {
+     "text": "nix",
+     "start_time": 392.02,
+     "end_time": 392.26
+    },
+    {
+     "text": "und",
+     "start_time": 392.38,
+     "end_time": 392.48
+    },
+    {
+     "text": "ihr",
+     "start_time": 392.5,
+     "end_time": 392.58
+    },
+    {
+     "text": "verpasst",
+     "start_time": 392.62,
+     "end_time": 393.04
+    },
+    {
+     "text": "keine",
+     "start_time": 393.12,
+     "end_time": 393.42
+    },
+    {
+     "text": "Folge",
+     "start_time": 393.46,
+     "end_time": 393.72
+    },
+    {
+     "text": "mehr.",
+     "start_time": 393.8,
+     "end_time": 393.98
+    }
+   ]
+  },
+  {
+   "text": "Und wenn ihr noch Fragen habt zum Thema oder was unklar war oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab ...",
+   "start_time": 394.276,
+   "end_time": 401.772,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Und",
+     "start_time": 394.46,
+     "end_time": 394.52
+    },
+    {
+     "text": "wenn",
+     "start_time": 394.56,
+     "end_time": 394.66
+    },
+    {
+     "text": "ihr",
+     "start_time": 394.68,
+     "end_time": 394.76
+    },
+    {
+     "text": "noch",
+     "start_time": 394.8,
+     "end_time": 394.92
+    },
+    {
+     "text": "Fragen",
+     "start_time": 394.98,
+     "end_time": 395.3
+    },
+    {
+     "text": "habt",
+     "start_time": 395.34,
+     "end_time": 395.48
+    },
+    {
+     "text": "zum",
+     "start_time": 395.54,
+     "end_time": 395.68
+    },
+    {
+     "text": "Thema",
+     "start_time": 395.74,
+     "end_time": 396.04
+    },
+    {
+     "text": "oder",
+     "start_time": 396.44,
+     "end_time": 396.58
+    },
+    {
+     "text": "was",
+     "start_time": 396.62,
+     "end_time": 396.78
+    },
+    {
+     "text": "unklar",
+     "start_time": 396.84,
+     "end_time": 397.2
+    },
+    {
+     "text": "war",
+     "start_time": 397.26,
+     "end_time": 397.4
+    },
+    {
+     "text": "oder",
+     "start_time": 398.22,
+     "end_time": 398.42
+    },
+    {
+     "text": "ihr",
+     "start_time": 398.46,
+     "end_time": 398.56
+    },
+    {
+     "text": "wollt",
+     "start_time": 398.6,
+     "end_time": 398.82
+    },
+    {
+     "text": "einfach",
+     "start_time": 398.88,
+     "end_time": 399.18
+    },
+    {
+     "text": "mal",
+     "start_time": 399.22,
+     "end_time": 399.34
+    },
+    {
+     "text": "meckern,",
+     "start_time": 399.4,
+     "end_time": 399.76
+    },
+    {
+     "text": "dass",
+     "start_time": 399.86,
+     "end_time": 400.0
+    },
+    {
+     "text": "ich",
+     "start_time": 400.04,
+     "end_time": 400.14
+    },
+    {
+     "text": "wieder",
+     "start_time": 400.18,
+     "end_time": 400.4
+    },
+    {
+     "text": "zu",
+     "start_time": 400.52,
+     "end_time": 400.7
+    },
+    {
+     "text": "viel",
+     "start_time": 400.76,
+     "end_time": 400.92
+    },
+    {
+     "text": "gequatscht",
+     "start_time": 400.96,
+     "end_time": 401.44
+    },
+    {
+     "text": "hab",
+     "start_time": 401.52,
+     "end_time": 401.66
+    },
+    {
+     "text": "...",
+     "start_time": 401.66,
+     "end_time": 401.66
+    }
+   ]
+  },
+  {
+   "text": "Was regelmäßig vorkommt.",
+   "start_time": 401.832,
+   "end_time": 403.875,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Was",
+     "start_time": 402.24,
+     "end_time": 402.46
+    },
+    {
+     "text": "regelmäßig",
+     "start_time": 402.62,
+     "end_time": 403.24
+    },
+    {
+     "text": "vorkommt.",
+     "start_time": 403.3,
+     "end_time": 403.82
+    }
+   ]
+  },
+  {
+   "text": "Dann schreibt's einfach in die Kommentare. Wir lesen wirklich alles.",
+   "start_time": 403.935,
+   "end_time": 407.32,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Dann",
+     "start_time": 404.04,
+     "end_time": 404.16
+    },
+    {
+     "text": "schreibt's",
+     "start_time": 404.22,
+     "end_time": 404.52
+    },
+    {
+     "text": "einfach",
+     "start_time": 404.56,
+     "end_time": 404.82
+    },
+    {
+     "text": "in",
+     "start_time": 404.86,
+     "end_time": 404.92
+    },
+    {
+     "text": "die",
+     "start_time": 404.94,
+     "end_time": 405.04
+    },
+    {
+     "text": "Kommentare.",
+     "start_time": 405.08,
+     "end_time": 405.7
+    },
+    {
+     "text": "Wir",
+     "start_time": 405.9,
+     "end_time": 406.0
+    },
+    {
+     "text": "lesen",
+     "start_time": 406.04,
+     "end_time": 406.34
+    },
+    {
+     "text": "wirklich",
+     "start_time": 406.42,
+     "end_time": 406.82
+    },
+    {
+     "text": "alles.",
+     "start_time": 406.9,
+     "end_time": 407.22
+    }
+   ]
+  },
+  {
+   "text": "Stimmt. Und manchmal wird aus euren Fragen sogar die nächste Folge. Also scheut euch nicht.",
+   "start_time": 407.566,
+   "end_time": 412.679,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Stimmt.",
+     "start_time": 407.9,
+     "end_time": 408.28
+    },
+    {
+     "text": "Und",
+     "start_time": 408.44,
+     "end_time": 408.54
+    },
+    {
+     "text": "manchmal",
+     "start_time": 408.6,
+     "end_time": 409.1
+    },
+    {
+     "text": "wird",
+     "start_time": 409.16,
+     "end_time": 409.28
+    },
+    {
+     "text": "aus",
+     "start_time": 409.32,
+     "end_time": 409.44
+    },
+    {
+     "text": "euren",
+     "start_time": 409.48,
+     "end_time": 409.72
+    },
+    {
+     "text": "Fragen",
+     "start_time": 409.76,
+     "end_time": 410.1
+    },
+    {
+     "text": "sogar",
+     "start_time": 410.14,
+     "end_time": 410.34
+    },
+    {
+     "text": "die",
+     "start_time": 410.36,
+     "end_time": 410.46
+    },
+    {
+     "text": "nächste",
+     "start_time": 410.5,
+     "end_time": 410.8
+    },
+    {
+     "text": "Folge.",
+     "start_time": 410.86,
+     "end_time": 411.22
+    },
+    {
+     "text": "Also",
+     "start_time": 411.56,
+     "end_time": 411.8
+    },
+    {
+     "text": "scheut",
+     "start_time": 411.84,
+     "end_time": 412.08
+    },
+    {
+     "text": "euch",
+     "start_time": 412.12,
+     "end_time": 412.3
+    },
+    {
+     "text": "nicht.",
+     "start_time": 412.34,
+     "end_time": 412.62
+    }
+   ]
+  },
+  {
+   "text": "Genau. Bis zum nächsten Mal bei Pflege WG.",
+   "start_time": 413.007,
+   "end_time": 415.908,
+   "speaker": {
+    "id": "Ben",
+    "name": "Ben"
+   },
+   "words": [
+    {
+     "text": "Genau.",
+     "start_time": 413.12,
+     "end_time": 413.44
+    },
+    {
+     "text": "Bis",
+     "start_time": 413.82,
+     "end_time": 413.98
+    },
+    {
+     "text": "zum",
+     "start_time": 414.02,
+     "end_time": 414.14
+    },
+    {
+     "text": "nächsten",
+     "start_time": 414.18,
+     "end_time": 414.48
+    },
+    {
+     "text": "Mal",
+     "start_time": 414.52,
+     "end_time": 414.72
+    },
+    {
+     "text": "bei",
+     "start_time": 414.92,
+     "end_time": 415.06
+    },
+    {
+     "text": "Pflege",
+     "start_time": 415.12,
+     "end_time": 415.44
+    },
+    {
+     "text": "WG.",
+     "start_time": 415.5,
+     "end_time": 415.8
+    }
+   ]
+  },
+  {
+   "text": "Macht's gut. Tschüss zusammen.",
+   "start_time": 416.116,
+   "end_time": 418.116,
+   "speaker": {
+    "id": "Nora",
+    "name": "Nora"
+   },
+   "words": [
+    {
+     "text": "Macht's",
+     "start_time": 416.52,
+     "end_time": 416.74
+    },
+    {
+     "text": "gut.",
+     "start_time": 416.8,
+     "end_time": 417.1
+    },
+    {
+     "text": "Tschüss",
+     "start_time": 417.32,
+     "end_time": 417.52
+    },
+    {
+     "text": "zusammen.",
+     "start_time": 417.56,
+     "end_time": 418.04
+    }
+   ]
+  }
+ ]
+}

@@ -18,12 +18,14 @@ TAGS = {
     "stolz": "proudly", "zögert": "hesitates", "schnell": "quickly", "beeindruckt": "impressed",
     "ernst": "serious", "ruhig": "calmly", "flüstert": "whispers", "lacht leise": "chuckles",
     "überrascht": "surprised", "begeistert": "excited", "genervt": "annoyed", "räuspert sich": "clears throat",
-    "stöhnt": "groans", "unterbricht": "interrupting",
+    "stöhnt": "groans", "unterbricht": "interrupting", "dramatisch": "dramatically",
 }
 MARKERS = {"intro-musik": "intro", "outro-musik": "outro", "countdown": "countdown"}
 
 src, out = sys.argv[1], sys.argv[2]
 text = open(src, encoding="utf-8").read().replace("\f", "\n")
+text = re.sub(r"\*\*(Nora|Ben):\*\*", r"\1:", text)          # Markdown scripts: **Nora:** → Nora:
+text = text.replace("\\[", "[").replace("\\]", "]")              # Markdown-escaped brackets
 # re-flow: join wrapped lines, keep turn starts and markers on their own line
 # a turn starts only where a line begins with "Nora:" / "Ben:" (a name inside a sentence,
 # e.g. "Nächste Woche, Ben: deine Strümpfe", is spoken text, not a speaker change)
@@ -35,9 +37,9 @@ flat = re.sub(r"\s*@@TURN@@", "\n", flat)
 turns, markers = [], []
 unknown = set()
 def tagify(m):
-    key = m.group(1).strip().lower()
-    if key in TAGS:
-        return f"[{TAGS[key]}]"
+    keys = [k.strip().lower() for k in m.group(1).split(",")]   # "[flüstert, dramatisch]" → two tags
+    if all(k in TAGS for k in keys):
+        return "".join(f"[{TAGS[k]}]" for k in keys)
     unknown.add(m.group(1))
     return m.group(0)
 

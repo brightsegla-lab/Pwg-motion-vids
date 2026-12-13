@@ -1,0 +1,698 @@
+{
+ "turns": [
+  {
+   "i": 0,
+   "speaker": "Ben",
+   "text": "[flüstert, dramatisch] Tatort: Zimmer zwölf. Das Opfer: eine Mundschleimhaut.",
+   "spoken": "Tatort: Zimmer zwölf. Das Opfer: eine Mundschleimhaut.",
+   "tts": "[whispers][dramatically] Tatort: Zimmer zwölf. Das Opfer: eine Mundschleimhaut.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 1,
+   "speaker": "Nora",
+   "text": "[lacht] Ben. Wir sind ein Pflegepodcast, kein Krimi.",
+   "spoken": "Ben. Wir sind ein Pflegepodcast, kein Krimi.",
+   "tts": "[laughs] Ben. Wir sind ein Pflegepodcast, kein Krimi.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 2,
+   "speaker": "Ben",
+   "text": "Heute schon.",
+   "spoken": "Heute schon.",
+   "tts": "Heute schon.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 3,
+   "speaker": "Nora",
+   "text": "[warm] Willkommen zurück bei Pflege-WG, Folge sechs unserer Prophylaxen-Reihe. Heute: Soor- und Parotitisprophylaxe. Und bevor jemand fragt...",
+   "spoken": "Willkommen zurück bei Pflege-WG, Folge sechs unserer Prophylaxen-Reihe. Heute: Soor- und Parotitisprophylaxe. Und bevor jemand fragt...",
+   "tts": "[warmly] Willkommen zurück bei Pflege-WG, Folge sechs unserer Prophylaxen-Reihe. Heute: Soor- und Parotitisprophylaxe. Und bevor jemand fragt...",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 4,
+   "speaker": "Ben",
+   "text": "[seufzt] Ja. Ich trage die Strümpfe. Wette ist Wette.",
+   "spoken": "Ja. Ich trage die Strümpfe. Wette ist Wette.",
+   "tts": "[sighs] Ja. Ich trage die Strümpfe. Wette ist Wette.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 5,
+   "speaker": "Nora",
+   "text": "Wie fühlt es sich an?",
+   "spoken": "Wie fühlt es sich an?",
+   "tts": "Wie fühlt es sich an?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 6,
+   "speaker": "Ben",
+   "text": "Warm. Eng. Ich verstehe jetzt jeden Patienten.",
+   "spoken": "Warm. Eng. Ich verstehe jetzt jeden Patienten.",
+   "tts": "Warm. Eng. Ich verstehe jetzt jeden Patienten.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 7,
+   "speaker": "Nora",
+   "text": "[lacht] Gut. Dann zum Fall.",
+   "spoken": "Gut. Dann zum Fall.",
+   "tts": "[laughs] Gut. Dann zum Fall.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 8,
+   "speaker": "Ben",
+   "text": "[ernst] Frau Weber, einundachtzig Jahre. Seit einer Woche bei uns wegen einer Lungenentzündung. Sie bekommt Antibiotika und Sauerstoff über eine Nasenbrille. Sie trägt eine Zahnprothese, trinkt wenig und isst seit Tagen kaum etwas.",
+   "spoken": "Frau Weber, einundachtzig Jahre. Seit einer Woche bei uns wegen einer Lungenentzündung. Sie bekommt Antibiotika und Sauerstoff über eine Nasenbrille. Sie trägt eine Zahnprothese, trinkt wenig und isst seit Tagen kaum etwas.",
+   "tts": "[serious] Frau Weber, einundachtzig Jahre. Seit einer Woche bei uns wegen einer Lungenentzündung. Sie bekommt Antibiotika und Sauerstoff über eine Nasenbrille. Sie trägt eine Zahnprothese, trinkt wenig und isst seit Tagen kaum etwas.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 9,
+   "speaker": "Nora",
+   "text": "Und heute Morgen sagt sie...",
+   "spoken": "Und heute Morgen sagt sie...",
+   "tts": "Und heute Morgen sagt sie...",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 10,
+   "speaker": "Ben",
+   "text": "„Es brennt im Mund. Ich mag nichts essen.“",
+   "spoken": "„Es brennt im Mund. Ich mag nichts essen.“",
+   "tts": "„Es brennt im Mund. Ich mag nichts essen.“",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 11,
+   "speaker": "Nora",
+   "text": "Klingt nach einem Fall für uns.",
+   "spoken": "Klingt nach einem Fall für uns.",
+   "tts": "Klingt nach einem Fall für uns.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 12,
+   "speaker": "Ben",
+   "text": "Also: Spurensicherung. Was brauchen wir?",
+   "spoken": "Also: Spurensicherung. Was brauchen wir?",
+   "tts": "Also: Spurensicherung. Was brauchen wir?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 13,
+   "speaker": "Nora",
+   "text": "Handschuhe, eine kleine Lampe und einen Spatel. Und ganz wichtig: Erst erklären wir Frau Weber, was wir machen. Niemand mag es, wenn ihm einfach jemand in den Mund leuchtet.",
+   "spoken": "Handschuhe, eine kleine Lampe und einen Spatel. Und ganz wichtig: Erst erklären wir Frau Weber, was wir machen. Niemand mag es, wenn ihm einfach jemand in den Mund leuchtet.",
+   "tts": "Handschuhe, eine kleine Lampe und einen Spatel. Und ganz wichtig: Erst erklären wir Frau Weber, was wir machen. Niemand mag es, wenn ihm einfach jemand in den Mund leuchtet.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 14,
+   "speaker": "Ben",
+   "text": "Okay, Prothese raus, Lampe an... [kurze Pause] Nora. Da sind weiße Beläge. An der Zunge und innen an der Wange. Drumherum ist alles gerötet.",
+   "spoken": "Okay, Prothese raus, Lampe an... Nora. Da sind weiße Beläge. An der Zunge und innen an der Wange. Drumherum ist alles gerötet.",
+   "tts": "Okay, Prothese raus, Lampe an... [short pause] Nora. Da sind weiße Beläge. An der Zunge und innen an der Wange. Drumherum ist alles gerötet.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 15,
+   "speaker": "Nora",
+   "text": "Erster Verdächtiger. Soor.",
+   "spoken": "Erster Verdächtiger. Soor.",
+   "tts": "Erster Verdächtiger. Soor.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 16,
+   "speaker": "Ben",
+   "text": "Und wer steckt dahinter?",
+   "spoken": "Und wer steckt dahinter?",
+   "tts": "Und wer steckt dahinter?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 17,
+   "speaker": "Nora",
+   "text": "Meistens ein Hefepilz. Candida albicans. Soor ist eine Pilzinfektion der Mundschleimhaut. Typisch sind weiße Beläge, Rötungen und Schmerzen. Deshalb mag sie auch nicht mehr essen und trinken.",
+   "spoken": "Meistens ein Hefepilz. Candida albicans. Soor ist eine Pilzinfektion der Mundschleimhaut. Typisch sind weiße Beläge, Rötungen und Schmerzen. Deshalb mag sie auch nicht mehr essen und trinken.",
+   "tts": "Meistens ein Hefepilz. Candida albicans. Soor ist eine Pilzinfektion der Mundschleimhaut. Typisch sind weiße Beläge, Rötungen und Schmerzen. Deshalb mag sie auch nicht mehr essen und trinken.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 18,
+   "speaker": "Ben",
+   "text": "Und das macht's noch schlimmer, oder? Wer nicht trinkt, hat einen trockenen Mund.",
+   "spoken": "Und das macht's noch schlimmer, oder? Wer nicht trinkt, hat einen trockenen Mund.",
+   "tts": "Und das macht's noch schlimmer, oder? Wer nicht trinkt, hat einen trockenen Mund.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 19,
+   "speaker": "Nora",
+   "text": "Genau, ein Teufelskreis. Aber warte, schau mal genauer hin. Sie hält sich die Wange.",
+   "spoken": "Genau, ein Teufelskreis. Aber warte, schau mal genauer hin. Sie hält sich die Wange.",
+   "tts": "Genau, ein Teufelskreis. Aber warte, schau mal genauer hin. Sie hält sich die Wange.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 20,
+   "speaker": "Ben",
+   "text": "[überrascht] Stimmt. Die linke Wange ist geschwollen. Hier, vor dem Ohr. Und sie sagt, Kauen tut weh.",
+   "spoken": "Stimmt. Die linke Wange ist geschwollen. Hier, vor dem Ohr. Und sie sagt, Kauen tut weh.",
+   "tts": "[surprised] Stimmt. Die linke Wange ist geschwollen. Hier, vor dem Ohr. Und sie sagt, Kauen tut weh.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 21,
+   "speaker": "Nora",
+   "text": "Zweiter Verdächtiger. Parotitis.",
+   "spoken": "Zweiter Verdächtiger. Parotitis.",
+   "tts": "Zweiter Verdächtiger. Parotitis.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 22,
+   "speaker": "Ben",
+   "text": "Die Ohrspeicheldrüse?",
+   "spoken": "Die Ohrspeicheldrüse?",
+   "tts": "Die Ohrspeicheldrüse?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 23,
+   "speaker": "Nora",
+   "text": "Genau. Eine Parotitis ist eine Entzündung der Ohrspeicheldrüse. Sie entsteht oft, wenn zu wenig Speichel fließt und sich Bakterien ansammeln. Dann schwillt die Wange an und tut weh.",
+   "spoken": "Genau. Eine Parotitis ist eine Entzündung der Ohrspeicheldrüse. Sie entsteht oft, wenn zu wenig Speichel fließt und sich Bakterien ansammeln. Dann schwillt die Wange an und tut weh.",
+   "tts": "Genau. Eine Parotitis ist eine Entzündung der Ohrspeicheldrüse. Sie entsteht oft, wenn zu wenig Speichel fließt und sich Bakterien ansammeln. Dann schwillt die Wange an und tut weh.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 24,
+   "speaker": "Ben",
+   "text": "Zwei Täter in einem Mund. Das ist ja eine richtige Bande.",
+   "spoken": "Zwei Täter in einem Mund. Das ist ja eine richtige Bande.",
+   "tts": "Zwei Täter in einem Mund. Das ist ja eine richtige Bande.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 25,
+   "speaker": "Nora",
+   "text": "[lacht] Und jetzt die wichtigste Frage für jeden Krimi: das Motiv. Warum gerade Frau Weber?",
+   "spoken": "Und jetzt die wichtigste Frage für jeden Krimi: das Motiv. Warum gerade Frau Weber?",
+   "tts": "[laughs] Und jetzt die wichtigste Frage für jeden Krimi: das Motiv. Warum gerade Frau Weber?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 26,
+   "speaker": "Ben",
+   "text": "Lass mich, ich hab mitgeschrieben. Erstens: die Antibiotika.",
+   "spoken": "Lass mich, ich hab mitgeschrieben. Erstens: die Antibiotika.",
+   "tts": "Lass mich, ich hab mitgeschrieben. Erstens: die Antibiotika.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 27,
+   "speaker": "Nora",
+   "text": "Warum?",
+   "spoken": "Warum?",
+   "tts": "Warum?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 28,
+   "speaker": "Ben",
+   "text": "Weil Antibiotika nicht nur die bösen Bakterien treffen, sondern auch die guten im Mund. Und dann hat der Pilz freie Bahn.",
+   "spoken": "Weil Antibiotika nicht nur die bösen Bakterien treffen, sondern auch die guten im Mund. Und dann hat der Pilz freie Bahn.",
+   "tts": "Weil Antibiotika nicht nur die bösen Bakterien treffen, sondern auch die guten im Mund. Und dann hat der Pilz freie Bahn.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 29,
+   "speaker": "Nora",
+   "text": "Gut. Zweitens?",
+   "spoken": "Gut. Zweitens?",
+   "tts": "Gut. Zweitens?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 30,
+   "speaker": "Ben",
+   "text": "Der Sauerstoff. Der trocknet den Mund aus.",
+   "spoken": "Der Sauerstoff. Der trocknet den Mund aus.",
+   "tts": "Der Sauerstoff. Der trocknet den Mund aus.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 31,
+   "speaker": "Nora",
+   "text": "Drittens?",
+   "spoken": "Drittens?",
+   "tts": "Drittens?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 32,
+   "speaker": "Ben",
+   "text": "Sie trinkt wenig, also noch trockener. Und sie isst kaum.",
+   "spoken": "Sie trinkt wenig, also noch trockener. Und sie isst kaum.",
+   "tts": "Sie trinkt wenig, also noch trockener. Und sie isst kaum.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 33,
+   "speaker": "Nora",
+   "text": "Und warum ist das Essen so wichtig?",
+   "spoken": "Und warum ist das Essen so wichtig?",
+   "tts": "Und warum ist das Essen so wichtig?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 34,
+   "speaker": "Ben",
+   "text": "[überlegt] Weil... beim Kauen Speichel fließt?",
+   "spoken": "Weil... beim Kauen Speichel fließt?",
+   "tts": "[thinking] Weil... beim Kauen Speichel fließt?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 35,
+   "speaker": "Nora",
+   "text": "Genau! Wer nicht kaut, bei dem fließt kaum Speichel. Speichel spült und schützt den Mund. Ohne ihn haben Bakterien leichtes Spiel, vor allem an der Ohrspeicheldrüse.",
+   "spoken": "Genau! Wer nicht kaut, bei dem fließt kaum Speichel. Speichel spült und schützt den Mund. Ohne ihn haben Bakterien leichtes Spiel, vor allem an der Ohrspeicheldrüse.",
+   "tts": "Genau! Wer nicht kaut, bei dem fließt kaum Speichel. Speichel spült und schützt den Mund. Ohne ihn haben Bakterien leichtes Spiel, vor allem an der Ohrspeicheldrüse.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 36,
+   "speaker": "Ben",
+   "text": "Viertens: die Zahnprothese. Darunter kann sich einiges verstecken.",
+   "spoken": "Viertens: die Zahnprothese. Darunter kann sich einiges verstecken.",
+   "tts": "Viertens: die Zahnprothese. Darunter kann sich einiges verstecken.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 37,
+   "speaker": "Nora",
+   "text": "Und fünftens: Sie ist durch die Lungenentzündung geschwächt, ihr Immunsystem hat gerade genug zu tun.",
+   "spoken": "Und fünftens: Sie ist durch die Lungenentzündung geschwächt, ihr Immunsystem hat gerade genug zu tun.",
+   "tts": "Und fünftens: Sie ist durch die Lungenentzündung geschwächt, ihr Immunsystem hat gerade genug zu tun.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 38,
+   "speaker": "Ben",
+   "text": "Also ein perfektes Tatmotiv.",
+   "spoken": "Also ein perfektes Tatmotiv.",
+   "tts": "Also ein perfektes Tatmotiv.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 39,
+   "speaker": "Nora",
+   "text": "Und das ist der Punkt: Wer im Krankenhaus oder im Pflegeheim liegt, hat oft gleich mehrere davon. Bettlägerigkeit, Mundtrockenheit, Prothese, Antibiotika, manchmal auch Bewusstseinsstörungen. Die muss man auf dem Schirm haben.",
+   "spoken": "Und das ist der Punkt: Wer im Krankenhaus oder im Pflegeheim liegt, hat oft gleich mehrere davon. Bettlägerigkeit, Mundtrockenheit, Prothese, Antibiotika, manchmal auch Bewusstseinsstörungen. Die muss man auf dem Schirm haben.",
+   "tts": "Und das ist der Punkt: Wer im Krankenhaus oder im Pflegeheim liegt, hat oft gleich mehrere davon. Bettlägerigkeit, Mundtrockenheit, Prothese, Antibiotika, manchmal auch Bewusstseinsstörungen. Die muss man auf dem Schirm haben.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 40,
+   "speaker": "Ben",
+   "text": "Okay, jetzt kommt mein Plan. Ich nehme einen Tupfer und wische die weißen Beläge einfach weg. Fall gelöst.",
+   "spoken": "Okay, jetzt kommt mein Plan. Ich nehme einen Tupfer und wische die weißen Beläge einfach weg. Fall gelöst.",
+   "tts": "Okay, jetzt kommt mein Plan. Ich nehme einen Tupfer und wische die weißen Beläge einfach weg. Fall gelöst.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 41,
+   "speaker": "Nora",
+   "text": "[lacht] Nein, Herr Kommissar. Fall nicht gelöst.",
+   "spoken": "Nein, Herr Kommissar. Fall nicht gelöst.",
+   "tts": "[laughs] Nein, Herr Kommissar. Fall nicht gelöst.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 42,
+   "speaker": "Ben",
+   "text": "Warum nicht?",
+   "spoken": "Warum nicht?",
+   "tts": "Warum nicht?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 43,
+   "speaker": "Nora",
+   "text": "Weil der Soor schon da ist. Dann ist Prophylaxe zu spät. Jetzt informierst du den Arzt, der entscheidet über die Behandlung. Und du dokumentierst genau, was du gesehen hast. Die Schwellung an der Wange natürlich auch.",
+   "spoken": "Weil der Soor schon da ist. Dann ist Prophylaxe zu spät. Jetzt informierst du den Arzt, der entscheidet über die Behandlung. Und du dokumentierst genau, was du gesehen hast. Die Schwellung an der Wange natürlich auch.",
+   "tts": "Weil der Soor schon da ist. Dann ist Prophylaxe zu spät. Jetzt informierst du den Arzt, der entscheidet über die Behandlung. Und du dokumentierst genau, was du gesehen hast. Die Schwellung an der Wange natürlich auch.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 44,
+   "speaker": "Ben",
+   "text": "Okay. Arzt informieren, dokumentieren. Aber dann die eigentliche Frage: Wie verhindern wir, dass es überhaupt so weit kommt?",
+   "spoken": "Okay. Arzt informieren, dokumentieren. Aber dann die eigentliche Frage: Wie verhindern wir, dass es überhaupt so weit kommt?",
+   "tts": "Okay. Arzt informieren, dokumentieren. Aber dann die eigentliche Frage: Wie verhindern wir, dass es überhaupt so weit kommt?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 45,
+   "speaker": "Nora",
+   "text": "Das ist die Prophylaxe. Erstens: regelmäßige, gründliche Mundpflege. Nicht nur mal schnell, sondern richtig.",
+   "spoken": "Das ist die Prophylaxe. Erstens: regelmäßige, gründliche Mundpflege. Nicht nur mal schnell, sondern richtig.",
+   "tts": "Das ist die Prophylaxe. Erstens: regelmäßige, gründliche Mundpflege. Nicht nur mal schnell, sondern richtig.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 46,
+   "speaker": "Ben",
+   "text": "Zweitens: jeden Tag hineinschauen. Gibt es Beläge, Rötungen oder Verletzungen?",
+   "spoken": "Zweitens: jeden Tag hineinschauen. Gibt es Beläge, Rötungen oder Verletzungen?",
+   "tts": "Zweitens: jeden Tag hineinschauen. Gibt es Beläge, Rötungen oder Verletzungen?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 47,
+   "speaker": "Nora",
+   "text": "Drittens: Die Zahnprothese wird regelmäßig herausgenommen und gereinigt. Und dabei schaust du dir die Schleimhaut darunter an.",
+   "spoken": "Drittens: Die Zahnprothese wird regelmäßig herausgenommen und gereinigt. Und dabei schaust du dir die Schleimhaut darunter an.",
+   "tts": "Drittens: Die Zahnprothese wird regelmäßig herausgenommen und gereinigt. Und dabei schaust du dir die Schleimhaut darunter an.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 48,
+   "speaker": "Ben",
+   "text": "Das wird oft vergessen, oder?",
+   "spoken": "Das wird oft vergessen, oder?",
+   "tts": "Das wird oft vergessen, oder?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 49,
+   "speaker": "Nora",
+   "text": "Leider ja. Viertens: die Mundschleimhaut feucht halten. Gerade bei Sauerstoff.",
+   "spoken": "Leider ja. Viertens: die Mundschleimhaut feucht halten. Gerade bei Sauerstoff.",
+   "tts": "Leider ja. Viertens: die Mundschleimhaut feucht halten. Gerade bei Sauerstoff.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 50,
+   "speaker": "Ben",
+   "text": "Fünftens: den Speichelfluss anregen. Ausreichend trinken, wenn erlaubt.",
+   "spoken": "Fünftens: den Speichelfluss anregen. Ausreichend trinken, wenn erlaubt.",
+   "tts": "Fünftens: den Speichelfluss anregen. Ausreichend trinken, wenn erlaubt.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 51,
+   "speaker": "Nora",
+   "text": "Und zuckerfreier Kaugummi, falls die Patientin das kann. Oder saure Geschmacksreize nach Absprache, zum Beispiel ein Zitronentee.",
+   "spoken": "Und zuckerfreier Kaugummi, falls die Patientin das kann. Oder saure Geschmacksreize nach Absprache, zum Beispiel ein Zitronentee.",
+   "tts": "Und zuckerfreier Kaugummi, falls die Patientin das kann. Oder saure Geschmacksreize nach Absprache, zum Beispiel ein Zitronentee.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 52,
+   "speaker": "Ben",
+   "text": "Zitronentee gegen Parotitis. Das klingt wie ein Geheimrezept.",
+   "spoken": "Zitronentee gegen Parotitis. Das klingt wie ein Geheimrezept.",
+   "tts": "Zitronentee gegen Parotitis. Das klingt wie ein Geheimrezept.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 53,
+   "speaker": "Nora",
+   "text": "[lacht] Kein Geheimrezept. Es ist einfach so: Saures bringt die Speicheldrüsen zum Arbeiten. Und eine Drüse, die arbeitet, entzündet sich nicht so schnell.",
+   "spoken": "Kein Geheimrezept. Es ist einfach so: Saures bringt die Speicheldrüsen zum Arbeiten. Und eine Drüse, die arbeitet, entzündet sich nicht so schnell.",
+   "tts": "[laughs] Kein Geheimrezept. Es ist einfach so: Saures bringt die Speicheldrüsen zum Arbeiten. Und eine Drüse, die arbeitet, entzündet sich nicht so schnell.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 54,
+   "speaker": "Ben",
+   "text": "Und wenn sie wieder etwas isst?",
+   "spoken": "Und wenn sie wieder etwas isst?",
+   "tts": "Und wenn sie wieder etwas isst?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 55,
+   "speaker": "Nora",
+   "text": "Dann kaut sie, dann fließt Speichel. Alles hängt zusammen.",
+   "spoken": "Dann kaut sie, dann fließt Speichel. Alles hängt zusammen.",
+   "tts": "Dann kaut sie, dann fließt Speichel. Alles hängt zusammen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 56,
+   "speaker": "Ben",
+   "text": "[zufrieden] Akte geschlossen. Darf ich das Urteil sprechen?",
+   "spoken": "Akte geschlossen. Darf ich das Urteil sprechen?",
+   "tts": "[satisfied] Akte geschlossen. Darf ich das Urteil sprechen?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 57,
+   "speaker": "Nora",
+   "text": "Bitte, Herr Kommissar.",
+   "spoken": "Bitte, Herr Kommissar.",
+   "tts": "Bitte, Herr Kommissar.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 58,
+   "speaker": "Ben",
+   "text": "[räuspert sich] Soor: eine Pilzinfektion der Mundschleimhaut, meist durch Candida albicans, mit weißen Belägen, Rötungen und Schmerzen.",
+   "spoken": "Soor: eine Pilzinfektion der Mundschleimhaut, meist durch Candida albicans, mit weißen Belägen, Rötungen und Schmerzen.",
+   "tts": "[clears throat] Soor: eine Pilzinfektion der Mundschleimhaut, meist durch Candida albicans, mit weißen Belägen, Rötungen und Schmerzen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 59,
+   "speaker": "Nora",
+   "text": "Parotitis: eine Entzündung der Ohrspeicheldrüse, oft durch zu wenig Speichel und Bakterien, mit Schwellung und Schmerzen an der Wange.",
+   "spoken": "Parotitis: eine Entzündung der Ohrspeicheldrüse, oft durch zu wenig Speichel und Bakterien, mit Schwellung und Schmerzen an der Wange.",
+   "tts": "Parotitis: eine Entzündung der Ohrspeicheldrüse, oft durch zu wenig Speichel und Bakterien, mit Schwellung und Schmerzen an der Wange.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 60,
+   "speaker": "Ben",
+   "text": "Die Hauptverdächtigen: Antibiotika, ein trockener Mund, Sauerstoff, zu wenig trinken und essen, Zahnprothesen und ein schwaches Immunsystem.",
+   "spoken": "Die Hauptverdächtigen: Antibiotika, ein trockener Mund, Sauerstoff, zu wenig trinken und essen, Zahnprothesen und ein schwaches Immunsystem.",
+   "tts": "Die Hauptverdächtigen: Antibiotika, ein trockener Mund, Sauerstoff, zu wenig trinken und essen, Zahnprothesen und ein schwaches Immunsystem.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 61,
+   "speaker": "Nora",
+   "text": "Die Prophylaxe: gründliche Mundpflege, täglich kontrollieren, Prothese reinigen, Schleimhaut feucht halten und den Speichelfluss anregen.",
+   "spoken": "Die Prophylaxe: gründliche Mundpflege, täglich kontrollieren, Prothese reinigen, Schleimhaut feucht halten und den Speichelfluss anregen.",
+   "tts": "Die Prophylaxe: gründliche Mundpflege, täglich kontrollieren, Prothese reinigen, Schleimhaut feucht halten und den Speichelfluss anregen.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 62,
+   "speaker": "Ben",
+   "text": "Und wenn der Täter schon da ist: Arzt informieren und dokumentieren.",
+   "spoken": "Und wenn der Täter schon da ist: Arzt informieren und dokumentieren.",
+   "tts": "Und wenn der Täter schon da ist: Arzt informieren und dokumentieren.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 63,
+   "speaker": "Nora",
+   "text": "Fall gelöst. Und Ben?",
+   "spoken": "Fall gelöst. Und Ben?",
+   "tts": "Fall gelöst. Und Ben?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 64,
+   "speaker": "Ben",
+   "text": "Ja?",
+   "spoken": "Ja?",
+   "tts": "Ja?",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 65,
+   "speaker": "Nora",
+   "text": "Die Strümpfe stehen dir.",
+   "spoken": "Die Strümpfe stehen dir.",
+   "tts": "Die Strümpfe stehen dir.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 66,
+   "speaker": "Ben",
+   "text": "[seufzt] Ich weiß. [kurze Pause] So, das war's für heute von uns.",
+   "spoken": "Ich weiß. So, das war's für heute von uns.",
+   "tts": "[sighs] Ich weiß. [short pause] So, das war's für heute von uns.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 67,
+   "speaker": "Nora",
+   "text": "Falls ihr bis hierhin durchgehalten habt, [lacht] Respekt, ehrlich.",
+   "spoken": "Falls ihr bis hierhin durchgehalten habt, Respekt, ehrlich.",
+   "tts": "Falls ihr bis hierhin durchgehalten habt, [laughs] Respekt, ehrlich.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 68,
+   "speaker": "Ben",
+   "text": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "spoken": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "tts": "Und falls euch das was gebracht hat für die Ausbildung, oder ihr einfach Lust auf mehr habt—",
+   "interrupted": true,
+   "interrupts": false
+  },
+  {
+   "i": 69,
+   "speaker": "Nora",
+   "text": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "spoken": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "tts": "—dann abonniert uns gern, kostet nix und ihr verpasst keine Folge mehr.",
+   "interrupted": false,
+   "interrupts": true
+  },
+  {
+   "i": 70,
+   "speaker": "Ben",
+   "text": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "spoken": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "tts": "Und wenn ihr noch Fragen habt zum Thema, oder was unklar war, oder ihr wollt einfach mal meckern, dass ich wieder zu viel gequatscht hab—",
+   "interrupted": true,
+   "interrupts": false
+  },
+  {
+   "i": 71,
+   "speaker": "Nora",
+   "text": "[lacht] Was regelmäßig vorkommt—",
+   "spoken": "Was regelmäßig vorkommt—",
+   "tts": "[laughs] Was regelmäßig vorkommt—",
+   "interrupted": true,
+   "interrupts": false
+  },
+  {
+   "i": 72,
+   "speaker": "Ben",
+   "text": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "spoken": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "tts": "—dann schreibt's einfach in die Kommentare, wir lesen wirklich alles.",
+   "interrupted": false,
+   "interrupts": true
+  },
+  {
+   "i": 73,
+   "speaker": "Nora",
+   "text": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "spoken": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "tts": "Stimmt, und manchmal wird aus euren Fragen sogar die nächste Folge, also scheut euch nicht.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 74,
+   "speaker": "Ben",
+   "text": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "spoken": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "tts": "Genau. Bis zum nächsten Mal, bei Pflege-WG.",
+   "interrupted": false,
+   "interrupts": false
+  },
+  {
+   "i": 75,
+   "speaker": "Nora",
+   "text": "Macht's gut, tschüss zusammen!",
+   "spoken": "Macht's gut, tschüss zusammen!",
+   "tts": "Macht's gut, tschüss zusammen!",
+   "interrupted": false,
+   "interrupts": false
+  }
+ ],
+ "markers": [
+  {
+   "marker": "intro",
+   "before_turn": 3
+  },
+  {
+   "marker": "outro",
+   "before_turn": 76
+  }
+ ]
+}
