@@ -102,6 +102,18 @@
    "Und die Ursachen",
    70.5
   ],
+  "ub_neuro": [
+   "neurogen dermatogen myogen",
+   74.0
+  ],
+  "ub_derma": [
+   "dermatogen myogen Genau",
+   76.5
+  ],
+  "ub_myo": [
+   "myogen Genau",
+   78.0
+  ],
   "u_neuro": [
    "Neurogen also",
    78.5

@@ -87,9 +87,14 @@
   inn("#b-allg", C.b_allg, { y: 14 });
 
   // ---------------------------------------------------------------- 4 · Ursachen
-  inn("#u1", C.u_neuro, { y: 30 });
-  inn("#u2", C.u_derma, { y: 30 });
-  inn("#u3", C.u_myo, { y: 30 });
+  // Ben names the first three causes → card with name; Nora explains → its line appears
+  inn("#u1", C.ub_neuro, { y: 30 });
+  inn("#u2", C.ub_derma, { y: 30 });
+  inn("#u3", C.ub_myo, { y: 30 });
+  hide(["#u1 .t", "#u2 .t", "#u3 .t"]);
+  inn("#u1 .t", C.u_neuro, { y: 12 });
+  inn("#u2 .t", C.u_derma, { y: 12 });
+  inn("#u3 .t", C.u_myo, { y: 12 });
   inn("#u4", C.u_gelenk, { y: 30 });
   inn("#u5", C.u_psycho, { y: 30 });
 
