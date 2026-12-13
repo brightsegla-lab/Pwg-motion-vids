@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="de" data-composition-variables='[{"id":"quality","type":"string","label":"3D quality (final | draft)","default":"final"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Pflege-WG · Kontrakturenprophylaxe</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/episode.css" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/shots.js"></script>
+  </head>
+  <body>
+    <!--
+      Pflege-WG · Prophylaxen-Reihe Folge 5 · Kontrakturenprophylaxe — „Fallbeispiel-Duell“
+      Layers: #bg → #world (3D) → #orb-clip → #stage (2D scenes, scoreboard, countdowns) → audio
+      Cold open (legs in MTS) → jingle sting → rules → Basis (knee) → Ursachen → Fall 1 (arm) →
+      Fall 2 (bed) → Fall 3 (hip, the trap) → Boss-Fall (bed) → result → summary → outro.
+      Every on-screen word comes from the script / SRT (scripts/check_content.py). Score shown Ben : Nora.
+    -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="515.01" data-width="1920" data-height="1080">
+      <div id="bg" class="layer clip" data-start="0" data-duration="515.01" data-track-index="0">
+        <div class="dots"></div>
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+        <div class="green"></div>
+      </div>
+
+      <div id="world-clip" class="layer clip" data-start="0" data-duration="515.01" data-track-index="1">
+        <div id="world" class="layer"><canvas id="gl" width="1920" height="1080" data-layout-allow-occlusion></canvas></div>
+      </div>
+
+      <div id="orb-clip" class="layer clip" data-start="0" data-duration="515.01" data-track-index="3">
+        <div id="dock" class="glass frost"></div>
+        <canvas id="orbs" width="1920" height="1080" data-layout-allow-occlusion></canvas>
+      </div>
+
+      <div id="stage" class="layer clip" data-start="0" data-duration="515.01" data-track-index="2">
+
+        <div id="scenes">
+          <!-- ============================================================ 0 · cold open (3D legs in mint MTS) -->
+          <section id="s-cold" class="scene">
+            <div id="co1" class="bub b" style="left: 1060px; top: 150px">„Die Strümpfe stehen dir.“</div>
+            <div id="co2" class="bub n" style="left: 1120px; top: 290px">„Wette ist Wette.“</div>
+            <div id="co3" class="bub n" style="left: 1180px; top: 410px">„Eine ganze Woche.“</div>
+            <div id="co4" class="bub n" style="left: 930px; top: 530px; font-size: 46px">„Heute hol ich mir meine Revanche.“</div>
+            <div id="pin-mts" class="anchor left"><div class="pin"></div><div class="lab glass">Strümpfe</div></div>
+          </section>
+
+          <!-- ============================================================ 1 · jingle sting: title -->
+          <section id="s-sting" class="scene">
+            <div id="st-burst"><svg viewBox="-600 -600 1200 1200"><path d="M0 0 L559 -27 L559 27 Z" /><path d="M0 0 L527 188 L506 239 Z" /><path d="M0 0 L415 375 L375 415 Z" /><path d="M0 0 L239 506 L188 527 Z" /><path d="M0 0 L27 559 L-27 559 Z" /><path d="M0 0 L-188 527 L-239 506 Z" /><path d="M0 0 L-375 415 L-415 375 Z" /><path d="M0 0 L-506 239 L-527 188 Z" /><path d="M0 0 L-559 27 L-559 -27 Z" /><path d="M0 0 L-527 -188 L-506 -239 Z" /><path d="M0 0 L-415 -375 L-375 -415 Z" /><path d="M0 0 L-239 -506 L-188 -527 Z" /><path d="M0 0 L-27 -559 L27 -559 Z" /><path d="M0 0 L188 -527 L239 -506 Z" /><path d="M0 0 L375 -415 L415 -375 Z" /><path d="M0 0 L506 -239 L527 -188 Z" /></svg></div>
+            <div id="st-brand" style="position: absolute; top: 120px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 22px">
+              <img src="assets/brand/mark-black.png" alt="" style="width: 104px; height: auto; display: block" />
+              <div class="wordmark" style="font-size: 54px">PFLEGE-<span class="wg" style="color: var(--green)">WG</span></div>
+            </div>
+            <div id="st-reihe-w" style="position: absolute; top: 250px; left: 0; right: 0; display: flex; justify-content: center"><div id="st-reihe" class="chip mint" style="letter-spacing: 0.14em; text-transform: uppercase; font-size: 30px; padding: 12px 26px">Prophylaxen-Reihe · Folge 5</div></div>
+            <div id="st-title" style="position: absolute; top: 360px; left: 0; right: 0; text-align: center; font-weight: 900; font-size: 132px; letter-spacing: -0.02em">Kontrakturenprophylaxe</div>
+            <div id="st-duell" style="position: absolute; top: 540px; left: 0; right: 0; display: flex; justify-content: center"><div class="hl marker">Fallbeispiel-Duell</div></div>
+          </section>
+
+          <!-- ============================================================ 2 · Willkommen + rules -->
+          <section id="s-rules" class="scene">
+            <div id="r-title" style="position: absolute; top: 250px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 26px">
+              <div id="r-folge" class="chip mint" style="letter-spacing: 0.14em; text-transform: uppercase; font-size: 33px">Folge 5 · Prophylaxen-Reihe</div>
+              <div id="r-thema" style="font-weight: 900; font-size: 112px; letter-spacing: -0.02em">Kontrakturenprophylaxe</div>
+              <div id="r-duell" class="marker" style="font-size: 70px; color: var(--deep)">… und zwar als Duell</div>
+            </div>
+            <div id="r-hdr"><div class="hdr"><div class="tag "><i></i>Willkommen zurück</div><div class="h1">Fallbeispiel-Duell</div></div></div>
+            <div class="steps">
+              <div id="r1" class="glass step"><div class="n">1</div><div class="t">Drei Fälle, abwechselnd</div><div class="mini"><span class="mb">Ben</span><span class="mn">Nora</span><span class="mb">Ben</span></div></div>
+              <div id="r2" class="glass step"><div class="n">2</div><div class="t">Wer richtig löst, kriegt den Punkt</div></div>
+              <div id="r3" class="glass step boss"><div class="n">3</div><div class="t">Am Ende: der Boss-Fall</div></div>
+            </div>
+            <div id="r-stake" class="glass card" style="position: absolute; left: 150px; top: 660px; width: 1160px; padding: 30px 40px; border: 3px solid rgba(244,196,48,.8)">
+              <div class="lbl" style="color: #8A6A06">Und wer verliert …</div>
+              <div class="mid">… trägt nächste Woche die Strümpfe.</div>
+            </div>
+            <div id="r-angst" class="bub b" style="left: 1180px; top: 860px; font-size: 40px">„Ich hab keine Angst.“</div>
+          </section>
+
+          <!-- ============================================================ 3 · Die Basis (3D knee, card right) -->
+          <section id="s-basis" class="scene">
+            <div class="hdr"><div class="tag "><i></i>Kurz die Basis</div><div class="h1">Kontraktur</div></div>
+            <div id="b-card" class="glass frost card" style="position: absolute; left: 1060px; top: 250px; width: 760px; padding: 34px 40px">
+              <div class="lbl">Eine Kontraktur ist …</div>
+              <div class="big" id="b-def" style="font-size: 46px">eine Dauerverkürzung von Muskeln und Gewebe</div>
+              <div class="rows" style="margin-top: 24px; gap: 16px">
+                <div class="row" id="b-r1"><div class="dot"></div><div><div class="t">Das Gelenk lässt sich nicht mehr voll beugen oder strecken</div></div></div>
+                <div class="row" id="b-r2"><div class="dot" style="background: var(--red)"></div><div><div class="t">Im schlimmsten Fall wird es steif</div></div></div>
+              </div>
+            </div>
+            <div id="b-time" class="glass frost card" style="position: absolute; left: 1060px; top: 250px; width: 760px; padding: 34px 40px">
+              <div class="lbl">Viel schneller, als viele denken</div>
+              <div class="tline">
+                <div class="tl-bar"><div class="tl-fill" id="b-fill"></div></div>
+                <div class="tl-st" id="b-t1"><div class="d"></div><div class="k">nach 4 bis 14 Tagen</div><div class="v">Erste Veränderungen</div></div>
+                <div class="tl-st" id="b-t2"><div class="d r"></div><div class="k">nach etwa zwei Monaten</div><div class="v">Eine richtige Kontraktur</div></div>
+              </div>
+              <div id="b-allg" class="sub" style="margin-top: 22px; font-size: 30px">Wie schnell genau, hängt vom Allgemeinzustand ab.</div>
+            </div>
+            <div id="pin-muskel" class="anchor left"><div class="pin red"></div><div class="lab glass red">Muskel verkürzt</div></div>
+          </section>
+
+          <!-- ============================================================ 4 · Ursachen (2D cards) -->
+          <section id="s-urs" class="scene">
+            <div class="hdr"><div class="tag "><i></i>Kurz die Basis</div><div class="h1">Die Ursachen</div></div>
+            <div class="ucards">
+              <div id="u1" class="glass ucard"><svg class="ico big" viewBox="0 0 64 64"><path d="M30 6l-10 26h12l-6 26 20-32H34l8-20z" /></svg><div class="n">Neurogen</div><div class="t">durch Lähmungen oder Spastik</div></div>
+              <div id="u2" class="glass ucard"><svg class="ico big" viewBox="0 0 64 64"><path d="M32 6c9 12 16 20 16 30a16 16 0 0 1-32 0c0-10 7-18 16-30z" /><path class="red" d="M24 40l16-8M26 46l12-6" /></svg><div class="n">Dermatogen</div><div class="t">durch Narben, zum Beispiel nach Verbrennungen</div></div>
+              <div id="u3" class="glass ucard"><svg class="ico big" viewBox="0 0 64 64"><path d="M8 32c0-10 10-16 24-16s24 6 24 16-10 16-24 16S8 42 8 32z" /><path class="red" d="M20 32h24M24 26l-4 6 4 6M40 26l4 6-4 6" /></svg><div class="n">Myogen</div><div class="t">durch verkürzte Muskeln</div></div>
+              <div id="u4" class="glass ucard"><svg class="ico big" viewBox="0 0 64 64"><circle cx="32" cy="22" r="10" /><path d="M32 32v26M22 22h-14M42 22h14" /><path class="red" d="M26 30a8 8 0 0 0 12 0" /></svg><div class="n">Gelenk</div><div class="t">Veränderungen am Gelenk selbst</div></div>
+              <div id="u5" class="glass ucard dash"><svg class="ico big" viewBox="0 0 64 64"><circle cx="32" cy="26" r="16" /><path d="M24 34c4-3 12-3 16 0M26 22h2M36 22h2M32 42v16" /></svg><div class="n">Psychogen</div><div class="t">etwa bei Depression und Antriebslosigkeit</div><div class="s">nennen manche Lehrbücher</div></div>
+            </div>
+          </section>
+
+          <!-- ============================================================ 5 · Fall 1 · Frau S. (3D arm, cards right) -->
+          <section id="s-f1" class="scene">
+            <div id="f1-hdr"><div class="hdr"><div class="tag gold"><i></i>Fall 1 · Ben</div><div class="h1">Frau S.</div></div></div>
+            <div id="f1-akte" class="glass frost akte">
+              <div class="ak-top"><div class="lbl">Fall 1</div><div class="ak-name">Frau S.</div></div>
+              <div class="af " id="f1a1">vor zwei Wochen Schlaganfall</div>
+              <div class="af " id="f1a2">Rechtsseitige Hemiparese</div>
+              <div class="lbl" id="f1a3l" style="margin-top: 18px">Dir fällt auf</div>
+              <div class="af r" id="f1a3">Rechte Hand ständig zur Faust geballt</div>
+              <div class="af r" id="f1a4">Ellenbogen gebeugt</div>
+              <div class="ak-q" id="f1q">Welche Art Kontraktur droht – und was machst du?</div>
+            </div>
+            <div id="f1-ans" class="glass frost card ans">
+              <div class="who-chip b" id="f1-art"><span class="who b"></span>Neurogen – wegen der Lähmung</div>
+              <div class="check" id="f1c1"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Passive Bewegungsübungen</div><div class="s"><span class="jn" id="j1">Finger</span> → <span class="jn" id="j2">Handgelenk</span> → <span class="jn" id="j3">Ellenbogen</span> → <span class="jn" id="j4">Schulter</span></div></div></div>
+              <div class="check" id="f1c2"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Ganz vorsichtig, jede Bewegung etwa fünfmal</div></div></div>
+              <div class="check" id="f1c3"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Danach zurück in die Neutralstellung</div></div></div>
+              <div class="check" id="f1c4"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Hand in Schalenstellung lagern</div><div class="s">nicht in der Faust liegen lassen · Daumen gegenüber vom Zeigefinger</div></div></div>
+              <div class="check" id="f1c5"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Ist die Physiotherapie schon eingebunden?</div></div></div>
+            </div>
+            <div id="pin-faust" class="anchor left"><div class="pin red"></div><div class="lab glass red">Faust</div></div>
+            <div id="pin-j" class="anchor left"><div class="pin"></div><div class="lab glass" id="pin-j-t"><span id="pj1">Finger</span><span id="pj2">Handgelenk</span><span id="pj3">Ellenbogen</span><span id="pj4">Schulter</span></div></div>
+            <div id="pin-schale" class="anchor left"><div class="pin"></div><div class="lab glass">Schalenstellung</div></div>
+            <div id="pin-neutral" class="anchor left"><div class="pin"></div><div class="lab glass">Neutralstellung</div></div>
+          </section>
+
+          <!-- ============================================================ 6 · Fall 1 · Bonusfrage (2D steps) -->
+          <section id="s-f1b" class="scene">
+            <div class="hdr"><div class="tag gold"><i></i>Fall 1 · Bonusfrage</div><div class="h1">Welche Stufen gibt's noch?</div></div>
+            <div class="stairs">
+              <div id="sx1" class="glass sx" style="--h: 0"><div class="n">Passiv</div><div class="t">Die eine Stufe</div></div>
+              <div id="sx2" class="glass sx" style="--h: 1"><div class="n">Aktiv-assistiv</div><div class="t">wenn ich nur unterstütze</div></div>
+              <div id="sx3" class="glass sx" style="--h: 2"><div class="n">Aktiv</div><div class="t">wenn sie's allein schafft</div></div>
+              <div id="sx4" class="glass sx" style="--h: 3"><div class="n">Resistiv</div><div class="t">gegen einen Widerstand</div></div>
+            </div>
+            <div id="sx-res" class="glass card" style="position: absolute; left: 120px; top: 860px; padding: 20px 32px; border: 3px solid var(--mint)"><div class="mid" style="font-size: 36px">Welche Stufe passt, hängt von ihren Ressourcen ab.</div></div>
+            <div id="sx-ok" class="verdict ok" style="left: 1250px; top: 150px">Sauber ✓</div>
+          </section>
+
+          <!-- ============================================================ 7 · Fall 2 · Herr B. (3D bed) -->
+          <section id="s-f2" class="scene">
+            <div id="f2-hdr"><div class="hdr"><div class="tag "><i></i>Fall 2 · Nora</div><div class="h1">Herr B.</div></div></div>
+            <div id="f2-akte" class="glass frost akte">
+              <div class="ak-top"><div class="lbl">Fall 2</div><div class="ak-name">Herr B.</div></div>
+              <div class="af " id="f2a1">bettlägerig, liegt seit Tagen auf dem Rücken</div>
+              <div class="af r" id="f2a2">Die schwere Bettdecke drückt auf seine Füße</div>
+              <div class="af r" id="f2a3">Die Füße hängen nach unten weg</div>
+              <div class="af r" id="f2a4">Er kann sie kaum noch Richtung Schienbein ziehen</div>
+              <div class="who-chip n" id="f2-kenn" style="margin-top: 20px"><span class="who n"></span>„Den kenn ich.“</div>
+            </div>
+            <div id="f2-ans" class="glass frost card ans">
+              <div class="badge" id="f2-spitz">Drohender Spitzfuß</div>
+              <div class="sub" id="f2-sonder" style="margin: 8px 0 10px; font-size: 28px">eine Sonderform der Beugekontraktur</div>
+              <div class="nrow" id="f2n1"><div class="n">1</div><div><div class="t">Ein Bettbogen</div><div class="s">damit die Decke nicht mehr auf den Füßen liegt</div></div></div>
+              <div class="nrow" id="f2n2"><div class="n">2</div><div><div class="t">Füße im 90-Grad-Winkel lagern</div><div class="s">mit einer gepolsterten Fußstütze</div></div></div>
+              <div class="nrow" id="f2n3"><div class="n">3</div><div><div class="t">Übungen am Sprunggelenk</div><div class="s">wenn er kann: selbst die Zehen heranziehen</div></div></div>
+            </div>
+            <div id="f2-haken" class="glass frost card ans">
+              <div class="who-chip b"><span class="who b"></span>„Ist da nicht ein Haken dran?“</div>
+              <div class="alarm" id="f2-wid" style="margin-top: 22px"><i>!</i>Ein dauerhafter Widerstand am Fußende kann die Durchblutung stören</div>
+              <div style="display: flex; align-items: center; gap: 18px; margin-top: 20px"><div class="badge" id="f2-deku" style="font-size: 40px">Dekubitus</div><div class="chip mint" id="f2-f1" style="font-size: 28px; padding: 10px 22px">Folge eins lässt grüßen</div></div>
+              <div style="margin-top: 14px"><div class="check" id="f2c"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Regelmäßig die Haut an den Fersen kontrollieren</div></div></div></div>
+            </div>
+            <div id="pin-decke" class="anchor left"><div class="pin red"></div><div class="lab glass red">schwere Bettdecke</div></div>
+            <div id="pin-spitz" class="anchor left"><div class="pin red"></div><div class="lab glass red">Spitzfuß</div></div>
+            <div id="pin-bogen" class="anchor"><div class="pin"></div><div class="lab glass">Bettbogen</div></div>
+            <div id="pin-stuetze" class="anchor left"><div class="pin"></div><div class="lab glass">Fußstütze</div></div>
+            <div id="pin-ferse" class="anchor below"><div class="pin red"></div><div class="lab glass red">Fersen</div></div>
+          </section>
+
+          <!-- ============================================================ 8 · Fall 3 · Frau L. (3D hip) -->
+          <section id="s-f3" class="scene">
+            <div class="hdr"><div class="tag gold"><i></i>Fall 3 · Ben</div><div class="h1">Frau L.</div></div>
+            <div id="f3-akte" class="glass frost akte">
+              <div class="ak-top"><div class="lbl">Fall 3</div><div class="ak-name">Frau L.</div></div>
+              <div class="af " id="f3a1">gestern eine Hüft-OP</div>
+              <div class="af r" id="f3a2">Sie hat Schmerzen</div>
+              <div class="af r" id="f3a3">liegt ganz verkrampft in Schonhaltung</div>
+              <div class="ak-q" id="f3q">Du willst ihr helfen. Welche Übungen machst du mit ihr?</div>
+            </div>
+            <div id="f3-ben" class="who-chip b big" style="position: absolute; left: 1060px; top: 860px"><span class="who b"></span>Bewegungsübungen an der Hüfte: Bein abspreizen, leicht drehen …</div>
+          </section>
+
+          <!-- ============================================================ 9 · STOPP -->
+          <section id="s-stopp" class="scene stopp">
+            <div id="sp-t" class="sp-t">STOPP, STOPP, STOPP!</div>
+          </section>
+
+          <!-- ============================================================ 10 · Fall 3 · the trap (3D hip luxation) -->
+          <section id="s-f3hip" class="scene">
+            <div class="hdr"><div class="tag red"><i></i>Direkt nach einer Hüft-OP</div><div class="h1">Keine Bewegungsübungen an der Hüfte</div></div>
+            <div id="f3-lux" class="glass frost card" style="position: absolute; left: 1100px; top: 380px; width: 700px; padding: 30px 38px">
+              <div class="lbl" style="color: #A3241B">Das Gelenk könnte …</div>
+              <div class="big" style="font-size: 50px">luxieren,</div>
+              <div class="marker" style="font-size: 54px; color: var(--deep)">also rausspringen</div>
+            </div>
+            <div class="stamp" id="f3-falle" style="left: 1180px; top: 760px">FALLE!</div>
+            <div id="pin-kopf" class="anchor left"><div class="pin red"></div><div class="lab glass red">Hüfte</div></div>
+          </section>
+
+          <!-- ============================================================ 11 · Fall 3 · stattdessen (2D) -->
+          <section id="s-f3b" class="scene">
+            <div class="hdr"><div class="tag "><i></i>Fall 3 · Die Rettung</div><div class="h1">Was geht stattdessen?</div></div>
+            <div class="glass card" style="position: absolute; left: 120px; top: 290px; width: 1180px; padding: 22px 40px">
+              <div class="check" id="f3c1"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Schmerzen ernst nehmen und dem Arzt melden</div><div class="s">weil Schmerzen die Schonhaltung fördern</div></div></div>
+              <div class="check" id="f3c2"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Am besten Schmerzmittel, die nicht stark sedieren</div><div class="s">sonst bewegt sie sich noch weniger</div></div></div>
+              <div class="check" id="f3c3"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Übungen an Füßen, Händen und Armen</div></div></div>
+              <div class="check" id="f3c4"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Was an der Hüfte erlaubt ist, legt die Physiotherapie fest</div></div></div>
+            </div>
+            <div id="f3-res" class="glass card" style="position: absolute; left: 1360px; top: 330px; width: 440px; padding: 30px 34px; text-align: center">
+              <div class="marker" style="font-size: 52px; color: var(--deep); line-height: 1.1">Gute Rettung …</div>
+              <div class="mid" style="margin-top: 12px">… aber der Punkt geht an Nora.</div>
+            </div>
+            <div id="f3-naeher" class="bub b" style="left: 1360px; top: 700px; font-size: 38px">„Die Strümpfe kommen näher.“</div>
+          </section>
+
+          <!-- ============================================================ 12 · Boss-Fall · Herr M. (3D bed) -->
+          <section id="s-boss" class="scene">
+            <div id="bo-hdr"><div class="hdr"><div class="tag gold"><i></i>Boss-Fall · Herr M.</div><div class="h1">78, depressiv und antriebslos</div></div></div>
+            <div id="bo-banner"><div class="bb">BOSS-FALL</div><div class="bs">Der zählt doppelt · wir antworten abwechselnd</div></div>
+            <div id="bo-akte" class="glass frost akte">
+              <div class="ak-top"><div class="lbl">Boss-Fall</div><div class="ak-name">Herr M., 78</div></div>
+              <div class="af " id="bma1">depressiv und antriebslos</div>
+              <div class="af " id="bma2">seit zehn Tagen fast nur im Bett</div>
+              <div class="af r" id="bma3">auf einer superweichen Matratze</div>
+              <div class="af r" id="bma4">dicke Rolle unter den Kniekehlen</div>
+              <div class="af r" id="bma5">Knie dauerhaft angewinkelt</div>
+              <div class="ak-q" id="bmq">Findet alle Risiken und alle Fehler.</div>
+            </div>
+            <div id="bo-risk" class="glass frost card ans">
+              <div class="lbl">Risiken und Fehler</div>
+              <div class="rk" id="rk1"><span class="who b"></span><div><div class="t">Immobilität</div><div class="s">seit zehn Tagen: erste Veränderungen können schon da sein</div></div></div>
+              <div class="rk" id="rk2"><span class="who n"></span><div><div class="t">Die Psyche</div><div class="s">Depression und Antriebslosigkeit: er bewegt sich nicht von selbst</div></div></div>
+              <div class="rk" id="rk3"><span class="who b"></span><div><div class="t">Die Rolle unter den Knien</div><div class="s">fördert eine Beugekontraktur · Knie möglichst gestreckt</div></div></div>
+              <div class="rk" id="rk4"><span class="who n"></span><div><div class="t">Die superweiche Matratze</div><div class="s">keine Superweichlagerung, sonst sinkt er ein</div></div></div>
+            </div>
+            <div id="pin-rolle" class="anchor"><div class="pin red"></div><div class="lab glass red">Rolle</div></div>
+            <div id="pin-matr" class="anchor left"><div class="pin red"></div><div class="lab glass red">superweiche Matratze</div></div>
+          </section>
+
+          <!-- ============================================================ 13 · Boss-Fall · Maßnahmen (2D) -->
+          <section id="s-bossm" class="scene">
+            <div class="hdr"><div class="tag gold"><i></i>Boss-Fall · Maßnahmen</div><div class="h1">Die Maßnahmen</div></div>
+            <div class="mcol">
+              <div class="glass mk" id="mk1"><span class="who b"></span><div><div class="t">Mobilisation</div><div class="s">mindestens einmal pro Schicht ein Wechsel zwischen Stehen und Liegen</div></div></div>
+              <div class="glass mk" id="mk2"><span class="who n"></span><div><div class="t">Übungen in den Alltag einbauen</div><div class="s">er trocknet sich Schultern und Beine selbst ab: dauert länger, aber er streckt sich dabei</div></div></div>
+              <div class="glass mk" id="mk3"><span class="who b"></span><div><div class="t">Wie beim Haarekämmen</div><div class="s">mit Hilfe selbst kämmen</div></div></div>
+              <div class="glass mk" id="mk4"><span class="who b"></span><div><div class="t">Bei jeder Übung</div><div class="s">nach Schmerzen fragen · vorher erklären · alles dokumentieren</div></div></div>
+            </div>
+            <div id="kamm" class="glass card">
+              <svg viewBox="0 0 520 560">
+                <path class="limb" d="M120 520 L120 380 L250 300 L330 170" />
+                <circle class="trunk" cx="120" cy="300" r="0" />
+                <path class="hair" d="M330 120 q40 -70 110 -40" />
+                <circle class="jt" id="kj4" cx="120" cy="380" r="22" />
+                <circle class="jt" id="kj3" cx="250" cy="300" r="22" />
+                <circle class="jt" id="kj2" cx="330" cy="170" r="20" />
+                <circle class="jt" id="kj1" cx="372" cy="118" r="18" />
+              </svg>
+              <div class="kl" id="kl1" style="left: 380px; top: 40px">Finger</div>
+              <div class="kl" id="kl2" style="left: 360px; top: 190px">Hand</div>
+              <div class="kl" id="kl3" style="left: 270px; top: 330px">Ellenbogen</div>
+              <div class="kl" id="kl4" style="left: 150px; top: 410px">Schulter</div>
+            </div>
+            <div id="bm-mot" class="glass card" style="position: absolute; left: 120px; top: 900px; padding: 16px 28px; border: 3px solid var(--mint)"><div class="mid" style="font-size: 32px">Genau das zählt, gerade weil er motiviert werden muss.</div></div>
+          </section>
+
+          <!-- ============================================================ 14 · result: 4 : 3 -->
+          <section id="s-win" class="scene">
+            <div id="w-zus" class="glass card" style="position: absolute; left: 0; right: 0; margin: 0 auto; top: 250px; width: 1000px; padding: 26px 40px; text-align: center">
+              <div class="lbl">Boss-Fall: zusammen gelöst</div>
+              <div class="big">Doppelter Punkt für beide</div>
+            </div>
+            <div id="w-rev" class="marker" style="position: absolute; left: 0; right: 0; top: 470px; text-align: center; font-size: 120px; color: var(--deep)">Revanche geglückt!</div>
+            <div id="w-sock" class="glass card" style="position: absolute; left: 0; right: 0; margin: 0 auto; top: 660px; width: 900px; padding: 24px 36px; display: flex; align-items: center; gap: 26px">
+              <svg class="sock" viewBox="0 0 80 120"><path d="M22 6h30v62c0 8 4 12 14 18 10 6 10 26-6 28H34c-12 0-18-8-18-20V6z" /><path class="band" d="M22 16h30" /></svg>
+              <div class="mid">Nächste Woche, Ben: deine Strümpfe.</div>
+            </div>
+            <div id="w-klappe" class="bub b" style="left: 150px; top: 880px; font-size: 34px">„Ich hätte bei der Hüfte einfach die Klappe halten sollen.“</div>
+          </section>
+
+          <!-- ============================================================ 15 · Zusammenfassung -->
+          <section id="s-sum" class="scene">
+            <div class="hdr"><div class="tag "><i></i>Zusammenfassung</div><div class="h1">Oberstes Gebot: Bewegung</div></div>
+            <div id="zs1" class="glass card scol" style="left: 120px">
+              <div class="lbl">Bewegung</div>
+              <div class="rows"><div class="row" id="z11"><div class="dot"></div><div><div class="t">Aktiv, wo es geht</div></div></div><div class="row" id="z12"><div class="dot"></div><div><div class="t">Passiv, wo es sein muss</div></div></div><div class="row" id="z13"><div class="dot"></div><div><div class="t">Jede Bewegung etwa fünfmal</div></div></div><div class="row" id="z14"><div class="dot"></div><div><div class="t">Immer zurück in die Neutralstellung</div></div></div><div class="row" id="z15"><div class="dot"></div><div><div class="t">Immer nach Schmerzen fragen</div></div></div></div>
+            </div>
+            <div id="zs2" class="glass card scol" style="left: 690px">
+              <div class="lbl">Richtig lagern</div>
+              <div class="rows"><div class="row" id="z21"><div class="dot"></div><div><div class="t">Gelenke möglichst in Neutral-Null-Stellung</div></div></div><div class="row" id="z22"><div class="dot" style="background: var(--red)"></div><div><div class="t">Keine Rolle unter den Knien</div></div></div><div class="row" id="z23"><div class="dot" style="background: var(--red)"></div><div><div class="t">Keine Superweichlagerung</div></div></div><div class="row" id="z24"><div class="dot"></div><div><div class="t">Bei Spitzfußgefahr ein Bettbogen</div></div></div></div>
+            </div>
+            <div id="zs3" class="glass card scol" style="left: 1260px">
+              <div class="lbl">Nach einer Hüft-OP</div>
+              <div class="rows"><div class="row" id="z31"><div class="dot" style="background: var(--red)"></div><div><div class="t">Finger weg von Hüftübungen</div></div></div><div class="row" id="z32"><div class="dot"></div><div><div class="t">bis die Physio sagt, was erlaubt ist</div></div></div></div>
+            </div>
+          </section>
+
+          <!-- ============================================================ outro -->
+          <section id="s-outro" class="scene">
+            <div id="o-brand" style="position: absolute; top: 80px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 22px">
+              <img src="assets/brand/mark-black.png" alt="" style="width: 150px; height: auto; display: block" />
+              <div class="wordmark" style="font-size: 84px">PFLEGE-<span class="wg">WG</span></div>
+            </div>
+            <div style="position: absolute; top: 730px; left: 0; right: 0; display: flex; justify-content: center; gap: 30px">
+              <div id="o-abo" class="chip ink" style="font-size: 40px; padding: 20px 40px">Abonniert uns gern</div>
+              <div id="o-kom" class="chip" style="font-size: 40px; padding: 20px 40px; background: rgba(255, 255, 255, 0.85); color: var(--ink)">Schreibt's in die Kommentare</div>
+            </div>
+            <div id="o-bye" class="marker" style="position: absolute; left: 0; right: 0; top: 615px; text-align: center; font-size: 60px; color: var(--ink)">Bis zum nächsten Mal bei Pflege-WG</div>
+          </section>
+        </div>
+
+        <!-- persistent duel UI: scoreboard (Ben : Nora) -->
+        <div id="scorebox">
+          <div id="score" class="glass frost">
+            <div class="glow" id="score-glow"></div>
+            <div class="who-s b"><i></i>Ben</div>
+            <div class="nums">
+              <div class="num b" id="nb"><span>0</span><span>1</span><span>3</span></div>
+              <div class="colon">:</div>
+              <div class="num n" id="nn"><span>0</span><span>1</span><span>2</span><span>4</span></div>
+            </div>
+            <div class="who-s n">Nora<i></i></div>
+          </div>
+          <div class="plus b" id="pb1">+1</div>
+          <div class="plus n" id="pn1">+1</div>
+          <div class="plus n" id="pn2">+1</div>
+          <div class="plus b" id="pb2">+2</div>
+          <div class="plus n" id="pn3">+2</div>
+        </div>
+
+        <!-- countdown overlays (5 s ticking clock in the audio, timing.json countdowns) -->
+        <div class="cd" id="cd1"><div class="cd-scrim"></div><div class="cd-ring"><svg viewBox="0 0 300 300"><circle class="bgc" cx="150" cy="150" r="128" /><circle class="fg" id="cd1-fg" cx="150" cy="150" r="128" /></svg><svg class="cd-clock" viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" /><path d="M32 22v12l8 6M26 6h12M32 6v6" /></svg></div><div class="cd-q">Welche Art Kontraktur droht – und was machst du?</div></div><div class="cd" id="cd2"><div class="cd-scrim"></div><div class="cd-ring"><svg viewBox="0 0 300 300"><circle class="bgc" cx="150" cy="150" r="128" /><circle class="fg" id="cd2-fg" cx="150" cy="150" r="128" /></svg><svg class="cd-clock" viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" /><path d="M32 22v12l8 6M26 6h12M32 6v6" /></svg></div><div class="cd-q">Herr B.: Die Füße hängen nach unten weg.</div></div><div class="cd" id="cd3"><div class="cd-scrim"></div><div class="cd-ring"><svg viewBox="0 0 300 300"><circle class="bgc" cx="150" cy="150" r="128" /><circle class="fg" id="cd3-fg" cx="150" cy="150" r="128" /></svg><svg class="cd-clock" viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" /><path d="M32 22v12l8 6M26 6h12M32 6v6" /></svg></div><div class="cd-q">Welche Übungen machst du mit ihr?</div></div><div class="cd" id="cd4"><div class="cd-scrim"></div><div class="cd-ring"><svg viewBox="0 0 300 300"><circle class="bgc" cx="150" cy="150" r="128" /><circle class="fg" id="cd4-fg" cx="150" cy="150" r="128" /></svg><svg class="cd-clock" viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" /><path d="M32 22v12l8 6M26 6h12M32 6v6" /></svg></div><div class="cd-q">Findet alle Risiken und alle Fehler.</div></div>
+
+        <div id="wm">
+          <img src="assets/brand/mark-black-small.png" alt="" />
+          <div class="wordmark" style="font-size: 30px">PFLEGE-<span class="wg" style="color: var(--green)">WG</span></div>
+        </div>
+
+        <div id="dip" class="layer" style="background: var(--cream); opacity: 0"></div>
+      </div>
+      </div>
+
+      <audio id="voice" src="assets/audio/kontrakturenprophylaxe-video.mp3" data-start="0" data-duration="515.01" data-track-index="4" data-volume="1"></audio>
+    </div>
+
+    <script type="importmap">
+      { "imports": { "three": "./assets/vendor/three.module.js" } }
+    </script>
+    <script type="module" src="assets/js/world3d.js"></script>
+    <script src="assets/js/orbs.js"></script>
+    <script src="assets/js/pwg-timeline.js"></script>
+    <script src="assets/js/timeline.js"></script>
+    <script>
+      window.__timelines["main"] = window.__pwgTimeline;
+    </script>
+  </body>
+</html>

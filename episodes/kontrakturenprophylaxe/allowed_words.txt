@@ -1,0 +1,2 @@
+# Kontrakturenprophylaxe — on-screen words reviewed against the script/SRT and accepted.
+gerade   # script: "gerade weil er motiviert werden muss" — the STT wrote "grade"

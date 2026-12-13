@@ -1,0 +1,15 @@
+{
+ "_doc": "Video-only sound effects (scripts/build_sfx_mix.py). [sfx, at, gain_db]. The countdown ticks are already in the episode mix. FALLE stamp: thump at 0 s (stamp lands 0.6+0.32 s after f3_falle).",
+ "master": "assets/audio/kontrakturenprophylaxe.mp3",
+ "events": [
+  ["title-hit", 20.0, 0],
+  ["whoosh", "bereit+0.4", -10],
+  ["mythos-stamp", "f1_sauber+0.32", -13], ["point-ding", "p_1_0+0.15", 4],
+  ["whoosh", "f2", -10], ["point-ding", "p_1_1+0.15", 4],
+  ["whoosh", "f3", -10], ["title-hit", "stopp+0.15", -4],
+  ["mythos-stamp", "f3_falle+0.92", -11], ["point-ding", "p_2_1+0.15", 4],
+  ["title-hit", "boss+0.4", -2],
+  ["point-ding", "p_4_3+0.15", 4], ["point-ding", "p_4_3+0.45", 2],
+  ["title-hit", "revanche", -4]
+ ]
+}

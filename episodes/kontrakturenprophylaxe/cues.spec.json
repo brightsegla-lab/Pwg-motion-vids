@@ -1,0 +1,666 @@
+{
+ "_doc": "Named sync points [phrase as spoken, search from s]. Kontrakturenprophylaxe — Fallbeispiel-Duell (Folge 5). Video mix (cold open).",
+ "lead": 0.2,
+ "cues": {
+  "c_struempfe": [
+   "Die Strümpfe stehen",
+   0
+  ],
+  "c_wette": [
+   "Wette ist Wette",
+   2.5
+  ],
+  "c_woche": [
+   "Eine ganze Woche",
+   5.5
+  ],
+  "c_warm": [
+   "Warm Sehr warm",
+   9.5
+  ],
+  "c_revanche": [
+   "Aber heute hol",
+   10.5
+  ],
+  "c_gespannt": [
+   "Oh da bin",
+   13.5
+  ],
+  "willkommen": [
+   "Willkommen zurück",
+   19.5
+  ],
+  "folge": [
+   "Folge fünf",
+   22.5
+  ],
+  "title": [
+   "Kontrakturenprophylaxe",
+   24.5
+  ],
+  "duell": [
+   "Und zwar als Duell",
+   26.5
+  ],
+  "fbd": [
+   "Fallbeispiel-Duell",
+   29.5
+  ],
+  "r_drei": [
+   "Drei Fälle",
+   30.5
+  ],
+  "r_punkt": [
+   "Wer richtig löst",
+   32.5
+  ],
+  "r_boss": [
+   "Und am Ende",
+   35.5
+  ],
+  "verliert": [
+   "Und wer verliert",
+   38.5
+  ],
+  "angst": [
+   "Ich hab keine Angst",
+   41.5
+  ],
+  "basis": [
+   "Kurz die Basis",
+   43.5
+  ],
+  "b_dauer": [
+   "eine Dauerverkürzung",
+   46.5
+  ],
+  "b_beugen": [
+   "nicht mehr voll",
+   49.5
+  ],
+  "b_steif": [
+   "im schlimmsten Fall",
+   52.5
+  ],
+  "b_schnell": [
+   "Und das geht schneller",
+   56.5
+  ],
+  "b_vier": [
+   "Erste Veränderungen",
+   59.5
+  ],
+  "b_monate": [
+   "Eine richtige Kontraktur",
+   63.5
+  ],
+  "b_allg": [
+   "Wie schnell genau",
+   67.5
+  ],
+  "urs": [
+   "Und die Ursachen",
+   70.5
+  ],
+  "u_neuro": [
+   "Neurogen also",
+   78.5
+  ],
+  "u_derma": [
+   "Dermatogen durch",
+   82.5
+  ],
+  "u_myo": [
+   "Myogen durch",
+   86.5
+  ],
+  "u_gelenk": [
+   "Dazu kommen",
+   89.5
+  ],
+  "u_psycho": [
+   "manche Lehrbücher",
+   91.5
+  ],
+  "bereit": [
+   "Okay Ich bin bereit",
+   97.5
+  ],
+  "f1": [
+   "Frau S",
+   100.5
+  ],
+  "f1_hemi": [
+   "Rechtsseitige",
+   103.5
+  ],
+  "f1_faust": [
+   "Ihre rechte Hand",
+   106.5
+  ],
+  "f1_ell": [
+   "der Ellenbogen ist",
+   109.5
+  ],
+  "f1_frage": [
+   "Welche Art Kontraktur",
+   111.5
+  ],
+  "f1_a": [
+   "Neurogen wegen",
+   122.5
+  ],
+  "f1_passiv": [
+   "Ich mache passive",
+   124.5
+  ],
+  "f1_finger": [
+   "Finger Handgelenk",
+   126.5
+  ],
+  "f1_vors": [
+   "Ganz vorsichtig",
+   130.5
+  ],
+  "f1_fuenf": [
+   "jede Bewegung etwa",
+   131.5
+  ],
+  "f1_neutral": [
+   "zurück in die",
+   133.5
+  ],
+  "f1_lager": [
+   "Und bei der Lagerung",
+   137.5
+  ],
+  "f1_hand": [
+   "Die Hand nicht",
+   139.5
+  ],
+  "f1_schale": [
+   "Schalenstellung",
+   141.5
+  ],
+  "f1_daumen": [
+   "der Daumen",
+   143.5
+  ],
+  "f1_physio": [
+   "Und ich frag",
+   145.5
+  ],
+  "f1_bonus": [
+   "Bonusfrage",
+   149.5
+  ],
+  "f1_stufe": [
+   "Passiv ist",
+   151.0
+  ],
+  "f1_aa": [
+   "Aktiv assistiv",
+   153.5
+  ],
+  "f1_aktiv": [
+   "Aktiv wenn sie's",
+   156.5
+  ],
+  "f1_resist": [
+   "Und resistiv",
+   158.5
+  ],
+  "f1_sauber": [
+   "Sauber",
+   162.5
+  ],
+  "f1_res": [
+   "hängt von ihren",
+   163.5
+  ],
+  "p_1_0": [
+   "Eins zu null",
+   166.5
+  ],
+  "f2": [
+   "Fall zwei",
+   168.5
+  ],
+  "f2_bett": [
+   "bettlägerig",
+   170.5
+  ],
+  "f2_ruecken": [
+   "liegt seit Tagen",
+   171.5
+  ],
+  "f2_decke": [
+   "Die schwere Bettdecke",
+   174.5
+  ],
+  "f2_haengen": [
+   "die Füße hängen",
+   177.5
+  ],
+  "f2_schien": [
+   "Er kann sie",
+   179.5
+  ],
+  "f2_kenn": [
+   "Den kenn ich",
+   182.5
+  ],
+  "f2_spitz": [
+   "Das ist ein drohender",
+   189.5
+  ],
+  "f2_sonder": [
+   "eine Sonderform",
+   192.5
+  ],
+  "f2_bogen": [
+   "Erstens",
+   195.5
+  ],
+  "f2_90": [
+   "Zweitens",
+   199.5
+  ],
+  "f2_stuetze": [
+   "mit einer gepolsterten",
+   202.5
+  ],
+  "f2_sprung": [
+   "Drittens",
+   205.5
+  ],
+  "f2_zehen": [
+   "und wenn er kann",
+   208.5
+  ],
+  "f2_haken": [
+   "Moment die Fußstütze",
+   213.5
+  ],
+  "f2_wider": [
+   "Ein dauerhafter Widerstand",
+   217.5
+  ],
+  "f2_durch": [
+   "die Durchblutung",
+   219.5
+  ],
+  "f2_deku": [
+   "Dekubitus",
+   224.5
+  ],
+  "f2_folge1": [
+   "Folge eins",
+   225.5
+  ],
+  "f2_ferse": [
+   "Also regelmäßig",
+   228.5
+  ],
+  "p_1_1": [
+   "Eins zu eins",
+   231.5
+  ],
+  "f3": [
+   "Gut Fall drei",
+   234.5
+  ],
+  "f3_frau": [
+   "Frau L",
+   237.5
+  ],
+  "f3_op": [
+   "gestern eine",
+   238.5
+  ],
+  "f3_schmerz": [
+   "Sie hat Schmerzen",
+   240.5
+  ],
+  "f3_schon": [
+   "liegt ganz verkrampft",
+   242.5
+  ],
+  "f3_frage": [
+   "Welche Übungen",
+   245.5
+  ],
+  "f3_ben": [
+   "Okay Schonhaltung",
+   253.5
+  ],
+  "f3_huefte": [
+   "Ich mache Bewegungsübungen",
+   256.5
+  ],
+  "f3_spreiz": [
+   "Bein abspreizen",
+   259.5
+  ],
+  "stopp": [
+   "Stopp stopp",
+   263.0
+  ],
+  "f3_keine": [
+   "Direkt nach einer",
+   265.5
+  ],
+  "f3_lux": [
+   "Das Gelenk könnte",
+   269.5
+  ],
+  "f3_raus": [
+   "also rausspringen",
+   271.5
+  ],
+  "f3_falle": [
+   "Nein das war",
+   274.0
+  ],
+  "f3_statt": [
+   "Was geht stattdessen",
+   277.5
+  ],
+  "f3_m1": [
+   "Schmerzen ernst nehmen",
+   280.0
+  ],
+  "f3_m1b": [
+   "weil Schmerzen",
+   282.5
+  ],
+  "f3_m2": [
+   "Am besten Schmerzmittel",
+   284.5
+  ],
+  "f3_m3": [
+   "Und Übungen an Füßen",
+   290.5
+  ],
+  "f3_m4": [
+   "Was an der Hüfte",
+   293.5
+  ],
+  "f3_rettung": [
+   "Gute Rettung",
+   298.0
+  ],
+  "p_2_1": [
+   "Zwei zu eins",
+   300.5
+  ],
+  "f3_naeher": [
+   "Die Strümpfe kommen",
+   302.5
+  ],
+  "boss": [
+   "Und jetzt der Boss-Fall",
+   304.5
+  ],
+  "boss_dop": [
+   "Der zählt doppelt",
+   306.5
+  ],
+  "boss_los": [
+   "Los",
+   311.5
+  ],
+  "boss_m": [
+   "Herr M",
+   312.5
+  ],
+  "bm_dep": [
+   "depressiv und",
+   313.5
+  ],
+  "bm_zehn": [
+   "Er liegt seit zehn",
+   317.5
+  ],
+  "bm_matr": [
+   "auf einer super",
+   320.5
+  ],
+  "bm_rolle": [
+   "Damit es bequem",
+   323.5
+  ],
+  "bm_knie": [
+   "die Knie sind",
+   327.5
+  ],
+  "bm_frage": [
+   "Findet alle",
+   328.5
+  ],
+  "br_immo": [
+   "Ich fang an",
+   336.0
+  ],
+  "br_seit": [
+   "Seit zehn Tagen",
+   338.5
+  ],
+  "br_psy": [
+   "Die Psyche",
+   343.5
+  ],
+  "br_selbst": [
+   "Er bewegt sich",
+   346.5
+  ],
+  "br_rolle": [
+   "Die Rolle unter",
+   349.5
+  ],
+  "br_beuge": [
+   "das fördert",
+   353.5
+  ],
+  "br_gestreckt": [
+   "Die Knie sollen",
+   355.5
+  ],
+  "br_matr": [
+   "Und die super",
+   359.5
+  ],
+  "br_sink": [
+   "sonst sinkt",
+   362.5
+  ],
+  "bm_mob": [
+   "Maßnahme Mobilisation",
+   367.5
+  ],
+  "bm_schicht": [
+   "Mindestens einmal",
+   369.5
+  ],
+  "bm_alltag": [
+   "Und Übungen in den Alltag",
+   375.0
+  ],
+  "bm_trock": [
+   "Er trocknet",
+   377.5
+  ],
+  "bm_streckt": [
+   "aber er streckt",
+   381.5
+  ],
+  "bm_haare": [
+   "Wie beim Haarekämmen",
+   385.0
+  ],
+  "bm_finger": [
+   "bewegt er Finger",
+   388.5
+  ],
+  "thieme": [
+   "Du hast Thieme",
+   394.0
+  ],
+  "bm_letzt": [
+   "Letzter Punkt",
+   397.5
+  ],
+  "bm_schmerz": [
+   "Ich frag ihn",
+   398.5
+  ],
+  "bm_erkl": [
+   "erkläre ihm",
+   400.5
+  ],
+  "bm_doku": [
+   "und dokumentiere",
+   402.5
+  ],
+  "bm_motiv": [
+   "Genau das zählt",
+   406.0
+  ],
+  "bm_zusammen": [
+   "den Bossfall",
+   409.5
+  ],
+  "doppelt": [
+   "Also doppelter Punkt",
+   414.5
+  ],
+  "p_4_3": [
+   "vier zu drei",
+   416.5
+  ],
+  "fuer_mich": [
+   "Für mich",
+   419.5
+  ],
+  "revanche": [
+   "Revanche geglückt",
+   422.5
+  ],
+  "deine": [
+   "Nächste Woche Ben",
+   424.5
+  ],
+  "klappe": [
+   "Ich hätte bei",
+   427.5
+  ],
+  "summary": [
+   "Fassen wir zusammen",
+   431.0
+  ],
+  "s_gebot": [
+   "Oberstes Gebot",
+   432.5
+  ],
+  "s_aktiv": [
+   "Aktiv wo es geht",
+   436.5
+  ],
+  "s_passiv": [
+   "Passiv wo es",
+   438.5
+  ],
+  "s_fuenf": [
+   "Jede Bewegung",
+   440.5
+  ],
+  "s_neutral": [
+   "immer zurück",
+   442.5
+  ],
+  "s_schmerz": [
+   "und immer nach",
+   444.5
+  ],
+  "s_lager": [
+   "Richtig lagern",
+   447.5
+  ],
+  "s_nn": [
+   "Gelenke möglichst",
+   448.5
+  ],
+  "s_rolle": [
+   "keine Rolle",
+   451.5
+  ],
+  "s_weich": [
+   "keine Superweichlagerung",
+   453.5
+  ],
+  "s_bogen": [
+   "Bei Spitzfußgefahr",
+   455.5
+  ],
+  "s_hop": [
+   "Und nach einer Hüft-OP",
+   458.5
+  ],
+  "s_finger": [
+   "Finger weg",
+   460.5
+  ],
+  "s_physio": [
+   "bis die Physio",
+   461.5
+  ],
+  "outro": [
+   "So das war's",
+   464.5
+  ],
+  "abo": [
+   "dann abonniert",
+   475.5
+  ],
+  "kommentare": [
+   "dann schreibt's",
+   488.5
+  ],
+  "bis": [
+   "Bis zum nächsten",
+   497.5
+  ],
+  "f1_hg": [
+   "Handgelenk",
+   128.5
+  ],
+  "f1_eb": [
+   "Ellenbogen Schulter",
+   129
+  ],
+  "f1_sch": [
+   "Schulter Ganz",
+   129
+  ],
+  "bm_hand": [
+   "Hand Ellenbogen",
+   392
+  ],
+  "bm_eb": [
+   "Ellenbogen und Schulter",
+   392.5
+  ],
+  "bm_sch": [
+   "Schulter Du",
+   393
+  ],
+  "f3_falle2": [
+   "Das war die Falle Was",
+   278
+  ],
+  "f2_unten": [
+   "die Füße hängen",
+   179
+  ]
+ }
+}
