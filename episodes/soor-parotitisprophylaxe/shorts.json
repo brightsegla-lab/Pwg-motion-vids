@@ -1,0 +1,313 @@
+{
+ "_doc": "Vertical Shorts (scripts/make_shorts.py): Soor (Befund), Parotitis (+ Bande), Motiv, Die Falle, Prophylaxe, Zitronentee. crop = [x, y, w, h] in the 1920×1080 frame; panels top to bottom: scene header, 3D / board, card, orbs. Cut points on word boundaries (words.json).",
+ "source": "release/soor-parotitisprophylaxe-final-1080p.mp4",
+ "background": "0xF3EEE5",
+ "shorts": [
+  {
+   "id": "1-weisse-belaege-soor",
+   "segments": [
+    {
+     "start": 74.85,
+     "end": 112.1,
+     "panels": [
+      {
+       "crop": [
+        100,
+        80,
+        1100,
+        150
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        0,
+        240,
+        1060,
+        800
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1060,
+        210,
+        780,
+        690
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2-geschwollene-wange-parotitis",
+   "segments": [
+    {
+     "start": 117.3,
+     "end": 141.1,
+     "panels": [
+      {
+       "crop": [
+        100,
+        80,
+        1420,
+        150
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        0,
+        240,
+        1060,
+        800
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1060,
+        240,
+        780,
+        620
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    },
+    {
+     "start": 141.1,
+     "end": 145.4,
+     "panels": [
+      {
+       "crop": [
+        80,
+        110,
+        1800,
+        800
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3-motiv-fuenf-gruende",
+   "segments": [
+    {
+     "start": 146.3,
+     "end": 205.5,
+     "panels": [
+      {
+       "crop": [
+        100,
+        80,
+        1100,
+        150
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        100,
+        240,
+        1100,
+        700
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1150,
+        120,
+        770,
+        800
+       ],
+       "width": 700
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4-die-falle",
+   "segments": [
+    {
+     "start": 219.4,
+     "end": 248.5,
+     "panels": [
+      {
+       "crop": [
+        100,
+        80,
+        900,
+        150
+       ],
+       "width": 818
+      },
+      {
+       "crop": [
+        100,
+        260,
+        1000,
+        600
+       ],
+       "width": 1000
+      },
+      {
+       "crop": [
+        1080,
+        260,
+        760,
+        580
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5-prophylaxe",
+   "segments": [
+    {
+     "start": 248.6,
+     "end": 289.3,
+     "panels": [
+      {
+       "crop": [
+        100,
+        80,
+        1000,
+        150
+       ],
+       "width": 909
+      },
+      {
+       "crop": [
+        100,
+        250,
+        1000,
+        760
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1080,
+        300,
+        840,
+        700
+       ],
+       "width": 760
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6-zitronentee",
+   "segments": [
+    {
+     "start": 289.3,
+     "end": 319.4,
+     "panels": [
+      {
+       "crop": [
+        100,
+        80,
+        1000,
+        150
+       ],
+       "width": 909
+      },
+      {
+       "crop": [
+        1080,
+        150,
+        800,
+        760
+       ],
+       "width": 900
+      },
+      {
+       "crop": [
+        100,
+        780,
+        1000,
+        230
+       ],
+       "width": 1032
+      },
+      {
+       "crop": [
+        1530,
+        900,
+        340,
+        146
+       ],
+       "width": 420
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
