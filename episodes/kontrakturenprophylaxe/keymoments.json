@@ -1,7 +1,23 @@
 {
-  "_doc": "cue name → what appears on screen (French, for the key-moment list sent to the user). scripts/keymoments.py prints the table.",
-  "title": "Titre de l'épisode",
-  "s1": "Chapitre 1",
-  "summary": "Résumé",
-  "outro": "Carte de fin"
+ "c_struempfe": "Cold open : les jambes de Nora en MTS menthe (pari perdu)",
+ "willkommen": "Sting jingle puis titre + règles du Fallbeispiel-Duell, tableau du duel",
+ "basis": "Die Basis : genou en coupe, le muscle se raccourcit, l'amplitude rétrécit (steif)",
+ "b_schnell": "Frise : 4 bis 14 Tage → etwa zwei Monate",
+ "urs": "Die Ursachen : neurogen, dermatogen, myogen, Gelenk, psychogen",
+ "f1": "Fall 1 · Frau S. : dossier, bras 3D (poing, coude fléchi), compte à rebours",
+ "f1_a": "Réponse de Ben : exercices passifs doigt → poignet → coude → épaule, Neutralstellung, Schalenstellung",
+ "f1_bonus": "Bonusfrage : escalier passiv → aktiv-assistiv → aktiv → resistiv, 1:0 Ben",
+ "f2": "Fall 2 · Herr B. : lit 3D, la couverture pousse les pieds (Spitzfuß)",
+ "f2_spitz": "Réponse de Nora : Bettbogen, 90° + Fußstütze, Sprunggelenk",
+ "f2_haken": "Le piège de la Fußstütze : Dekubitus, talons, 1:1",
+ "f3": "Fall 3 · Frau L. : hanche 3D après Hüft-OP, Ben veut mobiliser la hanche",
+ "stopp": "STOPP, STOPP, STOPP!",
+ "f3_keine": "La tête du fémur sort de la cavité (luxieren), tampon FALLE",
+ "f3_statt": "Was geht stattdessen : 4 mesures, 2:1 Nora",
+ "boss": "Boss-Fall · Herr M. : matelas superweich, rouleau sous les genoux",
+ "br_immo": "Risiques : Immobilität, Psyche, Rolle, Superweichlagerung (le rouleau disparaît, le matelas se raffermit)",
+ "bm_mob": "Maßnahmen : Mobilisation, Alltag, Haarekämmen (articulations), Schmerzen/erklären/dokumentieren",
+ "doppelt": "Score final 3:4, Revanche geglückt, les Strümpfe passent à Ben",
+ "summary": "Zusammenfassung : Bewegung · Richtig lagern · Nach Hüft-OP",
+ "outro": "Outro vert : abonnement, commentaires"
 }
