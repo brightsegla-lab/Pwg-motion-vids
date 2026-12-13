@@ -1,0 +1,594 @@
+{
+ "_doc": "Named sync points. Each entry = [phrase as spoken, search from second]. scripts/build_cues.py finds the phrase in the word-level transcript (first match at/after the given second) and stores its start time; elements appear at spoken - lead. Optional third value nudges one cue in seconds (+0.5 = later). Replace every «…» with the exact words from the SRT.",
+ "lead": 0.2,
+ "cues": {
+  "c_tatort": [
+   "Tatort Zimmer",
+   0
+  ],
+  "c_opfer": [
+   "Das Opfer",
+   0
+  ],
+  "c_krimi": [
+   "kein Krimi",
+   0
+  ],
+  "c_heute": [
+   "Heute schon",
+   8
+  ],
+  "willkommen": [
+   "Willkommen",
+   12
+  ],
+  "folge": [
+   "Folge sechs",
+   12
+  ],
+  "thema": [
+   "Soor- und",
+   12
+  ],
+  "bevor": [
+   "Und bevor jemand",
+   20
+  ],
+  "struempfe": [
+   "ich trage die Strümpfe",
+   24
+  ],
+  "wette": [
+   "Wette ist Wette",
+   24
+  ],
+  "warm": [
+   "Warm, eng",
+   30
+  ],
+  "verstehe": [
+   "Ich verstehe jetzt",
+   30
+  ],
+  "fall": [
+   "zum Fall",
+   35
+  ],
+  "weber": [
+   "Frau Weber, 81",
+   37
+  ],
+  "woche": [
+   "Seit einer Woche",
+   38
+  ],
+  "lunge": [
+   "wegen einer Lungenentzündung",
+   38
+  ],
+  "anti": [
+   "Sie bekommt Antibiotika",
+   44
+  ],
+  "sauer": [
+   "und Sauerstoff über",
+   44
+  ],
+  "prothese": [
+   "Sie trägt eine Zahnprothese",
+   48
+  ],
+  "trinkt": [
+   "trinkt wenig",
+   48
+  ],
+  "isst": [
+   "und isst seit",
+   50
+  ],
+  "morgen": [
+   "Und heute Morgen",
+   52
+  ],
+  "brennt": [
+   "Es brennt",
+   54
+  ],
+  "fuer_uns": [
+   "Klingt nach einem Fall",
+   57
+  ],
+  "spuren": [
+   "Also Spurensicherung",
+   59
+  ],
+  "handschuhe": [
+   "Handschuhe",
+   62
+  ],
+  "lampe": [
+   "eine kleine Lampe",
+   62
+  ],
+  "spatel": [
+   "einen Spatel",
+   62
+  ],
+  "erklaeren": [
+   "Erst erklären",
+   66
+  ],
+  "niemand": [
+   "Niemand mag",
+   70
+  ],
+  "befund": [
+   "Okay, Prothese raus",
+   74
+  ],
+  "lampe_an": [
+   "Lampe an",
+   74
+  ],
+  "belege": [
+   "da sind weiße",
+   77
+  ],
+  "zunge": [
+   "an der Zunge",
+   80
+  ],
+  "wange_i": [
+   "innen an der Wange",
+   80
+  ],
+  "geroetet": [
+   "Drumherum ist",
+   83
+  ],
+  "verd1": [
+   "Erster Verdächtiger",
+   85
+  ],
+  "soor": [
+   "Soor. Und",
+   86
+  ],
+  "steckt": [
+   "Und wer steckt",
+   88
+  ],
+  "hefe": [
+   "Meistens ein Hefepilz",
+   90
+  ],
+  "candida": [
+   "Candida albicans",
+   90
+  ],
+  "pilz": [
+   "Soor ist eine Pilzinfektion",
+   93
+  ],
+  "typisch": [
+   "Typisch sind",
+   98
+  ],
+  "t_bel": [
+   "weiße Belege, Rötungen",
+   98
+  ],
+  "deshalb": [
+   "Deshalb mag sie",
+   101
+  ],
+  "schlimmer": [
+   "Und das macht's",
+   104
+  ],
+  "trocken": [
+   "Wer nicht trinkt",
+   106
+  ],
+  "teufel": [
+   "Genau, ein Teufelskreis",
+   109
+  ],
+  "warte": [
+   "Aber warte",
+   111
+  ],
+  "haelt": [
+   "Sie hält sich",
+   113
+  ],
+  "linke": [
+   "Die linke Wange",
+   116
+  ],
+  "ohr": [
+   "Hier vor dem Ohr",
+   118
+  ],
+  "kauen_weh": [
+   "sie sagt, kauen",
+   120
+  ],
+  "verd2": [
+   "Zweiter Verdächtiger",
+   122
+  ],
+  "paro": [
+   "Parotitis. Die",
+   124
+  ],
+  "druese": [
+   "Die Ohrspeicheldrüse? Genau",
+   126
+  ],
+  "p_def": [
+   "Eine Parotitis ist",
+   128
+  ],
+  "entsteht": [
+   "Sie entsteht oft",
+   133
+  ],
+  "speichel1": [
+   "wenn zu wenig Speichel",
+   133
+  ],
+  "bakt1": [
+   "Bakterien ansammeln",
+   136
+  ],
+  "schwillt": [
+   "Dann schwillt",
+   138
+  ],
+  "bande": [
+   "Zwei Täter",
+   140
+  ],
+  "bande2": [
+   "eine richtige Bande",
+   142
+  ],
+  "motiv": [
+   "Und jetzt die wichtigste",
+   144
+  ],
+  "motiv_w": [
+   "das Motiv",
+   148
+  ],
+  "warum_w": [
+   "Warum gerade Frau Weber",
+   149
+  ],
+  "m1": [
+   "Erstens: die Antibiotika",
+   153
+  ],
+  "m1_w": [
+   "Weil Antibiotika nicht",
+   157
+  ],
+  "m1_gut": [
+   "sondern auch die guten",
+   159
+  ],
+  "m1_pilz": [
+   "Und dann hat der Pilz",
+   162
+  ],
+  "m2": [
+   "Zweitens? Der Sauerstoff",
+   164
+  ],
+  "m2_tr": [
+   "Der trocknet",
+   167
+  ],
+  "m3": [
+   "Drittens",
+   169
+  ],
+  "m3_tr": [
+   "Sie trinkt wenig",
+   170
+  ],
+  "m3_isst": [
+   "und sie isst kaum",
+   172
+  ],
+  "essen": [
+   "Und warum ist das Essen",
+   174
+  ],
+  "kauen": [
+   "Weil beim Kauen",
+   176
+  ],
+  "nicht_kaut": [
+   "Wer nicht kaut",
+   180
+  ],
+  "spuelt": [
+   "Speichel spült",
+   184
+  ],
+  "ohne": [
+   "Ohne ihn haben",
+   187
+  ],
+  "m4": [
+   "Viertens: die Zahnprothese",
+   190
+  ],
+  "m4_vers": [
+   "Darunter kann sich",
+   193
+  ],
+  "m5": [
+   "Und fünftens",
+   196
+  ],
+  "m5_imm": [
+   "Ihr Immunsystem",
+   200
+  ],
+  "tatmotiv": [
+   "Also ein perfektes",
+   202
+  ],
+  "punkt": [
+   "Und das ist der Punkt",
+   204
+  ],
+  "kh": [
+   "Wer im Krankenhaus",
+   206
+  ],
+  "mehrere": [
+   "hat oft gleich mehrere",
+   208
+  ],
+  "r1": [
+   "Bettlägerigkeit",
+   210
+  ],
+  "r2": [
+   "Mundtrockenheit",
+   211
+  ],
+  "r3": [
+   "Prothese, Antibiotika, manchmal",
+   212
+  ],
+  "r4": [
+   "Antibiotika, manchmal",
+   213
+  ],
+  "r5": [
+   "manchmal auch Bewusstseinsstörung",
+   214
+  ],
+  "schirm": [
+   "Die muss man",
+   216
+  ],
+  "plan": [
+   "jetzt kommt mein Plan",
+   219
+  ],
+  "tupfer": [
+   "Ich nehme einen Tupfer",
+   221
+  ],
+  "geloest_b": [
+   "Fall gelöst. Nein",
+   224
+  ],
+  "nein": [
+   "Nein, Herr Kommissar",
+   225
+  ],
+  "nicht_geloest": [
+   "Fall nicht gelöst",
+   227
+  ],
+  "warum_n": [
+   "Warum nicht",
+   228
+  ],
+  "schon_da": [
+   "Weil der Soor",
+   229
+  ],
+  "zu_spaet": [
+   "Dann ist Prophylaxe zu spät",
+   232
+  ],
+  "arzt": [
+   "Jetzt informierst du",
+   234
+  ],
+  "behandlung": [
+   "entscheidet über die Behandlung",
+   236
+  ],
+  "doku": [
+   "Und du dokumentierst",
+   238
+  ],
+  "schwell": [
+   "Die Schwellung an der",
+   240
+  ],
+  "okay_ad": [
+   "Okay, Arzt informieren",
+   243
+  ],
+  "verhindern": [
+   "Wie verhindern wir",
+   248
+  ],
+  "praev": [
+   "Das ist die Prophylaxe",
+   251
+  ],
+  "p1": [
+   "Erstens: regelmäßige",
+   253
+  ],
+  "p1_n": [
+   "Nicht nur mal schnell",
+   257
+  ],
+  "p2": [
+   "Zweitens: Jeden Tag",
+   259
+  ],
+  "p2_b": [
+   "Gibt es Belege",
+   262
+  ],
+  "p3": [
+   "Drittens: Die Zahnprothese",
+   265
+  ],
+  "p3_rein": [
+   "herausgenommen und gereinigt",
+   268
+  ],
+  "p3_drunter": [
+   "Und dabei schaust",
+   271
+  ],
+  "vergessen": [
+   "Das wird oft vergessen",
+   274
+  ],
+  "p4": [
+   "Viertens: Die Mundschleimhaut",
+   277
+  ],
+  "p4_o2": [
+   "gerade bei Sauerstoff",
+   280
+  ],
+  "p5": [
+   "Fünftens: Den Speichelfluss",
+   282
+  ],
+  "p5_tr": [
+   "Ausreichend trinken",
+   285
+  ],
+  "kaugummi": [
+   "Und zuckerfreier Kaugummi",
+   288
+  ],
+  "sauer2": [
+   "Oder saure Geschmacksreize",
+   292
+  ],
+  "zitrone": [
+   "zum Beispiel ein Zitronentee",
+   295
+  ],
+  "geheim": [
+   "Zitronentee gegen Parotitis",
+   297
+  ],
+  "kein_geheim": [
+   "Kein Geheimrezept",
+   302
+  ],
+  "saures": [
+   "Saures bringt",
+   306
+  ],
+  "arbeitet": [
+   "Und eine Drüse",
+   309
+  ],
+  "isst_wieder": [
+   "Und wenn sie wieder",
+   312
+  ],
+  "kaut": [
+   "Dann kaut sie",
+   314
+  ],
+  "haengt": [
+   "Alles hängt zusammen",
+   317
+  ],
+  "akte_zu": [
+   "Akte geschlossen",
+   318
+  ],
+  "urteil": [
+   "Darf ich das Urteil",
+   320
+  ],
+  "bitte": [
+   "Bitte, Herr Kommissar",
+   321
+  ],
+  "u_soor": [
+   "Soor, eine Pilzinfektion",
+   323
+  ],
+  "u_paro": [
+   "Parotitis, eine Entzündung",
+   333
+  ],
+  "u_haupt": [
+   "Die Hauptverdächtigen",
+   343
+  ],
+  "u_proph": [
+   "Die Prophylaxe: Gründliche",
+   353
+  ],
+  "u_taeter": [
+   "Und wenn der Täter",
+   364
+  ],
+  "geloest": [
+   "Fall gelöst. Und Ben",
+   368
+  ],
+  "und_ben": [
+   "Und Ben",
+   370
+  ],
+  "stehen": [
+   "Die Strümpfe stehen dir",
+   371
+  ],
+  "outro": [
+   "Ich weiß. So",
+   373
+  ],
+  "abo": [
+   "abonniert",
+   388
+  ],
+  "kommentare": [
+   "Kommentare",
+   403
+  ],
+  "naechste": [
+   "nächste",
+   408
+  ],
+  "bis_bald": [
+   "Bis zum",
+   412
+  ]
+ }
+}

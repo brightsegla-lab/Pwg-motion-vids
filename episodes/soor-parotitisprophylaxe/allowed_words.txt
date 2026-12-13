@@ -1,0 +1,4 @@
+# Soor/Parotitis — on-screen words reviewed against the script and accepted.
+zwölf    # script: "Tatort: Zimmer zwölf" — the STT wrote "12"
+Beläge   # script: "weiße Beläge" — the STT wrote "Belege"
+Belägen  # script: "mit weißen Belägen"

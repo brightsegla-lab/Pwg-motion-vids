@@ -1,0 +1,682 @@
+1
+00:00:00,320 --> 00:00:02,100
+Tatort Zimmer 12.
+
+2
+00:00:02,880 --> 00:00:03,400
+Das Opfer:
+
+3
+00:00:04,360 --> 00:00:05,540
+eine Mundschleimhaut.
+
+4
+00:00:06,600 --> 00:00:09,380
+Ben, wir sind ein
+Pflegepodcast, kein Krimi.
+
+5
+00:00:09,860 --> 00:00:10,500
+Heute schon.
+
+6
+00:00:15,940 --> 00:00:20,000
+Willkommen zurück bei Pflege WG, Folge
+sechs unserer Prophylaxenreihe.
+
+7
+00:00:20,600 --> 00:00:23,680
+Heute: Soor- und Parotitisprophylaxe.
+
+8
+00:00:24,720 --> 00:00:26,080
+Und bevor jemand fragt ...
+
+9
+00:00:27,120 --> 00:00:28,900
+Ja, ich trage die Strümpfe.
+
+10
+00:00:29,360 --> 00:00:30,100
+Wette ist Wette.
+
+11
+00:00:30,920 --> 00:00:31,760
+Wie fühlt es sich an?
+
+12
+00:00:32,180 --> 00:00:33,260
+Warm, eng.
+
+13
+00:00:33,780 --> 00:00:35,360
+Ich verstehe jetzt jeden Patienten.
+
+14
+00:00:36,760 --> 00:00:38,320
+Gut, dann zum Fall.
+
+15
+00:00:38,980 --> 00:00:40,980
+Frau Weber, 81 Jahre.
+
+16
+00:00:41,420 --> 00:00:44,000
+Seit einer Woche bei uns wegen
+einer Lungenentzündung.
+
+17
+00:00:44,600 --> 00:00:47,920
+Sie bekommt Antibiotika und
+Sauerstoff über eine Nasenbrille.
+
+18
+00:00:48,420 --> 00:00:52,940
+Sie trägt eine Zahnprothese, trinkt wenig
+und isst seit Tagen kaum etwas.
+
+19
+00:00:53,580 --> 00:00:55,000
+Und heute Morgen sagt sie ...
+
+20
+00:00:55,660 --> 00:00:56,560
+Es brennt im Mund.
+
+21
+00:00:56,900 --> 00:00:57,920
+Ich mag nichts essen.
+
+22
+00:00:58,680 --> 00:01:00,000
+Klingt nach einem Fall für uns.
+
+23
+00:01:00,500 --> 00:01:01,900
+Also Spurensicherung.
+
+24
+00:01:02,240 --> 00:01:03,000
+Was brauchen wir?
+
+25
+00:01:03,760 --> 00:01:06,720
+Handschuhe, eine kleine Lampe
+und einen Spatel.
+
+26
+00:01:07,400 --> 00:01:10,960
+Und ganz wichtig: Erst erklären wir
+Frau Weber, was wir machen.
+
+27
+00:01:11,520 --> 00:01:14,560
+Niemand mag es, wenn ihm einfach
+jemand in den Mund leuchtet.
+
+28
+00:01:15,100 --> 00:01:17,620
+Okay, Prothese raus, Lampe an.
+
+29
+00:01:19,020 --> 00:01:23,340
+Nora, da sind weiße Belege an der
+Zunge und innen an der Wange.
+
+30
+00:01:24,060 --> 00:01:25,560
+Drumherum ist alles gerötet.
+
+31
+00:01:26,060 --> 00:01:26,960
+Erster Verdächtiger:
+
+32
+00:01:27,720 --> 00:01:28,040
+Soor.
+
+33
+00:01:29,020 --> 00:01:30,160
+Und wer steckt dahinter?
+
+34
+00:01:31,000 --> 00:01:33,880
+Meistens ein Hefepilz, Candida albicans.
+
+35
+00:01:34,720 --> 00:01:37,180
+Soor ist eine Pilzinfektion der
+Mundschleimhaut.
+
+36
+00:01:38,000 --> 00:01:41,180
+Typisch sind weiße Belege,
+Rötungen und Schmerzen.
+
+37
+00:01:41,980 --> 00:01:44,260
+Deshalb mag sie auch nicht mehr
+essen und trinken.
+
+38
+00:01:44,780 --> 00:01:46,420
+Und das macht's noch schlimmer, oder?
+
+39
+00:01:47,340 --> 00:01:49,480
+Wer nicht trinkt, hat einen
+trockenen Mund.
+
+40
+00:01:50,180 --> 00:01:51,680
+Genau, ein Teufelskreis.
+
+41
+00:01:52,420 --> 00:01:54,280
+Aber warte, schau mal genauer hin.
+
+42
+00:01:54,940 --> 00:01:55,840
+Sie hält sich die Wange.
+
+43
+00:01:56,640 --> 00:01:57,120
+Stimmt.
+
+44
+00:01:57,620 --> 00:01:59,100
+Die linke Wange ist geschwollen.
+
+45
+00:01:59,460 --> 00:02:00,640
+Hier vor dem Ohr.
+
+46
+00:02:01,460 --> 00:02:03,140
+Und sie sagt, kauen tut weh.
+
+47
+00:02:03,900 --> 00:02:04,880
+Zweiter Verdächtiger:
+
+48
+00:02:05,580 --> 00:02:06,420
+Parotitis.
+
+49
+00:02:06,860 --> 00:02:08,080
+Die Ohrspeicheldrüse?
+
+50
+00:02:08,919 --> 00:02:09,259
+Genau.
+
+51
+00:02:09,900 --> 00:02:13,000
+Eine Parotitis ist eine Entzündung
+der Ohrspeicheldrüse.
+
+52
+00:02:13,880 --> 00:02:18,160
+Sie entsteht oft, wenn zu wenig Speichel
+fließt und sich Bakterien ansammeln.
+
+53
+00:02:19,020 --> 00:02:20,920
+Dann schwillt die Wange an und tut weh.
+
+54
+00:02:21,400 --> 00:02:23,000
+Zwei Täter in einem Mund.
+
+55
+00:02:23,560 --> 00:02:25,000
+Das ist ja eine richtige Bande.
+
+56
+00:02:26,480 --> 00:02:29,700
+Und jetzt die wichtigste Frage für
+jeden Krimi: das Motiv.
+
+57
+00:02:30,240 --> 00:02:31,780
+Warum gerade Frau Weber?
+
+58
+00:02:32,460 --> 00:02:33,880
+Lass mich, ich hab mitgeschrieben.
+
+59
+00:02:34,480 --> 00:02:36,280
+Erstens: die Antibiotika.
+
+60
+00:02:37,120 --> 00:02:37,420
+Warum?
+
+61
+00:02:37,960 --> 00:02:42,200
+Weil Antibiotika nicht nur die bösen Bakterien
+treffen, sondern auch die guten im
+
+62
+00:02:42,240 --> 00:02:42,520
+Mund.
+
+63
+00:02:42,960 --> 00:02:44,640
+Und dann hat der Pilz freie Bahn.
+
+64
+00:02:45,160 --> 00:02:45,380
+Gut.
+
+65
+00:02:45,780 --> 00:02:46,200
+Zweitens?
+
+66
+00:02:46,900 --> 00:02:47,720
+Der Sauerstoff.
+
+67
+00:02:48,100 --> 00:02:49,440
+Der trocknet den Mund aus.
+
+68
+00:02:49,880 --> 00:02:50,340
+Drittens?
+
+69
+00:02:50,800 --> 00:02:54,160
+Sie trinkt wenig, also noch
+trockener und sie isst kaum.
+
+70
+00:02:54,840 --> 00:02:56,440
+Und warum ist das Essen so wichtig?
+
+71
+00:02:57,020 --> 00:02:57,600
+Weil
+
+72
+00:02:58,460 --> 00:03:00,200
+beim Kauen Speichel fließt?
+
+73
+00:03:01,040 --> 00:03:01,320
+Genau.
+
+74
+00:03:01,920 --> 00:03:04,060
+Wer nicht kaut, bei dem
+fließt kaum Speichel.
+
+75
+00:03:04,640 --> 00:03:06,580
+Speichel spült und schützt den Mund.
+
+76
+00:03:07,220 --> 00:03:11,460
+Ohne ihn haben Bakterien leichtes Spiel, vor
+allem an der Ohrspeicheldrüse.
+
+77
+00:03:12,380 --> 00:03:14,200
+Viertens: die Zahnprothese.
+
+78
+00:03:14,600 --> 00:03:16,640
+Darunter kann sich einiges verstecken.
+
+79
+00:03:17,600 --> 00:03:20,600
+Und fünftens: Sie ist durch die
+Lungenentzündung geschwächt.
+
+80
+00:03:20,860 --> 00:03:23,060
+Ihr Immunsystem hat gerade genug zu tun.
+
+81
+00:03:23,420 --> 00:03:25,320
+Also ein perfektes Tatmotiv.
+
+82
+00:03:26,080 --> 00:03:26,980
+Und das ist der Punkt.
+
+83
+00:03:27,340 --> 00:03:30,640
+Wer im Krankenhaus oder im Pflegeheim liegt,
+hat oft gleich mehrere davon.
+
+84
+00:03:31,120 --> 00:03:36,040
+Bettlägerigkeit, Mundtrockenheit,
+Prothese, Antibiotika, manchmal auch
+
+85
+00:03:36,060 --> 00:03:37,120
+Bewusstseinsstörung.
+
+86
+00:03:37,720 --> 00:03:39,100
+Die muss man auf dem Schirm haben.
+
+87
+00:03:39,640 --> 00:03:41,240
+Okay, jetzt kommt mein Plan.
+
+88
+00:03:41,820 --> 00:03:44,960
+Ich nehme einen Tupfer und wische die
+weißen Belege einfach weg.
+
+89
+00:03:45,480 --> 00:03:46,140
+Fall gelöst.
+
+90
+00:03:46,900 --> 00:03:47,720
+Nein, Herr Kommissar.
+
+91
+00:03:48,380 --> 00:03:49,280
+Fall nicht gelöst.
+
+92
+00:03:49,760 --> 00:03:50,300
+Warum nicht?
+
+93
+00:03:50,880 --> 00:03:52,060
+Weil der Soor schon da ist.
+
+94
+00:03:52,620 --> 00:03:54,000
+Dann ist Prophylaxe zu spät.
+
+95
+00:03:54,920 --> 00:03:57,960
+Jetzt informierst du den Arzt, der
+entscheidet über die Behandlung.
+
+96
+00:03:58,660 --> 00:04:00,900
+Und du dokumentierst genau, was
+du gesehen hast.
+
+97
+00:04:01,340 --> 00:04:03,120
+Die Schwellung an der Wange
+natürlich auch.
+
+98
+00:04:03,600 --> 00:04:06,160
+Okay, Arzt informieren, dokumentieren.
+
+99
+00:04:06,960 --> 00:04:11,280
+Aber dann die eigentliche Frage: Wie
+verhindern wir, dass es überhaupt so weit
+
+100
+00:04:11,320 --> 00:04:11,600
+kommt?
+
+101
+00:04:12,100 --> 00:04:13,160
+Das ist die Prophylaxe.
+
+102
+00:04:13,780 --> 00:04:16,940
+Erstens: regelmäßige,
+gründliche Mundpflege.
+
+103
+00:04:17,579 --> 00:04:19,720
+Nicht nur mal schnell, sondern richtig.
+
+104
+00:04:20,320 --> 00:04:22,720
+Zweitens: Jeden Tag hineinschauen.
+
+105
+00:04:23,100 --> 00:04:25,760
+Gibt es Belege, Rötungen
+oder Verletzungen?
+
+106
+00:04:26,760 --> 00:04:31,460
+Drittens: Die Zahnprothese wird regelmäßig
+herausgenommen und gereinigt.
+
+107
+00:04:32,160 --> 00:04:34,620
+Und dabei schaust du dir die
+Schleimhaut darunter an.
+
+108
+00:04:35,120 --> 00:04:36,360
+Das wird oft vergessen, oder?
+
+109
+00:04:37,320 --> 00:04:37,840
+Leider ja.
+
+110
+00:04:38,620 --> 00:04:43,040
+Viertens: Die Mundschleimhaut feucht
+halten, gerade bei Sauerstoff.
+
+111
+00:04:43,720 --> 00:04:46,300
+Fünftens: Den Speichelfluss anregen.
+
+112
+00:04:46,840 --> 00:04:48,900
+Ausreichend trinken, wenn erlaubt.
+
+113
+00:04:49,720 --> 00:04:52,900
+Und zuckerfreier Kaugummi, falls
+die Patientin das kann.
+
+114
+00:04:53,740 --> 00:04:57,780
+Oder saure Geschmacksreize nach Absprache,
+zum Beispiel ein Zitronentee.
+
+115
+00:04:58,300 --> 00:05:00,100
+Zitronentee gegen Parotitis.
+
+116
+00:05:00,460 --> 00:05:02,000
+Das klingt wie ein Geheimrezept.
+
+117
+00:05:03,420 --> 00:05:04,460
+Kein Geheimrezept.
+
+118
+00:05:05,080 --> 00:05:09,060
+Es ist einfach so: Saures bringt die
+Speicheldrüsen zum Arbeiten.
+
+119
+00:05:09,800 --> 00:05:12,880
+Und eine Drüse, die arbeitet,
+entzündet sich nicht so schnell.
+
+120
+00:05:13,320 --> 00:05:14,560
+Und wenn sie wieder etwas isst?
+
+121
+00:05:15,620 --> 00:05:17,760
+Dann kaut sie, dann fließt Speichel.
+
+122
+00:05:18,260 --> 00:05:19,080
+Alles hängt zusammen.
+
+123
+00:05:19,760 --> 00:05:20,600
+Akte geschlossen.
+
+124
+00:05:21,120 --> 00:05:22,320
+Darf ich das Urteil sprechen?
+
+125
+00:05:23,220 --> 00:05:24,100
+Bitte, Herr Kommissar.
+
+126
+00:05:25,700 --> 00:05:31,520
+Soor, eine Pilzinfektion der Mundschleimhaut,
+meist durch Candida albicans, mit
+
+127
+00:05:31,560 --> 00:05:34,320
+weißen Belegen, Rötungen und Schmerzen.
+
+128
+00:05:34,940 --> 00:05:40,460
+Parotitis, eine Entzündung der
+Ohrspeicheldrüse, oft durch zu wenig Speichel und
+
+129
+00:05:40,520 --> 00:05:43,780
+Bakterien, mit Schwellung und
+Schmerzen an der Wange.
+
+130
+00:05:44,340 --> 00:05:50,560
+Die Hauptverdächtigen: Antibiotika, ein trockener
+Mund, Sauerstoff, zu wenig Trinken
+
+131
+00:05:50,600 --> 00:05:54,400
+und Essen, Zahnprothesen und ein
+schwaches Immunsystem.
+
+132
+00:05:54,940 --> 00:05:55,780
+Die Prophylaxe:
+
+133
+00:05:56,520 --> 00:06:02,140
+Gründliche Mundpflege, täglich kontrollieren,
+Prothese reinigen, Schleimhaut feucht
+
+134
+00:06:02,160 --> 00:06:04,620
+halten und den Speichelfluss anregen.
+
+135
+00:06:05,120 --> 00:06:09,320
+Und wenn der Täter schon da ist, Arzt
+informieren und dokumentieren.
+
+136
+00:06:09,800 --> 00:06:10,620
+Fall gelöst.
+
+137
+00:06:11,240 --> 00:06:11,660
+Und Ben?
+
+138
+00:06:12,160 --> 00:06:12,360
+Ja?
+
+139
+00:06:13,420 --> 00:06:14,480
+Die Strümpfe stehen dir.
+
+140
+00:06:15,400 --> 00:06:15,900
+Ich weiß.
+
+141
+00:06:18,120 --> 00:06:19,980
+So, das war's für heute von uns.
+
+142
+00:06:20,860 --> 00:06:24,440
+Falls ihr bis hierhin durchgehalten
+habt, Respekt, ehrlich.
+
+143
+00:06:24,980 --> 00:06:29,200
+Und falls euch das was gebracht hat für die
+Ausbildung oder ihr einfach Lust auf
+
+144
+00:06:29,260 --> 00:06:29,720
+mehr habt ...
+
+145
+00:06:30,280 --> 00:06:31,380
+Dann abonniert uns gern.
+
+146
+00:06:31,640 --> 00:06:33,980
+Kostet nix und ihr verpasst
+keine Folge mehr.
+
+147
+00:06:34,460 --> 00:06:37,400
+Und wenn ihr noch Fragen habt zum
+Thema oder was unklar war
+
+148
+00:06:38,220 --> 00:06:41,660
+oder ihr wollt einfach mal meckern, dass ich
+wieder zu viel gequatscht hab ...
+
+149
+00:06:42,240 --> 00:06:43,820
+Was regelmäßig vorkommt.
+
+150
+00:06:44,040 --> 00:06:45,700
+Dann schreibt's einfach in die Kommentare.
+
+151
+00:06:45,900 --> 00:06:47,220
+Wir lesen wirklich alles.
+
+152
+00:06:47,900 --> 00:06:48,280
+Stimmt.
+
+153
+00:06:48,440 --> 00:06:51,220
+Und manchmal wird aus euren Fragen
+sogar die nächste Folge.
+
+154
+00:06:51,560 --> 00:06:52,620
+Also scheut euch nicht.
+
+155
+00:06:53,120 --> 00:06:53,440
+Genau.
+
+156
+00:06:53,820 --> 00:06:55,800
+Bis zum nächsten Mal bei Pflege WG.
+
+157
+00:06:56,520 --> 00:06:57,100
+Macht's gut.
+
+158
+00:06:57,320 --> 00:06:58,040
+Tschüss zusammen.
+

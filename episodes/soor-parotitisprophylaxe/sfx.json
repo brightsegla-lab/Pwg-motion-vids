@@ -1,0 +1,20 @@
+{
+ "_doc": "Video-only sound effects (scripts/build_sfx_mix.py). [sfx, at, gain_db]. Stamps land 0.32 s after their slam starts.",
+ "master": "assets/audio/soor-parotitisprophylaxe.mp3",
+ "events": [
+  ["title-hit", 11.93, -4],
+  ["whoosh", "fall", -10],
+  ["whoosh", "spuren", -10],
+  ["mythos-stamp", "verd1+0.32", -14],
+  ["whoosh", "verd2", -12],
+  ["mythos-stamp", "bande2+0.32", -12],
+  ["whoosh", "motiv", -10],
+  ["mythos-stamp", "tatmotiv+0.32", -13],
+  ["mythos-stamp", "nicht_geloest+0.32", -11],
+  ["point-ding", "behandlung+0.8", 0],
+  ["point-ding", "doku+2.0", 0],
+  ["whoosh", "verhindern", -10],
+  ["mythos-stamp", "akte_zu+0.52", -11],
+  ["mythos-stamp", "geloest+0.42", -11]
+ ]
+}

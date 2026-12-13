@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="de" data-composition-variables='[{"id":"quality","type":"string","label":"3D quality (final | draft)","default":"final"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Pflege-WG · Soor- und Parotitisprophylaxe</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/episode.css" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/shots.js"></script>
+  </head>
+  <body>
+    <!--
+      Pflege-WG · Prophylaxen-Reihe Folge 6 · Soor- und Parotitisprophylaxe — „Tatort Mund“
+      Layers: #bg → #world (3D) → #orb-clip → #stage (2D scenes, pins) → audio
+      Cold open (dark mouth, crime tape) → jingle sting → intro → gold stockings → Fallakte Frau Weber →
+      Spurensicherung → Befund → Verdächtiger 1 (Soor) → Verdächtiger 2 (Parotitis) → Motiv (Pinnwand) →
+      Risiko → the trap (FALL NICHT GELÖST) → Prophylaxe → Urteil → Fall gelöst → outro.
+      Every on-screen word comes from the script / SRT (scripts/check_content.py).
+    -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="427.11" data-width="1920" data-height="1080">
+      <div id="bg" class="layer clip" data-start="0" data-duration="427.11" data-track-index="0">
+        <div class="dots"></div>
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+        <div class="green"></div>
+        <div class="night" id="night" style="position: absolute; inset: 0; background: radial-gradient(ellipse at 40% 50%, #22352d 0%, #101a16 75%)"></div>
+      </div>
+
+      <div id="world-clip" class="layer clip" data-start="0" data-duration="427.11" data-track-index="1">
+        <div id="world" class="layer"><canvas id="gl" width="1920" height="1080" data-layout-allow-occlusion></canvas></div>
+      </div>
+
+      <div id="orb-clip" class="layer clip" data-start="0" data-duration="427.11" data-track-index="3">
+        <div id="dock" class="glass frost"></div>
+        <canvas id="orbs" width="1920" height="1080" data-layout-allow-occlusion></canvas>
+      </div>
+
+      <div id="stage" class="layer clip" data-start="0" data-duration="427.11" data-track-index="2">
+
+        <div id="scenes">
+          <!-- ============================================================ 0 · cold open (dark mouth, crime tape) -->
+          <section id="s-cold" class="scene">
+            <div id="co-tape1" class="tape" style="top: 40px; transform: rotate(-3deg)"><span>TATORT</span><span>TATORT</span><span>TATORT</span></div>
+            <div id="co-door" class="door" style="top: 170px">Zimmer 12</div>
+            <div id="co1" class="bub b dk" style="left: 1020px; top: 300px">„Tatort: Zimmer zwölf.“</div>
+            <div id="co2" class="bub b dk" style="left: 1060px; top: 420px">„Das Opfer: eine Mundschleimhaut.“</div>
+            <div id="co3" class="bub n" style="left: 1000px; top: 600px">„Wir sind ein Pflegepodcast, kein Krimi.“</div>
+            <div id="co4" class="bub b" style="left: 1280px; top: 740px; font-size: 60px">„Heute schon.“</div>
+            <div id="co-tape2" class="tape" style="top: 930px; transform: rotate(2deg)"><span>TATORT</span><span>TATORT</span><span>TATORT</span></div>
+          </section>
+
+          <!-- ============================================================ 1 · jingle sting: title -->
+          <section id="s-sting" class="scene">
+            <div id="st-burst"><svg viewBox="-600 -600 1200 1200"><path d="M0 0 L559 -27 L559 27 Z" /><path d="M0 0 L527 188 L506 239 Z" /><path d="M0 0 L415 375 L375 415 Z" /><path d="M0 0 L239 506 L188 527 Z" /><path d="M0 0 L27 559 L-27 559 Z" /><path d="M0 0 L-188 527 L-239 506 Z" /><path d="M0 0 L-375 415 L-415 375 Z" /><path d="M0 0 L-506 239 L-527 188 Z" /><path d="M0 0 L-559 27 L-559 -27 Z" /><path d="M0 0 L-527 -188 L-506 -239 Z" /><path d="M0 0 L-415 -375 L-375 -415 Z" /><path d="M0 0 L-239 -506 L-188 -527 Z" /><path d="M0 0 L-27 -559 L27 -559 Z" /><path d="M0 0 L188 -527 L239 -506 Z" /><path d="M0 0 L375 -415 L415 -375 Z" /><path d="M0 0 L506 -239 L527 -188 Z" /></svg></div>
+            <div id="st-brand" style="position: absolute; top: 120px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 22px">
+              <img src="assets/brand/mark-black.png" alt="" style="width: 104px; height: auto; display: block" />
+              <div class="wordmark" style="font-size: 54px">PFLEGE-<span class="wg" style="color: var(--green)">WG</span></div>
+            </div>
+            <div id="st-reihe-w" style="position: absolute; top: 250px; left: 0; right: 0; display: flex; justify-content: center"><div id="st-reihe" class="chip mint" style="letter-spacing: 0.14em; text-transform: uppercase; font-size: 30px; padding: 12px 26px">Prophylaxen-Reihe · Folge 6</div></div>
+            <div id="st-title" style="position: absolute; top: 370px; left: 0; right: 0; text-align: center; font-weight: 900; font-size: 104px; letter-spacing: -0.02em">Soor- und Parotitisprophylaxe</div>
+            <div id="st-duell" style="position: absolute; top: 540px; left: 0; right: 0; display: flex; justify-content: center"><div class="hl marker">Tatort: Zimmer zwölf</div></div>
+          </section>
+
+          <!-- ============================================================ 2 · Willkommen -->
+          <section id="s-intro" class="scene">
+            <div id="i-title" style="position: absolute; top: 300px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 30px">
+              <div id="i-folge" class="chip mint" style="letter-spacing: 0.14em; text-transform: uppercase; font-size: 33px">Folge 6 · Prophylaxen-Reihe</div>
+              <div id="i-thema" style="font-weight: 900; font-size: 100px; letter-spacing: -0.02em">Soor- und Parotitisprophylaxe</div>
+              <div id="i-bevor" class="marker" style="font-size: 62px; color: var(--deep)">Und bevor jemand fragt …</div>
+            </div>
+          </section>
+
+          <!-- ============================================================ 3 · gold stockings (3D legs) -->
+          <section id="s-legs" class="scene">
+            <div id="lg1" class="bub b" style="left: 1060px; top: 170px">„Ich trage die Strümpfe.“</div>
+            <div id="lg2" class="bub b" style="left: 1140px; top: 300px">„Wette ist Wette.“</div>
+            <div id="lg3" class="bub n" style="left: 1080px; top: 450px">„Wie fühlt es sich an?“</div>
+            <div id="lg4" class="bub b" style="left: 1180px; top: 590px; font-size: 64px">„Warm. Eng.“</div>
+            <div id="lg5" class="bub b" style="left: 960px; top: 750px; font-size: 44px">„Ich verstehe jetzt jeden Patienten.“</div>
+          </section>
+
+          <!-- ============================================================ 4 · Der Fall · Frau Weber (3D head) -->
+          <section id="s-fall" class="scene">
+            <div id="fa-hdr"><div class="hdr"><div class="tag gold"><i></i>Der Fall</div><div class="h1">Frau Weber</div></div></div>
+            <div id="fa-akte" class="glass frost akte">
+              <div class="ak-top"><div class="lbl">Der Fall</div><div class="ak-name">Frau Weber, 81</div></div>
+              <div class="af " id="fa1">seit einer Woche bei uns wegen einer Lungenentzündung</div>
+              <div class="af " id="fa2">bekommt Antibiotika</div>
+              <div class="af " id="fa3">Sauerstoff über eine Nasenbrille</div>
+              <div class="af " id="fa4">trägt eine Zahnprothese</div>
+              <div class="af r" id="fa5">trinkt wenig</div>
+              <div class="af r" id="fa6">isst seit Tagen kaum etwas</div>
+            </div>
+            <div id="fa-q" class="glass frost card" style="position: absolute; left: 1060px; top: 330px; width: 760px; padding: 34px 40px; border: 3px solid rgba(217,54,43,.45)">
+              <div class="lbl" style="color: #A3241B">Heute Morgen sagt sie …</div>
+              <div class="marker" style="font-size: 62px; line-height: 1.15; color: var(--ink); margin-top: 10px">„Es brennt im Mund. Ich mag nichts essen.“</div>
+            </div>
+            <div id="fa-fuer" class="bub n" style="left: 1100px; top: 760px; font-size: 42px">„Klingt nach einem Fall für uns.“</div>
+          </section>
+
+          <!-- ============================================================ 5 · Spurensicherung (3D kit) -->
+          <section id="s-spuren" class="scene">
+            <div class="hdr"><div class="tag gold"><i></i>Spurensicherung</div><div class="h1">Was brauchen wir?</div></div>
+            <div id="sp-card" class="glass frost card" style="position: absolute; left: 1060px; top: 250px; width: 760px; padding: 26px 36px">
+              <div class="ev" id="sp1"><div class="tent">1</div><div><div class="t">Handschuhe</div></div></div>
+              <div class="ev" id="sp2"><div class="tent">2</div><div><div class="t">eine kleine Lampe</div></div></div>
+              <div class="ev" id="sp3"><div class="tent">3</div><div><div class="t">einen Spatel</div></div></div>
+            </div>
+            <div id="sp-erst" class="glass frost card" style="position: absolute; left: 1060px; top: 640px; width: 760px; padding: 28px 36px; border: 3px solid var(--mint)">
+              <div class="lbl">Ganz wichtig</div>
+              <div class="mid" style="font-size: 40px">Erst erklären wir Frau Weber, was wir machen.</div>
+              <div class="sub" id="sp-nie" style="margin-top: 12px; font-size: 28px">Niemand mag es, wenn ihm einfach jemand in den Mund leuchtet.</div>
+            </div>
+          </section>
+
+          <!-- ============================================================ 6 · Befund (3D mouth) -->
+          <section id="s-befund" class="scene">
+            <div class="hdr"><div class="tag red"><i></i>Spurensicherung</div><div class="h1">Prothese raus, Lampe an …</div></div>
+            <div id="bf-card" class="glass frost card" style="position: absolute; left: 1060px; top: 250px; width: 760px; padding: 30px 38px">
+              <div class="big" style="font-size: 50px">Da sind weiße Beläge.</div>
+              <div class="ev" id="bf1" style="margin-top: 14px"><div class="tent">1</div><div><div class="t">An der Zunge</div></div></div>
+              <div class="ev" id="bf2"><div class="tent">2</div><div><div class="t">Innen an der Wange</div></div></div>
+              <div class="alarm" id="bf3" style="margin-top: 16px"><i>!</i>Drumherum ist alles gerötet.</div>
+            </div>
+            <div id="bf-v1" class="glass card" style="position: absolute; left: 1060px; top: 760px; width: 760px; padding: 22px 36px; display: flex; align-items: center; gap: 22px; border: 3px solid #D9362B">
+              <div class="lbl" style="color: #A3241B; margin: 0">Erster Verdächtiger</div>
+              <div style="font-weight: 900; font-size: 60px; color: #A3241B">Soor</div>
+            </div>
+          </section>
+
+          <!-- ============================================================ 7 · Verdächtiger Nr. 1 · Soor (3D mouth) -->
+          <section id="s-soor" class="scene">
+            <div class="hdr"><div class="tag red"><i></i>Verdächtiger Nr. 1</div><div class="h1">Wer steckt dahinter?</div></div>
+            <div id="so-card" class="glass frost card wanted">
+              <div class="wh"><span>Verdächtiger Nr. 1</span><span>Soor</span></div>
+              <div class="wn">Soor</div>
+              <div class="wrow" id="so1"><div class="k">Meistens</div><div class="v">ein Hefepilz: <b>Candida albicans</b></div></div>
+              <div class="wrow" id="so2"><div class="k">Was ist das?</div><div class="v">eine Pilzinfektion der Mundschleimhaut</div></div>
+              <div class="wrow" id="so3" style="padding-bottom: 0"><div class="k">Typisch</div></div>
+              <div class="tags" id="so4"><span>weiße Beläge</span><span>Rötungen</span><span>Schmerzen</span></div>
+              <div class="wrow" id="so5" style="margin-top: 8px"><div class="k">Deshalb</div><div class="v">mag sie nicht mehr essen und trinken</div></div>
+            </div>
+            <div id="loop" class="glass frost card">
+              <svg viewBox="0 0 760 700">
+                <path id="lp1" d="M470 150 C 610 200 650 330 600 420" />
+                <path id="lp2" d="M520 560 C 430 630 330 630 240 560" />
+                <path id="lp3" d="M160 420 C 110 330 150 200 290 150" />
+              </svg>
+              <div class="lbl" style="position: relative">Und das macht's noch schlimmer</div>
+              <div class="ln glass" id="ln1" style="left: 230px; top: 90px">Schmerzen</div>
+              <div class="ln glass" id="ln2" style="left: 420px; top: 440px">nicht essen und trinken</div>
+              <div class="ln glass" id="ln3" style="left: 40px; top: 440px; color: #A3241B">trockener Mund</div>
+              <div class="center marker" id="ln-c" style="font-size: 58px; color: #A3241B">Teufelskreis</div>
+            </div>
+            <div id="so-wange" class="bub n" style="left: 1120px; top: 940px; font-size: 40px">„Sie hält sich die Wange.“</div>
+          </section>
+
+          <!-- ============================================================ 8 · Verdächtiger Nr. 2 · Parotitis (3D head) -->
+          <section id="s-paro" class="scene">
+            <div class="hdr"><div class="tag red"><i></i>Schau mal genauer hin</div><div class="h1">Die linke Wange ist geschwollen</div></div>
+            <div id="pa-card" class="glass frost card" style="position: absolute; left: 1060px; top: 250px; width: 760px; padding: 28px 36px">
+              <div class="ev" id="pa1"><div class="tent">3</div><div><div class="t">Hier, vor dem Ohr</div></div></div>
+              <div class="ev" id="pa2"><div class="tent">4</div><div><div class="t">Kauen tut weh</div></div></div>
+            </div>
+            <div id="pa-w" class="glass frost card wanted">
+              <div class="wh"><span>Verdächtiger Nr. 2</span><span>Parotitis</span></div>
+              <div class="wn">Parotitis</div>
+              <div class="wrow" id="pw1"><div class="k">Was ist das?</div><div class="v">eine Entzündung der <b>Ohrspeicheldrüse</b></div></div>
+              <div class="wrow" id="pw2"><div class="k">Entsteht oft</div><div class="v">wenn zu wenig Speichel fließt und sich Bakterien ansammeln</div></div>
+              <div class="wrow" id="pw3" style="padding-bottom: 0"><div class="k">Dann</div></div>
+              <div class="tags" id="pw4"><span>schwillt die Wange an</span><span>tut weh</span></div>
+            </div>
+          </section>
+
+          <!-- ============================================================ 9 · Die Bande (2D) -->
+          <section id="s-bande" class="scene">
+            <div id="bd-t" class="marker" style="position: absolute; left: 0; right: 0; top: 140px; text-align: center; font-size: 84px; color: var(--ink)">Zwei Täter in einem Mund.</div>
+            <div id="bd1" class="glass card wanted small" style="left: 200px; top: 330px; transform: rotate(-3deg)">
+              <div class="wh"><span>Verdächtiger Nr. 1</span></div>
+              <div class="wn">Soor</div>
+              <div class="tags"><span>Candida albicans</span></div>
+            </div>
+            <div id="bd2" class="glass card wanted small" style="left: 1020px; top: 330px; transform: rotate(2.5deg)">
+              <div class="wh"><span>Verdächtiger Nr. 2</span></div>
+              <div class="wn">Parotitis</div>
+              <div class="tags"><span>Ohrspeicheldrüse</span></div>
+            </div>
+            <div class="stamp" id="bd-st" style="left: 640px; top: 760px">EINE RICHTIGE BANDE</div>
+          </section>
+
+          <!-- ============================================================ 10 · Das Motiv (Pinnwand + 3D head right) -->
+          <section id="s-motiv" class="scene">
+            <div class="hdr"><div class="tag gold"><i></i>Das Motiv</div><div class="h1">Warum gerade Frau Weber?</div></div>
+            <div id="mo-board">
+              <svg id="mo-thread" viewBox="0 0 1020 760">
+                <path id="th1" d="M200 360 C 250 200 260 80 300 65" />
+                <path id="th2" d="M215 370 C 260 300 270 220 300 215" />
+                <path id="th3" d="M225 380 C 260 375 270 370 300 365" />
+                <path id="th4" d="M215 395 C 260 450 270 510 300 515" />
+                <path id="th5" d="M200 405 C 250 560 260 650 300 665" />
+              </svg>
+              <div id="mo-photo" class="glass card" style="top: 255px">
+                <div class="pin2"></div>
+                <svg viewBox="0 0 150 150"><rect width="150" height="150" rx="14" fill="#E7EFEA" /><path d="M20 150c4-34 26-50 55-50s51 16 55 50z" fill="#9DBFB0" /><circle cx="75" cy="66" r="32" fill="#E9B99A" /><path d="M43 62c0-24 14-36 32-36s32 12 32 36c-6-14-18-20-32-20s-26 6-32 20z" fill="#C9CDD2" /><circle cx="75" cy="26" r="13" fill="#C9CDD2" /><path d="M64 80q11 7 22 0" stroke="#8A5A44" stroke-width="3" fill="none" stroke-linecap="round" /></svg>
+                <div class="nm">Frau Weber</div>
+              </div>
+              <div class="mo glass card" id="mo1" style="top: 0"><div class="ev" style="padding: 0"><div class="tent">1</div><div><div class="t">Die Antibiotika</div><div class="s">treffen nicht nur die bösen Bakterien, sondern auch die guten im Mund. Dann hat der Pilz freie Bahn.</div></div></div></div>
+              <div class="mo glass card" id="mo2" style="top: 158px"><div class="ev" style="padding: 0"><div class="tent">2</div><div><div class="t">Der Sauerstoff</div><div class="s">trocknet den Mund aus</div></div></div></div>
+              <div class="mo glass card" id="mo3" style="top: 280px"><div class="ev" style="padding: 0"><div class="tent">3</div><div><div class="t">Sie trinkt wenig und isst kaum</div><div class="s" id="mo3s">Wer nicht kaut, bei dem fließt kaum Speichel. Speichel spült und schützt den Mund.</div></div></div></div>
+              <div class="mo glass card" id="mo4" style="top: 450px"><div class="ev" style="padding: 0"><div class="tent">4</div><div><div class="t">Die Zahnprothese</div><div class="s">Darunter kann sich einiges verstecken.</div></div></div></div>
+              <div class="mo glass card" id="mo5" style="top: 572px"><div class="ev" style="padding: 0"><div class="tent">5</div><div><div class="t">Geschwächt durch die Lungenentzündung</div><div class="s">ihr Immunsystem hat gerade genug zu tun</div></div></div></div>
+            </div>
+            <div id="mo-kauen" class="bub b" style="left: 1060px; top: 835px; font-size: 40px">„Weil … beim Kauen Speichel fließt?“</div>
+            <div class="stamp" id="mo-st" style="left: 1160px; top: 200px; font-size: 64px">PERFEKTES TATMOTIV</div>
+          </section>
+
+          <!-- ============================================================ 11 · Risiko (2D) -->
+          <section id="s-risiko" class="scene">
+            <div class="hdr"><div class="tag gold"><i></i>Und das ist der Punkt</div><div class="h1" style="font-size: 56px">Wer im Krankenhaus oder im Pflegeheim liegt …</div></div>
+            <div id="ri-sub" class="marker" style="position: absolute; left: 0; right: 0; top: 230px; text-align: center; font-size: 58px; color: var(--deep)">… hat oft gleich mehrere davon.</div>
+            <div class="rgrid" style="top: 380px">
+              <div class="rchip glass" id="r1"><div class="tent">1</div>Bettlägerigkeit</div>
+              <div class="rchip glass" id="r2"><div class="tent">2</div>Mundtrockenheit</div>
+              <div class="rchip glass" id="r3"><div class="tent">3</div>Prothese</div>
+              <div class="rchip glass" id="r4"><div class="tent">4</div>Antibiotika</div>
+              <div class="rchip glass" id="r5"><div class="tent">5</div>manchmal auch Bewusstseinsstörungen</div>
+            </div>
+            <div id="ri-schirm" class="glass card" style="position: absolute; left: 0; right: 0; margin: 0 auto; top: 820px; width: 1040px; padding: 24px 40px; text-align: center; border: 3px solid var(--mint)"><div class="mid" style="font-size: 44px">Die muss man auf dem Schirm haben.</div></div>
+          </section>
+
+          <!-- ============================================================ 12 · Die Falle (2D) -->
+          <section id="s-falle" class="scene">
+            <div class="hdr"><div class="tag gold"><i></i>Jetzt kommt mein Plan</div><div class="h1">Fall gelöst?</div></div>
+            <div id="fl-plan" class="glass card" style="position: absolute; left: 120px; top: 280px; width: 900px; padding: 34px 42px">
+              <div class="who-chip b"><span class="who b"></span>„Jetzt kommt mein Plan.“</div>
+              <div class="mid" style="margin-top: 20px; font-size: 42px">Ich nehme einen Tupfer und wische die weißen Beläge einfach weg.</div>
+              <div class="marker" id="fl-gel" style="margin-top: 14px; font-size: 56px; color: var(--deep)">Fall gelöst.</div>
+            </div>
+            <div class="stamp" id="fl-st" style="left: 130px; top: 650px; font-size: 68px">FALL NICHT GELÖST</div>
+            <div id="fl-warum" class="glass frost card" style="position: absolute; left: 1100px; top: 280px; width: 700px; padding: 30px 38px; border: 3px solid rgba(217,54,43,.45)">
+              <div class="lbl" style="color: #A3241B">Weil der Soor schon da ist</div>
+              <div class="big" style="font-size: 54px">Dann ist Prophylaxe zu spät.</div>
+            </div>
+            <div id="fl-jetzt" class="glass frost card" style="position: absolute; left: 1100px; top: 560px; width: 700px; padding: 22px 34px">
+              <div class="check" id="flc1"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Den Arzt informieren</div><div class="s">der entscheidet über die Behandlung</div></div></div>
+              <div class="check" id="flc2"><div class="box"><div class="fill"></div><svg viewBox="0 0 32 32"><path d="M7 16.5l6 6L25 10" /></svg></div><div><div class="t">Genau dokumentieren, was du gesehen hast</div><div class="s" id="flc2s">die Schwellung an der Wange natürlich auch</div></div></div>
+            </div>
+          </section>
+
+          <!-- ============================================================ 13 · Prophylaxe (list left, 3D right) -->
+          <section id="s-praev" class="scene">
+            <div class="hdr"><div class="tag "><i></i>Die Prophylaxe</div><div class="h1">Wie verhindern wir es?</div></div>
+            <div class="plist">
+              <div class="pr glass" id="pr1"><div class="tent">1</div><div><div class="t">Regelmäßige, gründliche Mundpflege</div><div class="s">nicht nur mal schnell, sondern richtig</div></div></div>
+              <div class="pr glass" id="pr2"><div class="tent">2</div><div><div class="t">Jeden Tag hineinschauen</div><div class="s">Gibt es Beläge, Rötungen oder Verletzungen?</div></div></div>
+              <div class="pr glass" id="pr3"><div class="tent">3</div><div><div class="t">Zahnprothese: herausgenommen und gereinigt<span class="oft" id="pr3o">wird oft vergessen</span></div><div class="s">regelmäßig · dabei schaust du dir die Schleimhaut darunter an</div></div></div>
+              <div class="pr glass" id="pr4"><div class="tent">4</div><div><div class="t">Mundschleimhaut feucht halten</div><div class="s">gerade bei Sauerstoff</div></div></div>
+              <div class="pr glass" id="pr5"><div class="tent">5</div><div><div class="t">Den Speichelfluss anregen</div><div class="pchips"><span id="pc1">ausreichend trinken, wenn erlaubt</span><span id="pc2">zuckerfreier Kaugummi</span><span id="pc3">Zitronentee, nach Absprache</span></div></div></div>
+            </div>
+            <div id="pv-geheim" class="bub b" style="left: 1150px; top: 240px; font-size: 40px">„Klingt wie ein Geheimrezept.“</div>
+            <div id="pv-kein" class="bub n" style="left: 1240px; top: 350px; font-size: 40px">„Kein Geheimrezept.“</div>
+            <div id="pv-saures" class="glass frost card" style="position: absolute; left: 1150px; top: 700px; width: 680px; padding: 24px 32px; border: 3px solid var(--mint)">
+              <div class="mid" style="font-size: 34px">Saures bringt die Speicheldrüsen zum Arbeiten.</div>
+              <div class="sub" id="pv-arb" style="margin-top: 8px; font-size: 28px">Eine Drüse, die arbeitet, entzündet sich nicht so schnell.</div>
+            </div>
+            <div id="pv-haengt" class="marker" style="position: absolute; left: 1150px; width: 680px; top: 590px; text-align: center; font-size: 60px; color: var(--deep)">Alles hängt zusammen.</div>
+          </section>
+
+          <!-- ============================================================ 14 · Das Urteil (2D) -->
+          <section id="s-urteil" class="scene">
+            <div class="stamp g" id="ur-akte" style="left: 470px; top: 400px; font-size: 110px">AKTE GESCHLOSSEN</div>
+            <div id="ur-hdr"><div class="hdr"><div class="tag gold"><i></i>Akte geschlossen</div><div class="h1">Das Urteil</div></div></div>
+            <div class="ugrid">
+              <div class="ucol glass card" id="uc1"><div class="lbl" style="color: #A3241B">Soor</div><div class="t">eine Pilzinfektion der Mundschleimhaut, meist durch Candida albicans, mit weißen Belägen, Rötungen und Schmerzen</div></div>
+              <div class="ucol glass card" id="uc2"><div class="lbl" style="color: #A3241B">Parotitis</div><div class="t">eine Entzündung der Ohrspeicheldrüse, oft durch zu wenig Speichel und Bakterien, mit Schwellung und Schmerzen an der Wange</div></div>
+              <div class="ucol glass card" id="uc3"><div class="lbl" style="color: #8A6A06">Die Hauptverdächtigen</div><div class="t">Antibiotika, ein trockener Mund, Sauerstoff, zu wenig trinken und essen, Zahnprothesen und ein schwaches Immunsystem</div></div>
+              <div class="ucol glass card" id="uc4"><div class="lbl">Die Prophylaxe</div><div class="t">gründliche Mundpflege, täglich kontrollieren, Prothese reinigen, Schleimhaut feucht halten und den Speichelfluss anregen</div></div>
+            </div>
+            <div id="uc5" class="glass card" style="position: absolute; left: 120px; right: 440px; top: 860px; padding: 22px 34px; display: flex; align-items: center; gap: 22px; border: 3px solid #D9362B">
+              <div class="lbl" style="color: #A3241B; margin: 0; white-space: nowrap">Wenn der Täter schon da ist</div>
+              <div class="mid" style="font-size: 40px">Arzt informieren und dokumentieren.</div>
+            </div>
+          </section>
+
+          <!-- ============================================================ 15 · Fall gelöst (3D legs) -->
+          <section id="s-ende" class="scene">
+            <div id="en-gel" class="stamp g" style="left: 1080px; top: 170px; font-size: 90px">FALL GELÖST</div>
+            <div id="en1" class="bub n" style="left: 1100px; top: 470px">„Und Ben?“</div>
+            <div id="en2" class="bub n" style="left: 1060px; top: 600px; font-size: 52px">„Die Strümpfe stehen dir.“</div>
+          </section>
+
+          <!-- ============================================================ outro -->
+          <section id="s-outro" class="scene">
+            <div id="o-brand" style="position: absolute; top: 80px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 22px">
+              <img src="assets/brand/mark-black.png" alt="" style="width: 150px; height: auto; display: block" />
+              <div class="wordmark" style="font-size: 84px">PFLEGE-<span class="wg">WG</span></div>
+            </div>
+            <div style="position: absolute; top: 730px; left: 0; right: 0; display: flex; justify-content: center; gap: 30px">
+              <div id="o-abo" class="chip ink" style="font-size: 40px; padding: 20px 40px">Abonniert uns gern</div>
+              <div id="o-kom" class="chip" style="font-size: 40px; padding: 20px 40px; background: rgba(255, 255, 255, 0.85); color: var(--ink)">Schreibt's in die Kommentare</div>
+            </div>
+            <div id="o-bye" class="marker" style="position: absolute; left: 0; right: 0; top: 615px; text-align: center; font-size: 60px; color: var(--ink)">Bis zum nächsten Mal bei Pflege-WG</div>
+          </section>
+        </div>
+
+        <!-- 3D pins (positioned every frame by world3d.js, shown by timeline.js) -->
+        <div id="pins">
+          <div id="pin-gold" class="anchor left"><div class="pin"></div><div class="lab glass">Strümpfe</div></div>
+          <div id="pin-nasen" class="anchor"><div class="pin"></div><div class="lab glass">Nasenbrille</div></div>
+          <div id="pin-hand" class="anchor"><div class="pin"></div><div class="lab glass">Handschuhe</div></div>
+          <div id="pin-lampe" class="anchor below"><div class="pin"></div><div class="lab glass">Lampe</div></div>
+          <div id="pin-spatel" class="anchor below"><div class="pin"></div><div class="lab glass">Spatel</div></div>
+          <div id="pin-prothese" class="anchor"><div class="pin"></div><div class="lab glass">Prothese raus</div></div>
+          <div id="pin-zunge" class="anchor below"><div class="pin red"></div><div class="lab glass red">Zunge</div></div>
+          <div id="pin-wange" class="anchor left"><div class="pin red"></div><div class="lab glass red">Wange</div></div>
+          <div id="pin-backe" class="anchor left"><div class="pin red"></div><div class="lab glass red">geschwollen</div></div>
+          <div id="pin-druese" class="anchor left"><div class="pin"></div><div class="lab glass">Ohrspeicheldrüse</div></div>
+        </div>
+
+        <div id="wm">
+          <img src="assets/brand/mark-black-small.png" alt="" />
+          <div class="wordmark" style="font-size: 30px">PFLEGE-<span class="wg" style="color: var(--green)">WG</span></div>
+        </div>
+
+        <div id="dip" class="layer" style="background: var(--cream); opacity: 0"></div>
+      </div>
+
+      <audio id="voice" src="assets/audio/soor-parotitisprophylaxe-video.mp3" data-start="0" data-duration="427.11" data-track-index="4" data-volume="1"></audio>
+    </div>
+
+    <script type="importmap">
+      { "imports": { "three": "./assets/vendor/three.module.js" } }
+    </script>
+    <script type="module" src="assets/js/world3d.js"></script>
+    <script src="assets/js/orbs.js"></script>
+    <script src="assets/js/pwg-timeline.js"></script>
+    <script src="assets/js/timeline.js"></script>
+    <script>
+      window.__timelines["main"] = window.__pwgTimeline;
+    </script>
+  </body>
+</html>
