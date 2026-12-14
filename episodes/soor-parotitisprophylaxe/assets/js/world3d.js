@@ -2,7 +2,7 @@
 // Every motion is a pure function of t (and the cues in data.js). Studio environment light + physical
 // materials as in Folge 5.
 //   legs  — Ben's legs, this time in GOLD stockings (he lost the bet) — intro + ending
-//   mouth — open mouth, front view: lips, teeth, tongue, inner cheek; the lamp; white plaques + redness (Soor);
+//   mouth — dental model: lower arch + tongue + inner-cheek walls, the denture as hinged upper arch; lamp; white plaques + redness (Soor);
 //           the denture comes out; dry ↔ moist mucosa. Dark version for the cold open (Tatort)
 //   head  — clay head in profile: ear, cheek, parotid gland (Ohrspeicheldrüse) + its duct to the mouth,
 //           nasal cannula with oxygen; swelling in front of the ear, saliva flow, bacteria, chewing
@@ -200,80 +200,132 @@ function renderLegs(t, shot) {
 }
 
 /* ================================================================== MOUTH (cold open, Befund, Soor, prevention) */
-// Front view of an open mouth. The face is a skin ring with an elliptical opening; behind it the oral
-// cavity (inner cheeks, palate), the tongue at the bottom, teeth rows, and an upper denture that comes out.
+// A dental model (like the jaw model at the dentist), seen from the front and a little above: the lower
+// arch (gum + natural teeth) with the tongue lying inside it, short inner-cheek walls left and right,
+// and the upper arch = Frau Weber's full denture (pink palate plate + teeth) on a hinge at the back —
+// it opens like the model's jaw and comes out completely. No face, no lips: a clinical object.
 const mouthScene = scene3d(0xf1ebde);
 const M = {};
 {
   M.root = new THREE.Group();
   M.root.position.set(0, 1.2, 0);
   mouthScene.add(M.root);
-  const skin = skinMat(0xe8b896);
-  // face: big rounded slab with an elliptical hole (shape with hole, extruded thin, bevelled)
-  const face = new THREE.Shape();
-  face.absellipse(0, 0, 1.9, 1.5, 0, Math.PI * 2);
-  const hole = new THREE.Path();
-  hole.absellipse(0, 0, 1.0, 0.74, 0, Math.PI * 2, true);
-  face.holes.push(hole);
-  const fg = new THREE.ExtrudeGeometry(face, { depth: 0.05, bevelEnabled: true, bevelThickness: 0.18, bevelSize: 0.16, bevelSegments: 10, curveSegments: 96 });
-  M.face = add(M.root, fg, skin, [0, 0, 0.02]);
-  M.face.scale.set(1, 1, 1);
-  // lips (torus squashed to the opening)
-  M.lipMat = new THREE.MeshPhysicalMaterial({ color: 0xc9786f, roughness: 0.38, clearcoat: 0.5, clearcoatRoughness: 0.3, sheen: 0.5, sheenColor: new THREE.Color(0xffc0b0) });
-  M.lips = add(M.root, new THREE.TorusGeometry(0.84, 0.12, 32, 128), M.lipMat, [0, 0, 0.2]);
-  M.lips.scale.set(1, 0.74, 0.8);
-  // oral cavity: inside of a sphere (BackSide), mucosa material; dryness ↔ moisture via clearcoat
-  M.muc = new THREE.MeshPhysicalMaterial({ color: 0xc8545a, roughness: 0.55, clearcoat: 0.2, clearcoatRoughness: 0.4, side: THREE.BackSide, emissive: 0xff2a1a, emissiveIntensity: 0 });
-  M.cav = add(M.root, sphere(0.8, 64, 48), M.muc, [0, 0, -0.55], [0, 0, 0], { cast: false });
-  M.cav.scale.set(1.15, 0.82, 0.95);
-  // tongue
-  M.tongueMat = new THREE.MeshPhysicalMaterial({ color: 0xd9777a, roughness: 0.5, clearcoat: 0.25, clearcoatRoughness: 0.35, sheen: 0.6, sheenColor: new THREE.Color(0xffb7b0), emissive: 0xff2a1a, emissiveIntensity: 0 });
-  M.tongue = add(M.root, sphere(0.5, 64, 40), M.tongueMat, [0, -0.36, -0.42]);
-  M.tongue.scale.set(1.0, 0.36, 1.25);
-  // teeth (lower row natural; upper row = the denture with a pink gum base)
+  const RX = 0.74, RZ = 0.8, WID = 0.3, A0 = Math.PI * 0.6;
+  // horseshoe (or full plate) in the xz plane, thickness along +y from 0
+  function arch(full, depth = 0.05) {
+    const s = new THREE.Shape();
+    const N = 48;
+    for (let i = 0; i <= N; i++) {
+      const a = -A0 + (2 * A0 * i) / N;
+      const x = Math.sin(a) * RX, y = -Math.cos(a) * RZ;
+      i === 0 ? s.moveTo(x, y) : s.lineTo(x, y);
+    }
+    if (!full) for (let i = N; i >= 0; i--) {
+      const a = -A0 + (2 * A0 * i) / N;
+      s.lineTo(Math.sin(a) * (RX - WID), -Math.cos(a) * (RZ - WID));
+    }
+    s.closePath();
+    const g = new THREE.ExtrudeGeometry(s, { depth, bevelEnabled: true, bevelThickness: 0.05, bevelSize: 0.06, bevelSegments: 8, curveSegments: 24 });
+    g.rotateX(-Math.PI / 2); // shape y → −z (front = +z), extrusion → +y
+    return g;
+  }
   const tooth = new THREE.MeshPhysicalMaterial({ color: 0xf7f3ea, roughness: 0.22, clearcoat: 0.8, clearcoatRoughness: 0.15 });
-  const gum = new THREE.MeshPhysicalMaterial({ color: 0xe08a93, roughness: 0.3, clearcoat: 0.9, clearcoatRoughness: 0.15 });
-  const toothGeo = new THREE.CapsuleGeometry(0.052, 0.07, 6, 16);
-  function teethArc(parent, y, n, R, up) {
+  const toothGeo = new THREE.CapsuleGeometry(0.05, 0.06, 6, 16);
+  function teeth(parent, y, down) {
+    const n = 14;
     for (let i = 0; i < n; i++) {
-      const a = -1.05 + (2.1 * i) / (n - 1);
-      const m = add(parent, toothGeo, tooth, [Math.sin(a) * R, y, Math.cos(a) * R * 0.85 - 0.5]);
+      const a = -A0 * 0.9 + (1.8 * A0 * i) / (n - 1);
+      const back = Math.min(1, Math.abs(a) / (A0 * 0.9));
+      const m = add(parent, toothGeo, tooth, [Math.sin(a) * (RX - WID / 2), y, Math.cos(a) * (RZ - WID / 2)]);
       m.rotation.y = a;
-      m.scale.set(1, up ? 1 : 0.85, 0.75);
+      m.scale.set(0.9 + back * 0.55, down ? 1.05 - back * 0.25 : 0.95 - back * 0.25, 0.75 + back * 0.55);
     }
   }
+  // pedestal (model base)
+  add(M.root, cyl(1.08, 0.08, 96), new THREE.MeshPhysicalMaterial({ color: 0xf3ece0, roughness: 0.45, clearcoat: 0.5 }), [0, -0.62, -0.05]);
+  // lower jaw: gum arch, mouth floor, tongue, natural teeth, inner-cheek walls
+  M.gumMat = new THREE.MeshPhysicalMaterial({ color: 0xe0868f, roughness: 0.35, clearcoat: 0.6, clearcoatRoughness: 0.25, sheen: 0.4, sheenColor: new THREE.Color(0xffc4c4), emissive: 0xff2a1a, emissiveIntensity: 0 });
+  M.muc = new THREE.MeshPhysicalMaterial({ color: 0xd06a72, roughness: 0.55, clearcoat: 0.2, clearcoatRoughness: 0.4, side: THREE.DoubleSide, emissive: 0xff2a1a, emissiveIntensity: 0 });
   M.lower = new THREE.Group();
+  M.lower.position.set(0, -0.5, 0);
   M.root.add(M.lower);
-  teethArc(M.lower, -0.3, 10, 0.55, false);
+  add(M.lower, arch(false), M.gumMat);
+  const floor = add(M.lower, cyl(0.5, 0.06, 64), M.muc, [0, 0.0, -0.08], [0, 0, 0], { cast: false });
+  floor.scale.set(1, 1, 1.1);
+  M.tongueMat = new THREE.MeshPhysicalMaterial({ color: 0xdc7c80, roughness: 0.5, clearcoat: 0.25, clearcoatRoughness: 0.35, sheen: 0.6, sheenColor: new THREE.Color(0xffb7b0), emissive: 0xff2a1a, emissiveIntensity: 0 });
+  // tongue: long and flat, tapered to the tip (front), with a shallow midline groove
+  const tg = sphere(1, 96, 64);
+  {
+    const q = tg.attributes.position;
+    for (let i = 0; i < q.count; i++) {
+      let x = q.getX(i), y = q.getY(i), z = q.getZ(i);
+      x *= 1 - 0.28 * Math.max(0, z);
+      if (y > 0) y *= 1 - 0.45 * Math.exp(-((x / 0.16) ** 2)) * (0.4 + 0.6 * (1 - Math.abs(z)));
+      q.setXYZ(i, x, y, z);
+    }
+    tg.computeVertexNormals();
+  }
+  M.tongue = add(M.lower, tg, M.tongueMat, [0, 0.06, -0.04]);
+  M.tongue.scale.set(0.34, 0.1, 0.5);
+  teeth(M.lower, 0.15, false);
+  // inner cheeks: two thick, soft tissue walls hugging the back teeth (annulus sectors, rounded)
+  M.cheek = new THREE.MeshPhysicalMaterial({ color: 0xe39a9c, roughness: 0.5, clearcoat: 0.3, clearcoatRoughness: 0.35, sheen: 0.5, sheenColor: new THREE.Color(0xffc8c0), emissive: 0xff2a1a, emissiveIntensity: 0 });
+  [-1, 1].forEach((side) => {
+    const sh = new THREE.Shape(), N = 24, c = side * Math.PI / 2, h = 0.6;
+    for (let i = 0; i <= N; i++) { const a = c - h + (2 * h * i) / N; i ? sh.lineTo(Math.sin(a) * 1.03, -Math.cos(a) * 0.99) : sh.moveTo(Math.sin(a) * 1.03, -Math.cos(a) * 0.99); }
+    for (let i = N; i >= 0; i--) { const a = c - h + (2 * h * i) / N; sh.lineTo(Math.sin(a) * 0.94, -Math.cos(a) * 0.9); }
+    const g = new THREE.ExtrudeGeometry(sh, { depth: 0.3, bevelEnabled: true, bevelThickness: 0.05, bevelSize: 0.035, bevelSegments: 8, curveSegments: 24 });
+    g.rotateX(-Math.PI / 2);
+    // each wall leans outwards a little (pivot at its base) so its inner side faces the camera
+    const piv = new THREE.Group();
+    piv.position.set(side * 1.0, 0, 0);
+    piv.rotation.z = -side * 0.45;
+    M.lower.add(piv);
+    add(piv, g, M.cheek, [-side * 1.0, 0.0, -0.05], [0, 0, 0], { cast: false });
+    M["cheek" + (side < 0 ? "L" : "R")] = piv;
+  });
+  // upper jaw = the full denture, on a hinge at the back of the model
+  M.hinge = new THREE.Group();
+  M.hinge.position.set(0, -0.06, -0.42);
+  M.root.add(M.hinge);
   M.denture = new THREE.Group();
-  M.root.add(M.denture);
-  teethArc(M.denture, 0.3, 10, 0.55, true);
-  const gArc = add(M.denture, new THREE.TorusGeometry(0.55, 0.075, 16, 64, Math.PI * 0.72), gum, [0, 0.39, -0.5], [Math.PI / 2, 0, Math.PI * 0.14 + Math.PI * 0.5 - Math.PI * 0.36]);
-  gArc.scale.set(1, 0.85, 1);
-  // white plaques (Soor): on the tongue and the inner cheeks, each with a red halo
+  M.hinge.add(M.denture);
+  const plate = add(M.denture, arch(true, 0.06), M.gumMat, [0, 0, 0.42]);
+  plate.scale.set(1, 1, 1);
+  teeth(M.denture, -0.06, true);
+  M.denture.children.slice(1).forEach((m) => (m.position.z += 0.42));
+  // white plaques (Soor): on the tongue and on the inner cheeks, each with a red halo
   const plq = new THREE.MeshPhysicalMaterial({ color: 0xfbfaf4, roughness: 0.95, emissive: 0xffffff, emissiveIntensity: 0.18 });
   const halo = new THREE.MeshPhysicalMaterial({ color: 0xe0303a, roughness: 0.6, transparent: true, opacity: 0.6 });
   M.spots = [];
+  const tongueY = (x, z) => 0.06 + 0.1 * Math.sqrt(Math.max(0, 1 - (x / 0.3) ** 2 - ((z + 0.04) / 0.5) ** 2));
   const SP = [
-    [-0.18, -0.205, -0.3, 0.07], [0.06, -0.2, -0.22, 0.055], [0.22, -0.21, -0.38, 0.06], [-0.02, -0.2, -0.48, 0.05], [0.14, -0.205, -0.1, 0.04],
-    [-0.62, 0.02, -0.55, 0.07], [-0.58, -0.12, -0.42, 0.05], [0.62, 0.05, -0.55, 0.06], [0.6, -0.1, -0.4, 0.045],
+    [-0.12, -0.02, 0.05], [0.09, 0.1, 0.04], [0.14, -0.17, 0.045], [-0.05, -0.3, 0.04], [0.0, 0.24, 0.03], [-0.15, 0.15, 0.03],
+    ["L", 0.25, -0.02, 0.062], ["L", 0.17, -0.32, 0.045], ["L", 0.29, 0.26, 0.04], ["R", 0.26, 0.04, 0.058], ["R", 0.16, -0.28, 0.045], ["R", 0.29, 0.3, 0.036],
   ];
-  SP.forEach(([x, y, z, r], i) => {
-    const cheek = Math.abs(x) > 0.4;
+  SP.forEach((e, i) => {
     const g = new THREE.Group();
-    g.position.set(x, y, z);
-    if (cheek) g.rotation.z = (x < 0 ? -1 : 1) * Math.PI / 2;
-    M.root.add(g);
-    r *= 1.45;
-    const h = add(g, new THREE.CircleGeometry(r * 2.1, 40), halo, [0, 0.002, 0], [-Math.PI / 2, 0, 0], { cast: false });
-    const s = add(g, sphere(r, 24, 12), plq, [0, 0.004, 0], [0, 0, 0], { cast: false });
-    s.scale.set(1.2 - (i % 3) * 0.15, 0.28, 0.9 + (i % 2) * 0.25);
-    M.spots.push({ g, h, s, d: i * 0.18 });
+    let r;
+    if (typeof e[0] === "string") {
+      const side = e[0] === "L" ? -1 : 1, z = e[2] - 0.05;
+      r = e[3];
+      const ang = Math.acos(Math.max(-1, Math.min(1, -z / 0.86)));
+      g.position.set(side * Math.sin(ang) * 0.9 - side * 1.0, e[1], z);
+      g.rotation.set(0, -side * (Math.PI / 2 - ang) * 0.8, side * Math.PI / 2); // local up → towards the centre
+    } else {
+      const [x, z] = e;
+      r = e[2];
+      g.position.set(x, tongueY(x, z) - 0.008, z);
+    }
+    (typeof e[0] === "string" ? M["cheek" + e[0]] : M.lower).add(g);
+    r *= 1.4;
+    const h = add(g, new THREE.CircleGeometry(r * 1.6, 40), halo, [0, 0.002, 0], [-Math.PI / 2, 0, 0], { cast: false });
+    h.scale.set(1.25, 0.85, 1);
+    const s = add(g, sphere(r, 24, 12), plq, [0, 0.004, 0], [0, i * 0.7, 0], { cast: false });
+    M.spots.push({ g, h, s, d: i * 0.14 });
   });
-  // the lamp: a warm spotlight into the cavity + a visible soft beam cone
+  // the lamp: a warm spotlight onto the model + a visible soft beam cone
   M.spot = new THREE.SpotLight(0xfff1c8, 0, 8, 0.32, 0.6, 1.2);
-  M.spot.position.set(1.4, 1.2, 3.2);
-  M.spot.target.position.set(0, 1.1, -0.5);
   mouthScene.add(M.spot, M.spot.target);
   M.beamMat = new THREE.MeshBasicMaterial({ color: 0xfff3c9, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
   M.beam = new THREE.Mesh(new THREE.ConeGeometry(0.55, 3.4, 48, 1, true), M.beamMat);
@@ -304,17 +356,18 @@ function renderMouth(t, shot, opt = {}) {
   else if (id === "soor") lamp = 1 - P(t, C.teufel, 1);
   else if (opt.lamp) lamp = opt.lamp;
   M.spot.intensity = lamp * 60;
-  const from = V3(1.6 + sweep, 2.5, 3.4), to = V3(sweep * 0.8, 1.15, -0.4);
+  const from = V3(1.6 + sweep, 3.0, 3.0), to = V3(sweep * 0.6, 0.8, -0.05);
   M.spot.position.copy(from);
   M.spot.target.position.copy(to);
   beamTo(from, to);
-  M.beamMat.opacity = lamp * (0.05 + dark * 0.1);
+  M.beamMat.opacity = lamp * dark * 0.12;
   // denture out ("Prothese raus") — and in praev the denture is cleaned on the tray (kit)
   let out = 0;
   if (id === "befund") out = P(t, C.befund + 0.4, 1.1);
   if (id === "soor" || opt.noDenture) out = 1;
-  M.denture.position.set(out * 0.2, out * 1.6, out * 1.8);
-  M.denture.rotation.x = -out * 0.6;
+  M.hinge.rotation.x = (cold ? -0.55 : -0.3) - out * 0.5;
+  M.denture.position.set(out * 1.5, out * 0.9, out * 1.4);
+  M.denture.rotation.x = out * 0.4;
   M.denture.visible = out < 0.98;
   // Soor: plaques + redness
   let plaque = 0;
@@ -331,21 +384,24 @@ function renderMouth(t, shot, opt = {}) {
     s.h.visible = red > 0.01 && k > 0.01;
   });
   M.muc.emissiveIntensity = 0.12 * red;
+  M.cheek.emissiveIntensity = 0.1 * red;
+  M.gumMat.emissiveIntensity = 0.06 * red;
   M.tongueMat.emissiveIntensity = 0.1 * red;
   // dry ↔ moist mucosa
   const moist = opt.moist !== undefined ? opt.moist : id === "soor" ? 1 - P(t, C.trocken, 1.2) * 0.85 : 0.55;
-  M.muc.clearcoat = M.tongueMat.clearcoat = 0.05 + moist;
-  M.muc.roughness = M.tongueMat.roughness = 0.75 - moist * 0.45;
+  M.muc.clearcoat = M.tongueMat.clearcoat = M.cheek.clearcoat = 0.05 + moist;
+  M.muc.roughness = M.tongueMat.roughness = M.cheek.roughness = 0.75 - moist * 0.45;
   // camera
   let keys;
-  if (cold) keys = [{ t: 0, p: [0.6, 1.5, 5.2], l: [0, 1.2, 0], o: 0, f: 30 }, { t: C.c_opfer, p: [0.25, 1.35, 3.4], l: [0, 1.15, -0.2], o: 0, f: 30, d: 3 }, { t: C.c_krimi, p: [0.5, 1.45, 4.4], l: [0, 1.2, 0], o: 0, f: 30, d: 2 }];
-  else if (id === "befund") keys = [{ t: 0, p: [0.4, 1.5, 4.6], l: [0, 1.2, 0], o: 360 }, { t: C.belege, p: [0.2, 1.4, 3.3], l: [0, 1.12, -0.3], o: 360, d: 2.5 }];
-  else if (id === "soor") keys = [{ t: 0, p: [0.2, 1.4, 3.3], l: [0, 1.12, -0.3], o: 360 }, { t: C.typisch, p: [0.35, 1.5, 4.2], l: [0, 1.15, -0.2], o: 380, d: 2.5 }];
-  else keys = opt.keys || [{ t: 0, p: [0.3, 1.45, 4.0], l: [0, 1.15, -0.2], o: -420 }];
+  if (cold) keys = [{ t: 0, p: [0.7, 2.9, 4.4], l: [0, 0.85, 0], o: 0, f: 30 }, { t: C.c_opfer, p: [0.3, 2.5, 2.9], l: [0, 0.8, -0.05], o: 0, f: 30, d: 3 }, { t: C.c_krimi, p: [0.6, 2.7, 3.8], l: [0, 0.85, 0], o: 0, f: 30, d: 2 }];
+  else if (id === "befund") keys = [{ t: 0, p: [0.5, 2.8, 4.0], l: [0, 1.15, 0], o: 360 }, { t: C.belege, p: [0.3, 3.0, 3.6], l: [0, 0.8, -0.05], o: 360, d: 2.5 }];
+  else if (id === "soor") keys = [{ t: 0, p: [0.3, 3.0, 3.6], l: [0, 0.8, -0.05], o: 360 }, { t: C.typisch, p: [0.4, 2.7, 3.6], l: [0, 0.85, 0], o: 380, d: 2.5 }];
+  else keys = opt.keys || [{ t: 0, p: [0.4, 2.7, 3.6], l: [0, 0.85, 0], o: -420 }];
   W.applyCam(W.camAt(keys, t), t, 0.02);
-  W.pin(el("pin-zunge"), [0.05, 0.98, -0.2]);
-  W.pin(el("pin-wange"), [-0.6, 1.22, -0.45]);
-  W.pin(el("pin-prothese"), [0.25, 1.7, 0.5]);
+  W.pin(el("pin-zunge"), [0.05, 0.95, 0.0]);
+  M.root.updateMatrixWorld(true);
+  W.pin(el("pin-wange"), M.spots[6].g.getWorldPosition(V3(0, 0, 0)).toArray());
+  W.pin(el("pin-prothese"), M.denture.localToWorld(V3(0.0, 0.05, 1.2)).toArray());
   W.renderer.render(mouthScene, W.camera);
 }
 
@@ -603,9 +659,9 @@ function renderKit(t, shot, opt = {}) {
 /* ================================================================== PRAEV (five prevention steps, 3D on the right) */
 // Sub-scenes switch with the steps; the 2D timeline fades #world around each switch.
 function renderPraev(t, shot) {
-  if (t < C.p3 - 0.15) return renderMouth(t, shot, { lamp: P(t, C.p2, 0.6), noDenture: true, moist: 0.5, keys: [{ t: 0, p: [0.35, 1.45, 5.4], l: [0, 1.15, -0.2], o: -600 }, { t: C.p2, p: [0.2, 1.4, 4.7], l: [0, 1.12, -0.3], o: -600, d: 2 }] });
+  if (t < C.p3 - 0.15) return renderMouth(t, shot, { lamp: P(t, C.p2, 0.6), noDenture: true, moist: 0.5, keys: [{ t: 0, p: [0.5, 3.0, 4.6], l: [0, 0.85, 0], o: -600 }, { t: C.p2, p: [0.3, 2.8, 3.9], l: [0, 0.8, -0.05], o: -600, d: 2 }] });
   if (t < C.p4 - 0.15) return renderKit(t, shot, { dent: true, keys: [{ t: 0, p: [0.3, 1.15, 1.75], l: [-0.1, 0.12, 0.05], o: -560 }] });
-  if (t < C.p5 - 0.15) return renderMouth(t, shot, { lamp: 0.6, noDenture: true, moist: 0.3 + 0.7 * P(t, C.p4 + 0.6, 1.5), keys: [{ t: 0, p: [0.2, 1.4, 4.7], l: [0, 1.12, -0.3], o: -600 }] });
+  if (t < C.p5 - 0.15) return renderMouth(t, shot, { lamp: 0.6, noDenture: true, moist: 0.3 + 0.7 * P(t, C.p4 + 0.6, 1.5), keys: [{ t: 0, p: [0.3, 2.8, 3.9], l: [0, 0.8, -0.05], o: -600 }] });
   if (t < C.saures - 0.15) return renderKit(t, shot, { drinks: true, keys: [{ t: 0, p: [0.1, 1.75, 3.0], l: [0, 0.2, 0], o: -560 }] });
   return renderHead(t, shot, { prev: true, keys: [{ t: 0, p: [1.0, 1.6, -3.4], l: [0.05, 1.36, -0.2], o: -520 }, { t: C.kaut, p: [1.2, 1.65, -3.7], l: [0.05, 1.38, -0.1], o: -520, d: 2 }] });
 }
