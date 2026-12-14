@@ -1,5 +1,5 @@
 // Soor- und Parotitisprophylaxe thumbnail — Krimi hook "Tatort Mund" + clean 3D frames from the episode
-// (scripts/grab_world.sh): a = open mouth under the lamp, white plaques on the tongue (1:40),
+// (scripts/grab_world.sh): a = dental model under the lamp, white plaques on the tongue (1:40),
 // b = Frau Weber's swollen parotid gland with bacteria, nasal cannula (2:20). Callout words are said in the episode.
 window.THUMB = {
   theme: "light",
@@ -14,7 +14,7 @@ window.THUMB = {
       bg: { src: "world-a.png", x: 880, y: 0, w: 1920, h: 1080, scale: 1.0, origin: "0% 0%" },
       base: "#f1ebde",
       shade: "linear-gradient(90deg, #f1ebde 0%, #f1ebde 44%, rgba(241,235,222,0) 58%)",
-      callout: { box: [1220, 170], from: [1420, 260], to: [1500, 660] },
+      callout: { box: [1220, 170], from: [1420, 260], to: [1458, 482] },
     },
     b: {
       bg: { src: "world-b.png", x: 900, y: 40, w: 1920, h: 1080, scale: 1.0, origin: "0% 0%" },
