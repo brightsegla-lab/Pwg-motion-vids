@@ -500,9 +500,9 @@ const wet = (o = {}) => new THREE.MeshPhysicalMaterial({ color: 0xffffff, vertex
   // ---- inner cheeks: a membrane from the upper ridge to the lower gum along the back teeth, bulging out
   M.root.updateMatrixWorld(true);
   M.cheeks = [];
-  [-1].forEach((side) => { // only the far (left) cheek: the near one is cut away, as in an anatomy atlas
+  [-1, 1].forEach((side) => { // both inner cheeks
     const NU = 40, NV = 18, pos = [], idx = [];
-    const uA = side > 0 ? 0.64 : 1 - UEND + 0.01, uB = side > 0 ? UEND - 0.01 : 0.36;
+    const uA = side > 0 ? 0.69 : 1 - UEND + 0.01, uB = side > 0 ? UEND - 0.01 : 0.31;
     const inv = new THREE.Matrix4().copy(M.root.matrixWorld).invert();
     for (let a = 0; a <= NU; a++) {
       const u = lerp(uA, uB, a / NU);
@@ -510,10 +510,14 @@ const wet = (o = {}) => new THREE.MeshPhysicalMaterial({ color: 0xffffff, vertex
       const lo = M.lower.localToWorld(V3(p.x + N.x * 0.17, -0.06, p.z + N.z * 0.17)).applyMatrix4(inv);
       const hi = M.upper.localToWorld(V3(p.x + N.x * 0.17, 0.08, p.z + N.z * 0.17)).applyMatrix4(inv);
       const edge = Math.min(sst(0, 0.25, a / NU), sst(0, 0.25, 1 - a / NU));
+      // front edge = the corner of the mouth: the membrane narrows there in a soft curve
+      const fromFront = side > 0 ? a / NU : 1 - a / NU;
+      const pinch = 0.18 + 0.82 * Math.sqrt(sst(0, 0.45, fromFront));
+      const mid = lo.clone().lerp(hi, 0.5);
       for (let b = 0; b <= NV; b++) {
         const v = b / NV;
-        const P3 = lo.clone().lerp(hi, v);
-        const bulge = Math.sin(v * Math.PI) * (0.03 + 0.04 * edge);
+        const P3 = mid.clone().lerp(lo.clone().lerp(hi, v), pinch);
+        const bulge = Math.sin(v * Math.PI) * (0.05 + 0.09 * edge) * (0.4 + 0.6 * pinch);
         P3.x += N.x * bulge; P3.z += N.z * bulge;
         pos.push(P3.x, P3.y, P3.z);
       }
@@ -565,7 +569,7 @@ const wet = (o = {}) => new THREE.MeshPhysicalMaterial({ color: 0xffffff, vertex
     M.spots.push({ g, h, s, d: i * 0.12 });
   });
   // cheek plaques: on the membrane (parametric point + inward normal)
-  const CS = [[-1, 0.35, 0.5, 0.055], [-1, 0.62, 0.35, 0.045], [-1, 0.2, 0.62, 0.04], [-1, 0.5, 0.72, 0.035], [-1, 0.78, 0.55, 0.04]];
+  const CS = [[-1, 0.72, 0.42, 0.055], [-1, 0.55, 0.3, 0.045], [-1, 0.86, 0.62, 0.04], [1, 0.3, 0.45, 0.05], [1, 0.16, 0.62, 0.04], [1, 0.42, 0.3, 0.038]];
   CS.forEach(([side, a, v, r], i) => {
     const ch = M.cheeks.find((c) => c.side === side);
     const ai = Math.round(a * ch.NU), bi = Math.round(v * ch.NV), id = (ai * (ch.NV + 1) + bi) * 3;
@@ -649,7 +653,7 @@ function renderMouth(t, shot, opt = {}) {
   M.gumMat.roughness = M.mucMat.roughness = 0.75 - moist * 0.35;
   // camera: three-quarter view from the front right, slightly above (like an anatomy atlas)
   let keys;
-  const VA = [3.1, 2.05, 4.6], VB = [2.7, 2.0, 4.0], LA = [0, 1.22, -0.05], LB = [0, 1.26, -0.1];
+  const VA = [0.9, 2.15, 5.1], VB = [0.75, 2.1, 4.4], LA = [0, 1.22, -0.1], LB = [0, 1.26, -0.15];
   if (cold) keys = [{ t: 0, p: VA, l: LA, o: 0, f: 30 }, { t: C.c_opfer, p: VB, l: LB, o: 0, f: 30, d: 3 }, { t: C.c_krimi, p: VA, l: LA, o: 0, f: 30, d: 2 }];
   else if (id === "befund") keys = [{ t: 0, p: VA, l: [0, 1.25, 0], o: 360 }, { t: C.belege, p: VB, l: LB, o: 360, d: 2.5 }];
   else if (id === "soor") keys = [{ t: 0, p: VB, l: LB, o: 360 }, { t: C.typisch, p: VA, l: LA, o: 380, d: 2.5 }];
@@ -657,7 +661,7 @@ function renderMouth(t, shot, opt = {}) {
   W.applyCam(W.camAt(keys, t), t, 0.02);
   M.root.updateMatrixWorld(true);
   W.pin(el("pin-zunge"), M.spots[0].g.getWorldPosition(V3(0, 0, 0)).toArray());
-  W.pin(el("pin-wange"), M.spots[TS_LEN].g.getWorldPosition(V3(0, 0, 0)).toArray());
+  W.pin(el("pin-wange"), M.spots[TS_LEN + 3].g.getWorldPosition(V3(0, 0, 0)).toArray());
   W.pin(el("pin-prothese"), M.denture.localToWorld(V3(0.0, -0.12, 0.66)).toArray());
   W.renderer.render(mouthScene, W.camera);
 }
